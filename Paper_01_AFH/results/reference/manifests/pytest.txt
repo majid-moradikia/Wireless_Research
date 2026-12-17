@@ -1,0 +1,8 @@
+......................................                                   [100%]
+============================= slowest 5 durations =============================
+30.08s call     tests/test_integration.py::test_complete_decisions_and_arrays
+2.28s call     tests/test_integration.py::test_quick_stops_at_fixture
+2.25s call     tests/test_decisions.py::test_kernel_to_decision
+1.17s call     tests/test_integration.py::test_integrity_and_calibration
+0.29s call     tests/test_radio.py::test_model_and_saved_h50
+38 passed in 43.41s

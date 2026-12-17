@@ -1,0 +1,11 @@
+{
+  "stage20b": 9437184,
+  "stage20c": 2883584,
+  "flags": 79691776,
+  "decisions": 69120,
+  "activations": 9555,
+  "frames": 3456000,
+  "max_score_error": 0.0,
+  "ordered_tuples": 132345,
+  "audio_max_error": 2.220446049250313e-16
+}

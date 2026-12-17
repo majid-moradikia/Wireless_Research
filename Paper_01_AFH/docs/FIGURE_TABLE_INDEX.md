@@ -1,0 +1,27 @@
+# Provisional figure and table index
+
+Use the IDs below when drafting. Each link opens a 300 dpi preview or the underlying numerical series. The [export directory](../results/reference/figures/) also contains matching SVG and PDF files. The [machine-readable crosswalk](../results/reference/figures/figure_index.csv) gives stage, population, source CSV, SHA-256, units, configuration, mode and rendering function. [Source map](../results/reference/manifests/source_map.csv) identifies every original table and configuration digest.
+
+All rows use [reference.json](../configs/reference.json) and [studies.json](../configs/studies.json) for this edition. In [notebook 06](../notebooks/06_Publication_Results.ipynb), the code cell ID is **plot-** followed by the figure ID. Its table and plot use [series, panel and export](../src/afh/visualization.py). Full mode changes the source folder and records its own mode in the new manifest. Quick mode is for demonstrations only.
+
+| Exhibit and data | Stage and table ID | Quantity and denominator |
+|---|---|---|
+| [system_01](../results/reference/figures/system_01.png) · [CSV](../results/reference/figures/system_01.csv) | 20 · T-system | Planned starts and deadlines in µs per event from [pilot.json](../configs/pilot.json) after component checks. The schematic also traces 21A control and 22 playback |
+| [static_01](../results/reference/figures/static_01.png) · [CSV](../results/reference/figures/static_01.csv) | 20B · T-screen | Common-screen pass fraction, all circular starts per horizon, combined case. The table gives counts |
+| [static_02](../results/reference/figures/static_02.png) · [CSV](../results/reference/figures/static_02.csv) | 20C · T-held | Mean conditional misses per million, equal weight per available primary start. Natural B1 lacks one start |
+| [static_03](../results/reference/figures/static_03.png) · [CSV](../results/reference/figures/static_03.csv) | 20C · T-objective | Fixed-36 mean differences in misses per million, DATA and duplicates per payload. See [individual paired intervals](../results/reference/tables/20C_held_paired.csv) |
+| [static_04](../results/reference/figures/static_04.png) · [CSV](../results/reference/figures/static_04.csv) | 20C · bridge sensitivity | Maximum absolute risk shift per million relative to 512 bridge paths, within each primary or diagnostic stratum |
+| [dynamic_01](../results/reference/figures/dynamic_01.png) · [CSV](../results/reference/figures/dynamic_01.csv) | 21A · T-session | Mean session risk per million with pointwise intervals. Observed misses summed separately |
+| [dynamic_02](../results/reference/figures/dynamic_02.png) · [CSV](../results/reference/figures/dynamic_02.csv) | 21A · guard ablation | Within-history change in updates per minute and mean enabled channels relative to B3-Direct |
+| [audio_01](../results/reference/figures/audio_01.png) · [CSV](../results/reference/figures/audio_01.csv) | 22 · T-audio | Normalized error energy against clean LC3, multiplied by one million for display, 28 blocks per history |
+| [audio_02](../results/reference/figures/audio_02.png) · [CSV](../results/reference/figures/audio_02.csv) | 22 · T-paired | Paired B5-R minus B2-A error × 10⁶. The table uses [all baselines](../results/reference/tables/22_audio_paired_summary.csv), recomputed from [sessions](../results/reference/tables/22_audio_sessions.csv) by [audio_intervals](../src/afh/metrics.py). Both hashes are in the source map |
+| [audio_03](../results/reference/figures/audio_03.png) · [CSV](../results/reference/figures/audio_03.csv) | 22 · T-adjacent | Expected adjacent pairs per billion 208-frame blocks. Exact two-adjacent probability is separately retained |
+
+Stage 21A and 22 intervals use 32 base histories and the Student multiplier for 31 degrees of freedom. Each endpoint is pointwise. A contrast uses matched differences within history. A resolved difference on one clip does not imply a simultaneous result. The campaign is a proof of concept with synthetic RF. Read [limitations](LIMITATIONS.md).
+
+## Supporting investigations
+
+- [01](../notebooks/01_Wireless_System_and_Interference.ipynb) and [02](../notebooks/02_CIS_and_Reliability.ipynb) show spectral coupling, source occupancy, nominal link curves, remapped hops and conditional risk.
+- [03](../notebooks/03_AFH_Optimization.ipynb) retains the map cloud, scenario sensitivity and start-specific paired tradeoffs. The [target list](../results/reference/tables/20C_diagnostic_targets.csv) belongs only to the disagreement diagnostic.
+- [04](../notebooks/04_Dynamic_AFH_Controller.ipynb) exposes pending changes, a stale forecast, sampled versus conditional loss, dwell and host timing. [Fallbacks](../results/reference/tables/21A_fallbacks.csv) and [recovery](../results/reference/tables/21A_recovery.csv) include adverse cases.
+- [05](../notebooks/05_Real_Audio_Evaluation.ipynb) contains the predeclared and post hoc playback examples, controlled PLC, content waveforms and the realized versus expected comparison. [Masks and outcomes](../results/reference/tables/22_examples.csv) identify the examples.

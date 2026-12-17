@@ -1,0 +1,10 @@
+test_id,status,observed,expected,tolerance,details
+V01,PASS,4200,4200,0,"Ordered cached hops agree with scalar CSA #2 at 0, 1000, 65520 through wrap to 33. Single plan for DATA and ACK."
+V02,PASS,"[[560.0, 0.0], [0.0, 80.0], [560.0, 80.0], [20.250000000000004, 70.0]]","DATA/ACK us = 560/0, 0/80, 560/80, 20.25/70",1e-12,Half-open boundaries and 582 scalar overlap comparisons. Last DATA and ACK end at 3560 and 3790 us.
+V03,PASS,"5.011872336273e-12 W, -105.97518719 dBm, 1000000 Hz","5.012e-12 W, approx -106 dBm, 1 MHz ENBW","relative 1e-12, FIR 1e-10","Two-path gain, 0.05 center coupling, -90 dBm peak, linear gain at 0/25/100%, no local effect on DATA."
+V04,PASS,max PER error 1.1102e-16,"560 and 80 bits, monotone, clamped",1e-12,"Jeffreys nodes, logit midpoints, both tails. High-SINR endpoint reflects finite trials, not a calibrated error floor."
+V05,PASS,max error 1.1102e-16,"stochastic, stationary, semigroup",1e-12,"Positive support only, deterministic OFF/ON, reproducibility and distinct streams with test seeds 20201217 and 20201218."
+V06,PASS,5.329070518200751e-15,0,1e-12,"40 paths, seed 126. Reference and legacy trees, legacy recursion, pre-attempt activity, probability conservation, count bounds, U4 product."
+V07,PASS,0.0,0,1e-12,"ACK/DATA limits, invalid duplicate recognition, no false confirmation, reverse-only path invariance at alpha 0, 0.5, 1."
+V08,PASS,6.439293542825908e-15,0,1e-12,"Endpoint and mass checks, stationary paired DATA/ACK law, 512 Markov, 16 independent and 2048 two-source weighted paths, quiet degeneracy and fixed ordered hop risk invariance with local activity."
+V09,PASS,"[1, 37, 66, 220, 495]","[1, 37, 66, 220, 495]",0,"Unique maps, B1 insertion, forced shortlist expansion, exact threshold and next float, nonmonotone K, ties, no solution and B3/B4 dominance."

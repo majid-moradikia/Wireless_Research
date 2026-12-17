@@ -1,0 +1,46 @@
+# Local Python state
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.mplcache/
+.jupyter/
+.coverage
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# Private research, downloaded inputs and generated output
+*.zip
+*.tar*
+*.7z
+*.gz
+*.log
+*.dmp
+*.dll
+*.so*
+*.exe
+*Decision_Log*
+*Instructions.md
+archives/
+private/
+backups/
+results/generated/
+runs/
+.env*
+*.key
+*.pem
+.netrc
+credentials*
+secrets*
+# Only the named paper belongs to this release
+/Paper_0[2-9]*/
+/Paper_[1-9]*/
+/research_notes/
+/Shared_Bluetooth_Simulator/

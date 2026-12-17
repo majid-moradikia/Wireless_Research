@@ -1,0 +1,101 @@
+design_set_id,scenario,policy,fixedK_or_maxK,requested_K,chosen_K,map_id,score_model,worst_R_D_est,worst_E_dup_est,epsilon,feasible,status,reason,exact_or_reduced
+quiet,quiet,B0,fixedK,37.0,37,m1fffffffff,Markov,2.9650291063417652e-09,0.0042794519393382505,0.0001,True,BASELINE_PASS,all channels,exact
+quiet,quiet,B1,fixedK,37.0,37,m1fffffffff,Markov,2.9650291063417652e-09,0.0042794519393382505,0.0001,True,BASELINE_PASS,"lowest marginal DATA PER, then index",exact
+quiet,quiet,B1,fixedK,36.0,36,m1ffffffffd,Markov,1.1111329731721707e-10,0.004264858008406743,0.0001,True,BASELINE_PASS,"lowest marginal DATA PER, then index",exact
+quiet,quiet,B1,fixedK,35.0,35,m1ffffffefd,Markov,8.802218555947464e-11,0.004104513555994879,0.0001,True,BASELINE_PASS,"lowest marginal DATA PER, then index",reduced
+quiet,quiet,B1,fixedK,34.0,34,m0ffffffefd,Markov,2.4488585654059123e-12,0.0022191603739975586,0.0001,True,BASELINE_PASS,"lowest marginal DATA PER, then index",reduced
+quiet,quiet,B1,fixedK,33.0,33,m0fffffbefd,Markov,2.8975123590493438e-12,0.0015077174444326177,0.0001,True,BASELINE_PASS,"lowest marginal DATA PER, then index",reduced
+quiet,quiet,B1,maxK,NA,37,m1fffffffff,independent,2.9650291063417652e-09,0.0042794519393382505,0.0001,True,FEASIBLE,"largest passing K, minimum risk, tuple",exact
+quiet,quiet,B2,fixedK,37.0,37,m1fffffffff,independent,2.9650291063417652e-09,0.0042794519393382505,0.0001,True,FEASIBLE,"minimum risk, tuple",exact
+quiet,quiet,B2,fixedK,36.0,36,m1fffffbfff,independent,9.20896739599562e-11,0.003568238333652593,0.0001,True,FEASIBLE,"minimum risk, tuple",exact
+quiet,quiet,B2,fixedK,35.0,35,m0fffffbfff,independent,1.2787251803325202e-12,0.0014619444799453016,0.0001,True,FEASIBLE,"minimum risk, tuple",reduced
+quiet,quiet,B2,fixedK,34.0,34,m0ffffffcff,independent,1.4511679916533763e-12,0.002227717114848958,0.0001,True,FEASIBLE,"minimum risk, tuple",reduced
+quiet,quiet,B2,fixedK,33.0,33,m0fffdfbeff,independent,2.552547179085735e-13,0.0008771803297171957,0.0001,True,FEASIBLE,"minimum risk, tuple",reduced
+quiet,quiet,B2,maxK,NA,37,m1fffffffff,independent,2.9650291063417652e-09,0.0042794519393382505,0.0001,True,FEASIBLE,"largest passing K, minimum risk, tuple",exact
+quiet,quiet,B3,fixedK,37.0,37,m1fffffffff,Markov,2.9650291063417652e-09,0.0042794519393382505,0.0001,True,FEASIBLE,"minimum risk, tuple",exact
+quiet,quiet,B3,fixedK,36.0,36,m1fffffbfff,Markov,9.20896739599562e-11,0.003568238333652593,0.0001,True,FEASIBLE,"minimum risk, tuple",exact
+quiet,quiet,B3,fixedK,35.0,35,m0fffffbfff,Markov,1.2787251803325202e-12,0.0014619444799453016,0.0001,True,FEASIBLE,"minimum risk, tuple",reduced
+quiet,quiet,B3,fixedK,34.0,34,m0ffffffcff,Markov,1.4511679916533763e-12,0.002227717114848958,0.0001,True,FEASIBLE,"minimum risk, tuple",reduced
+quiet,quiet,B3,fixedK,33.0,33,m0fffdfbeff,Markov,2.552547179085735e-13,0.0008771803297171957,0.0001,True,FEASIBLE,"minimum risk, tuple",reduced
+quiet,quiet,B3,maxK,NA,37,m1fffffffff,Markov,2.9650291063417652e-09,0.0042794519393382505,0.0001,True,FEASIBLE,"largest passing K, minimum risk, tuple",exact
+quiet,quiet,B4,fixedK,37.0,37,m1fffffffff,Markov,2.9650291063417652e-09,0.0042794519393382505,0.0001,True,FEASIBLE,"minimum duplicates, risk, tuple",exact
+quiet,quiet,B4,fixedK,36.0,36,m0fffffffff,Markov,1.483049255010386e-10,0.0023823746523285224,0.0001,True,FEASIBLE,"minimum duplicates, risk, tuple",exact
+quiet,quiet,B4,fixedK,35.0,35,m0fffffbfff,Markov,1.2787251803325202e-12,0.0014619444799453016,0.0001,True,FEASIBLE,"minimum duplicates, risk, tuple",reduced
+quiet,quiet,B4,fixedK,34.0,34,m0fdfffbfff,Markov,1.892435664827976e-11,0.001004006297663721,0.0001,True,FEASIBLE,"minimum duplicates, risk, tuple",reduced
+quiet,quiet,B4,fixedK,33.0,33,m0fdfdfbfff,Markov,8.432302916995587e-11,0.00048292109758057137,0.0001,True,FEASIBLE,"minimum duplicates, risk, tuple",reduced
+quiet,quiet,B4,maxK,NA,37,m1fffffffff,Markov,2.9650291063417652e-09,0.0042794519393382505,0.0001,True,FEASIBLE,"largest passing K, minimum duplicates, risk, tuple",exact
+external_only,external_only,B0,fixedK,37.0,37,m1fffffffff,Markov,9.863268000120858e-08,0.007774161397859044,0.0001,True,BASELINE_PASS,all channels,exact
+external_only,external_only,B1,fixedK,37.0,37,m1fffffffff,Markov,9.863268000120858e-08,0.007774161397859044,0.0001,True,BASELINE_PASS,"lowest marginal DATA PER, then index",exact
+external_only,external_only,B1,fixedK,36.0,36,m1ffffffffd,Markov,8.202001927735941e-08,0.007832029569233108,0.0001,True,BASELINE_PASS,"lowest marginal DATA PER, then index",exact
+external_only,external_only,B1,fixedK,35.0,35,m1ffffffefd,Markov,1.2175120261405204e-07,0.007805358267058483,0.0001,True,BASELINE_PASS,"lowest marginal DATA PER, then index",reduced
+external_only,external_only,B1,fixedK,34.0,34,m0ffffffefd,Markov,1.6170812362633484e-05,0.0057659406531543125,0.0001,True,BASELINE_PASS,"lowest marginal DATA PER, then index",reduced
+external_only,external_only,B1,fixedK,33.0,33,m0fffffbefd,Markov,2.2491051610625088e-05,0.005075772391097716,0.0001,True,BASELINE_PASS,"lowest marginal DATA PER, then index",reduced
+external_only,external_only,B1,maxK,NA,37,m1fffffffff,independent,3.698872494155597e-08,0.007722191905775623,0.0001,True,FEASIBLE,"largest passing K, minimum risk, tuple",exact
+external_only,external_only,B2,fixedK,37.0,37,m1fffffffff,independent,3.698872494155597e-08,0.007722191905775623,0.0001,True,FEASIBLE,"minimum risk, tuple",exact
+external_only,external_only,B2,fixedK,36.0,36,m1ffffffffb,independent,3.154201766468756e-08,0.008027975276571581,0.0001,True,FEASIBLE,"minimum risk, tuple",exact
+external_only,external_only,B2,fixedK,35.0,35,m1fdfffbfff,independent,5.474960408426568e-09,0.005626590041555967,0.0001,True,FEASIBLE,"minimum risk, tuple",reduced
+external_only,external_only,B2,fixedK,34.0,34,m1fdffffcff,independent,4.879453228332946e-09,0.006515677888380399,0.0001,True,FEASIBLE,"minimum risk, tuple",reduced
+external_only,external_only,B2,fixedK,33.0,33,m1ffffffe73,independent,1.8578793828018224e-09,0.007334863973684431,0.0001,True,FEASIBLE,"minimum risk, tuple",reduced
+external_only,external_only,B2,maxK,NA,37,m1fffffffff,independent,3.698872494155597e-08,0.007722191905775623,0.0001,True,FEASIBLE,"largest passing K, minimum risk, tuple",exact
+external_only,external_only,B3,fixedK,37.0,37,m1fffffffff,Markov,9.863268000120858e-08,0.007774161397859044,0.0001,True,FEASIBLE,"minimum risk, tuple",exact
+external_only,external_only,B3,fixedK,36.0,36,m1ffffffffb,Markov,7.345037267828073e-08,0.008045516710039584,0.0001,True,FEASIBLE,"minimum risk, tuple",exact
+external_only,external_only,B3,fixedK,35.0,35,m1fdfffbfff,Markov,1.753538918688559e-08,0.005638617112014375,0.0001,True,FEASIBLE,"minimum risk, tuple",reduced
+external_only,external_only,B3,fixedK,34.0,34,m1fdffffcff,Markov,1.484540866877946e-08,0.006522011518318764,0.0001,True,FEASIBLE,"minimum risk, tuple",reduced
+external_only,external_only,B3,fixedK,33.0,33,m1ffffffe73,Markov,3.840664017577351e-09,0.007335021747060779,0.0001,True,FEASIBLE,"minimum risk, tuple",reduced
+external_only,external_only,B3,maxK,NA,37,m1fffffffff,Markov,9.863268000120858e-08,0.007774161397859044,0.0001,True,FEASIBLE,"largest passing K, minimum risk, tuple",exact
+external_only,external_only,B4,fixedK,37.0,37,m1fffffffff,Markov,9.863268000120858e-08,0.007774161397859044,0.0001,True,FEASIBLE,"minimum duplicates, risk, tuple",exact
+external_only,external_only,B4,fixedK,36.0,36,m0fffffffff,Markov,8.083280072369915e-08,0.0057933957044575225,0.0001,True,FEASIBLE,"minimum duplicates, risk, tuple",exact
+external_only,external_only,B4,fixedK,35.0,35,m0fffffbfff,Markov,4.141328666477671e-08,0.005002494927627194,0.0001,True,FEASIBLE,"minimum duplicates, risk, tuple",reduced
+external_only,external_only,B4,fixedK,34.0,34,m0fdfffbfff,Markov,5.413803173248079e-08,0.004221355979549219,0.0001,True,FEASIBLE,"minimum duplicates, risk, tuple",reduced
+external_only,external_only,B4,fixedK,33.0,33,m0fdfffbfbf,Markov,4.371201564730484e-08,0.003726844802544395,0.0001,True,FEASIBLE,"minimum duplicates, risk, tuple",reduced
+external_only,external_only,B4,maxK,NA,37,m1fffffffff,Markov,9.863268000120858e-08,0.007774161397859044,0.0001,True,FEASIBLE,"largest passing K, minimum duplicates, risk, tuple",exact
+local_only,local_only,B0,fixedK,37.0,37,m1fffffffff,Markov,2.965029106341766e-09,0.04503519778298808,0.0001,True,BASELINE_PASS,all channels,exact
+local_only,local_only,B1,fixedK,37.0,37,m1fffffffff,Markov,2.965029106341766e-09,0.04503519778298808,0.0001,True,BASELINE_PASS,"lowest marginal DATA PER, then index",exact
+local_only,local_only,B1,fixedK,36.0,36,m1ffffffffd,Markov,1.1111329731721708e-10,0.041428545898543154,0.0001,True,BASELINE_PASS,"lowest marginal DATA PER, then index",exact
+local_only,local_only,B1,fixedK,35.0,35,m1ffffffefd,Markov,8.802218555947464e-11,0.042542838638478526,0.0001,True,BASELINE_PASS,"lowest marginal DATA PER, then index",reduced
+local_only,local_only,B1,fixedK,34.0,34,m0ffffffefd,Markov,2.4488585654059123e-12,0.03421372074182615,0.0001,True,BASELINE_PASS,"lowest marginal DATA PER, then index",reduced
+local_only,local_only,B1,fixedK,33.0,33,m0fffffbefd,Markov,2.897512359049344e-12,0.03573726882725579,0.0001,True,BASELINE_PASS,"lowest marginal DATA PER, then index",reduced
+local_only,local_only,B1,maxK,NA,37,m1fffffffff,independent,2.965029106341766e-09,0.042782794323960316,0.0001,True,FEASIBLE,"largest passing K, minimum risk, tuple",exact
+local_only,local_only,B2,fixedK,37.0,37,m1fffffffff,independent,2.965029106341766e-09,0.042782794323960316,0.0001,True,FEASIBLE,"minimum risk, tuple",exact
+local_only,local_only,B2,fixedK,36.0,36,m1fffffbfff,independent,9.208967395995625e-11,0.042113185120026424,0.0001,True,FEASIBLE,"minimum risk, tuple",exact
+local_only,local_only,B2,fixedK,35.0,35,m0fffffbfff,independent,1.2787251803325202e-12,0.03317027840324773,0.0001,True,FEASIBLE,"minimum risk, tuple",reduced
+local_only,local_only,B2,fixedK,34.0,34,m0ffffffcff,independent,1.4511679916533763e-12,0.03336001647177704,0.0001,True,FEASIBLE,"minimum risk, tuple",reduced
+local_only,local_only,B2,fixedK,33.0,33,m0fffdfbeff,independent,2.552547179085735e-13,0.0327615280506637,0.0001,True,FEASIBLE,"minimum risk, tuple",reduced
+local_only,local_only,B2,maxK,NA,37,m1fffffffff,independent,2.965029106341766e-09,0.042782794323960316,0.0001,True,FEASIBLE,"largest passing K, minimum risk, tuple",exact
+local_only,local_only,B3,fixedK,37.0,37,m1fffffffff,Markov,2.965029106341766e-09,0.04503519778298808,0.0001,True,FEASIBLE,"minimum risk, tuple",exact
+local_only,local_only,B3,fixedK,36.0,36,m1fffffbfff,Markov,9.208967395995625e-11,0.043575625044198006,0.0001,True,FEASIBLE,"minimum risk, tuple",exact
+local_only,local_only,B3,fixedK,35.0,35,m0fffffbfff,Markov,1.2787251803325202e-12,0.033276004917415614,0.0001,True,FEASIBLE,"minimum risk, tuple",reduced
+local_only,local_only,B3,fixedK,34.0,34,m0ffffffcff,Markov,1.4511679916533763e-12,0.034223630329002545,0.0001,True,FEASIBLE,"minimum risk, tuple",reduced
+local_only,local_only,B3,fixedK,33.0,33,m0fffdfbeff,Markov,2.552547179085735e-13,0.03380629347192999,0.0001,True,FEASIBLE,"minimum risk, tuple",reduced
+local_only,local_only,B3,maxK,NA,37,m1fffffffff,Markov,2.965029106341766e-09,0.04503519778298808,0.0001,True,FEASIBLE,"largest passing K, minimum risk, tuple",exact
+local_only,local_only,B4,fixedK,37.0,37,m1fffffffff,Markov,2.965029106341766e-09,0.04503519778298808,0.0001,True,FEASIBLE,"minimum duplicates, risk, tuple",exact
+local_only,local_only,B4,fixedK,36.0,36,m0fffffffff,Markov,1.4830492550103861e-10,0.034464556002369126,0.0001,True,FEASIBLE,"minimum duplicates, risk, tuple",exact
+local_only,local_only,B4,fixedK,35.0,35,m0fffffdfff,Markov,1.1563027752777466e-10,0.029122448791171554,0.0001,True,FEASIBLE,"minimum duplicates, risk, tuple",reduced
+local_only,local_only,B4,fixedK,34.0,34,m0fffbfdfff,Markov,1.4726757136592402e-10,0.029108365852585413,0.0001,True,FEASIBLE,"minimum duplicates, risk, tuple",reduced
+local_only,local_only,B4,fixedK,33.0,33,m0fdfff5fff,Markov,2.4564768905528284e-10,0.026752352145795123,0.0001,True,FEASIBLE,"minimum duplicates, risk, tuple",reduced
+local_only,local_only,B4,maxK,NA,37,m1fffffffff,Markov,2.965029106341766e-09,0.04503519778298808,0.0001,True,FEASIBLE,"largest passing K, minimum duplicates, risk, tuple",exact
+combined,combined,B0,fixedK,37.0,37,m1fffffffff,Markov,9.863268000120858e-08,0.051098206187341705,0.0001,True,BASELINE_PASS,all channels,exact
+combined,combined,B1,fixedK,37.0,37,m1fffffffff,Markov,9.863268000120858e-08,0.051098206187341705,0.0001,True,BASELINE_PASS,"lowest marginal DATA PER, then index",exact
+combined,combined,B1,fixedK,36.0,36,m1ffffffffd,Markov,8.202001927735941e-08,0.04830437013796032,0.0001,True,BASELINE_PASS,"lowest marginal DATA PER, then index",exact
+combined,combined,B1,fixedK,35.0,35,m1ffffffefd,Markov,1.2175120261405204e-07,0.04908438209175488,0.0001,True,BASELINE_PASS,"lowest marginal DATA PER, then index",reduced
+combined,combined,B1,fixedK,34.0,34,m0ffffffefd,Markov,1.6170812362633484e-05,0.040462944470538095,0.0001,True,BASELINE_PASS,"lowest marginal DATA PER, then index",reduced
+combined,combined,B1,fixedK,33.0,33,m0fffffbefd,Markov,2.2491051610625088e-05,0.042126741438708495,0.0001,True,BASELINE_PASS,"lowest marginal DATA PER, then index",reduced
+combined,combined,B1,maxK,NA,37,m1fffffffff,independent,3.698872494155597e-08,0.04845894459588511,0.0001,True,FEASIBLE,"largest passing K, minimum risk, tuple",exact
+combined,combined,B2,fixedK,37.0,37,m1fffffffff,independent,3.698872494155597e-08,0.04845894459588511,0.0001,True,FEASIBLE,"minimum risk, tuple",exact
+combined,combined,B2,fixedK,36.0,36,m1ffffffffb,independent,3.154201766468756e-08,0.05078976590056833,0.0001,True,FEASIBLE,"minimum risk, tuple",exact
+combined,combined,B2,fixedK,35.0,35,m1fdfffbfff,independent,5.474960408426568e-09,0.047800373673821187,0.0001,True,FEASIBLE,"minimum risk, tuple",reduced
+combined,combined,B2,fixedK,34.0,34,m1fdffffcff,independent,4.879453228332946e-09,0.045304033360236945,0.0001,True,FEASIBLE,"minimum risk, tuple",reduced
+combined,combined,B2,fixedK,33.0,33,m1ffffffe73,independent,1.8578793828018224e-09,0.051249579940190394,0.0001,True,FEASIBLE,"minimum risk, tuple",reduced
+combined,combined,B2,maxK,NA,37,m1fffffffff,independent,3.698872494155597e-08,0.04845894459588511,0.0001,True,FEASIBLE,"largest passing K, minimum risk, tuple",exact
+combined,combined,B3,fixedK,37.0,37,m1fffffffff,Markov,9.863268000120858e-08,0.051098206187341705,0.0001,True,FEASIBLE,"minimum risk, tuple",exact
+combined,combined,B3,fixedK,36.0,36,m1ffffffffb,Markov,7.345037267828073e-08,0.052960247114679816,0.0001,True,FEASIBLE,"minimum risk, tuple",exact
+combined,combined,B3,fixedK,35.0,35,m1fdfffbfff,Markov,1.753538918688559e-08,0.05113513234861534,0.0001,True,FEASIBLE,"minimum risk, tuple",reduced
+combined,combined,B3,fixedK,34.0,34,m1fdffffcff,Markov,1.484540866877946e-08,0.04651706460366717,0.0001,True,FEASIBLE,"minimum risk, tuple",reduced
+combined,combined,B3,fixedK,33.0,33,m1ffffffe73,Markov,3.840664017577351e-09,0.054172709943781906,0.0001,True,FEASIBLE,"minimum risk, tuple",reduced
+combined,combined,B3,maxK,NA,37,m1fffffffff,Markov,9.863268000120858e-08,0.051098206187341705,0.0001,True,FEASIBLE,"largest passing K, minimum risk, tuple",exact
+combined,combined,B4,fixedK,37.0,37,m1fffffffff,Markov,9.863268000120858e-08,0.051098206187341705,0.0001,True,FEASIBLE,"minimum duplicates, risk, tuple",exact
+combined,combined,B4,fixedK,36.0,36,m0fffffffff,Markov,8.083280072369915e-08,0.040915030935152814,0.0001,True,FEASIBLE,"minimum duplicates, risk, tuple",exact
+combined,combined,B4,fixedK,35.0,35,m0fffffbfff,Markov,4.141328666477671e-08,0.03973208336413905,0.0001,True,FEASIBLE,"minimum duplicates, risk, tuple",reduced
+combined,combined,B4,fixedK,34.0,34,m0ffffffebf,Markov,2.0557943468934082e-08,0.03958320121126498,0.0001,True,FEASIBLE,"minimum duplicates, risk, tuple",reduced
+combined,combined,B4,fixedK,33.0,33,m0fdffffeef,Markov,3.63383985922312e-08,0.03811882459936969,0.0001,True,FEASIBLE,"minimum duplicates, risk, tuple",reduced
+combined,combined,B4,maxK,NA,37,m1fffffffff,Markov,9.863268000120858e-08,0.051098206187341705,0.0001,True,FEASIBLE,"largest passing K, minimum duplicates, risk, tuple",exact

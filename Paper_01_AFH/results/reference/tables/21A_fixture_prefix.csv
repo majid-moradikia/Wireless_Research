@@ -1,0 +1,13 @@
+policy,continuation,prefix_end,label,label_at_activation,incumbent,chosen,pending_event,applied_at_105,next_chosen,status
+B0,0,100,combined,combined,0,0,-1,0,0,PASS
+B0,1,100,combined,quiet,0,0,-1,0,0,PASS
+B1-A,0,100,combined,combined,0,0,-1,0,0,PASS
+B1-A,1,100,combined,quiet,0,0,-1,0,0,PASS
+B2-A,0,100,combined,combined,0,0,-1,0,0,PASS
+B2-A,1,100,combined,quiet,0,0,-1,0,0,PASS
+B3-Direct,0,100,combined,combined,0,15,105,15,0,PASS
+B3-Direct,1,100,combined,quiet,0,15,105,15,0,PASS
+B5-R,0,100,combined,combined,0,15,105,15,15,PASS
+B5-R,1,100,combined,quiet,0,15,105,15,15,PASS
+B5-T,0,100,combined,combined,0,8,105,8,8,PASS
+B5-T,1,100,combined,quiet,0,8,105,8,8,PASS

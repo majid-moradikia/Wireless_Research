@@ -1,0 +1,559 @@
+{
+  "20": {
+    "source_config_sha256": "5ca995d3540e86f38ba6da61edbe41eccc27b219831a777475c50c670f9cb1eb",
+    "schema_version": "paper01-stage20-pilot-v1",
+    "kernel_calibration": {
+      "duration_per_interval_us": 1000,
+      "paths_per_enabled_source_per_positive_boundary_state_pair": 512,
+      "method": "Exact individual-source CTMC paths conditioned on 1 ms boundary states; pair independent source paths by index; exact endpoint transition weights; skip impossible pairs; distinct seeds.",
+      "seed_external": 2001,
+      "seed_collocated": 2002,
+      "stationary_prior": true,
+      "known_synthetic_parameters": true,
+      "notes": "No causal estimation claim. Preserve joint DATA and ACK overlap within each subevent, no held paths used in calibration.",
+      "sensitivity_seed_external": 2101,
+      "sensitivity_seed_collocated": 2102,
+      "sensitivity_scope": "Recompute kernel with independent conditional paths and rescore selected maps only; do not reselect or retune on the audit."
+    },
+    "optimizer": {
+      "epsilon_deadline_miss": 0.0001,
+      "candidate_channel_counts": [
+        37,
+        36,
+        35,
+        34,
+        33
+      ],
+      "exact_candidate_channel_counts": [
+        37,
+        36
+      ],
+      "optional_exact_k35_enabled": false,
+      "reduced_candidate_channel_counts": [
+        35,
+        34,
+        33
+      ],
+      "exclusion_shortlist_size": 12,
+      "shortlist_ranking": "descending max stationary marginal DATA PER over design set; ties descending marginal ACK PER then channel index; common shortlist across policies; preserve mandatory/current exclusions",
+      "policy_b0": "all37",
+      "policy_b1": "one marginal-PER map per K; optional max count using independent estimate",
+      "policy_b2": "independent-subevent risk-only",
+      "policy_b3": "Markov risk-only",
+      "policy_b4": "Markov max feasible K then min expected duplicate tx; tie lower risk then lexicographic enabled channels",
+      "policy_b5": "dynamic finite-horizon controller deferred",
+      "compare_fixed_k_winners_even_if_infeasible": true,
+      "no_feasible_return_status": "NO_FEASIBLE_CANDIDATE_FOUND",
+      "do_not_claim_global_infeasibility_for_reduced_search": true,
+      "candidate_bank_addition": "Include each B1 marginal-PER fixed-K map in the shared bank if absent; deduplicate and log actual bank size.",
+      "tie_break": "Full-precision score, then ascending sorted enabled-channel tuple; reliability feasibility evaluated at full precision."
+    },
+    "finite_horizon": {
+      "primary_activation_counter": 1000,
+      "wraparound_test_activation_counter": 65520,
+      "horizon_events": 50,
+      "holding_duration_us": 500000,
+      "wraparound_test_scope": "selected-map audit only",
+      "all_counter_comparison_enabled": false
+    },
+    "replay": {
+      "matched_horizon_repetitions": 128,
+      "matched_horizon_events_per_repetition": 50,
+      "matched_horizon_reset_counter": 1000,
+      "matched_replay_seed": 3001,
+      "static_chronological_sessions": 3,
+      "static_session_duration_us": 60000000,
+      "static_session_seeds": [
+        3101,
+        3102,
+        3103
+      ],
+      "static_counter_starts": [
+        1000,
+        21845,
+        65520
+      ],
+      "packet_outcome_seed": 4001,
+      "selection_locked_before_replay": true,
+      "use_same_realized_environment_and_packet_uniforms_per_paired_method": true,
+      "common_data_ack_uniforms_are_independent_streams": true,
+      "exact_conditional_risk_and_duplicate_means_primary": true,
+      "sampled_outcomes_diagnostic_only": true,
+      "replay_maps": "Dedup fixed-K/selected winners for matched-H replay; chronological replay only constrained winners plus all37. Detailed logs first 50 events of selected chronological sessions."
+    }
+  },
+  "20B": {
+    "source_config_sha256": "240948551538fca7fdf79bb0071d2495bfde576ea70eb35f9adc7e3500553a79",
+    "schema_version": "paper01-20B-counter-horizon-v1",
+    "validation_seeds": [
+      1,
+      17,
+      126,
+      20201217,
+      20201218
+    ],
+    "kernel_calibration": {
+      "duration_per_interval_us": 1000,
+      "paths_per_enabled_source_per_positive_boundary_state_pair": 512,
+      "method": "Exact individual-source CTMC paths conditioned on 1 ms boundary states; pair independent source paths by index; exact endpoint transition weights; skip impossible pairs; distinct seeds.",
+      "seed_external": 2001,
+      "seed_collocated": 2002,
+      "stationary_prior": true,
+      "known_synthetic_parameters": true,
+      "notes": "No causal estimation claim. Preserve joint DATA and ACK overlap within each subevent, no held paths used in calibration.",
+      "sensitivity_seed_external": 2201,
+      "sensitivity_seed_collocated": 2202,
+      "sensitivity_scope": "Frozen held H50 maps only. No reselection.",
+      "sensitivity_paths_per_positive_pair": 2048
+    },
+    "optimizer": {
+      "epsilon_deadline_miss": 0.0001,
+      "exact_candidate_channel_counts": [
+        37,
+        36
+      ],
+      "order": "all37 then K36 sorted by ascending enabled tuple, no fallback",
+      "B0": "all37 regardless of feasibility",
+      "B1": "ascending marginal DATA PER then index, independent screen",
+      "B2": "independent minimum risk",
+      "B3": "Markov minimum risk",
+      "B4": "Markov minimum feasible duplicates then risk",
+      "fixed36": "B1 diagnostic, B2/B3 retain unconstrained risk minima if none feasible, B4 unavailable"
+    },
+    "finite_horizon": {
+      "H": [
+        10,
+        50,
+        100,
+        200
+      ],
+      "starts": "every 0..65535, circular",
+      "cycle": 65536,
+      "arithmetic": "float64 block suffix plus prefix, no clipping. Direct fsum within 1e-15 of threshold, on possible minima ties (1e-12 relative guard), and for all H50 full-map Markov windows. No tolerance added to comparisons."
+    },
+    "replay": {
+      "master_seed": 20201217,
+      "seed_sequence": "[20201217,c0,episode,stream,20]",
+      "streams": [
+        "external",
+        "collocated",
+        "DATA",
+        "ACK",
+        "recognition"
+      ],
+      "engine": "NumPy PCG64",
+      "H": 50,
+      "episodes": 64,
+      "primary": [
+        0,
+        2048,
+        4096,
+        6144,
+        8192,
+        10240,
+        12288,
+        14336,
+        16384,
+        18432,
+        20480,
+        22528,
+        24576,
+        26624,
+        28672,
+        30720,
+        32768,
+        34816,
+        36864,
+        38912,
+        40960,
+        43008,
+        45056,
+        47104,
+        49152,
+        51200,
+        53248,
+        55296,
+        57344,
+        59392,
+        61440,
+        63488
+      ],
+      "targeted": "Greedy global |R-epsilon| then c0 on external_only all37 Markov H50. Up to four strictly below and four strictly above. All circular distances >=50.",
+      "uncertainty": "95% two-sided t, 63 df, across episode means or paired differences, pointwise"
+    }
+  },
+  "20C": {
+    "source_config_sha256": "e7670edcc894680177484de08bb4525df4df6486a5b16d60bb5ecd4f334c89fb",
+    "schema_version": "paper01-20C-objective-disagreement-v1",
+    "validation_seeds": [
+      1,
+      17,
+      126,
+      20201217,
+      20201218
+    ],
+    "kernel_calibration": {
+      "duration_per_interval_us": 1000,
+      "paths_per_enabled_source_per_positive_boundary_state_pair": 512,
+      "method": "Exact individual-source CTMC paths conditioned on 1 ms boundary states; pair independent source paths by index; exact endpoint transition weights; skip impossible pairs; distinct seeds.",
+      "seed_external": 2001,
+      "seed_collocated": 2002,
+      "stationary_prior": true,
+      "known_synthetic_parameters": true,
+      "notes": "No causal estimation claim. Preserve joint DATA and ACK overlap within each subevent, no held paths used in calibration.",
+      "sensitivity_seed_external": 2201,
+      "sensitivity_seed_collocated": 2202,
+      "sensitivity_scope": "Frozen held H50 maps only. No reselection.",
+      "sensitivity_paths_per_positive_pair": 2048,
+      "audit_paths_per_positive_pair": 8192,
+      "audit_seed_external": 2301,
+      "audit_seed_collocated": 2302,
+      "stored_primary": "baseline/bridges_primary.npz",
+      "stored_sensitivity": "baseline/bridges_audit.npz",
+      "scope": "Only frozen maps and windows rescored."
+    },
+    "optimizer": {
+      "epsilon_deadline_miss": 0.0001,
+      "exact_candidate_channel_counts": [
+        37,
+        36
+      ],
+      "order": "all37 then K36 sorted by ascending enabled tuple, no fallback",
+      "B0": "all37 regardless of feasibility",
+      "B1": "ascending marginal DATA PER then index, independent screen",
+      "B2": "independent minimum risk",
+      "B3": "Markov minimum risk",
+      "fixed36": "As Stage 20B. B4-D and B4-T unavailable if none pass. Retained failures excluded from replay except B0.",
+      "B4-D": "Markov minimum feasible duplicates then risk",
+      "B4-T": "Markov feasible at largest K then minimum total DATA, duplicates, risk, enabled tuple"
+    },
+    "finite_horizon": {
+      "H": [
+        50
+      ],
+      "starts": "every 0..65535, circular",
+      "cycle": 65536,
+      "arithmetic": "float64 block suffix plus prefix, no clipping. Direct fsum within 1e-15 of threshold, on possible minima ties (1e-12 relative guard), and for all H50 full-map Markov windows. No tolerance added to comparisons.",
+      "duration_ms": 500,
+      "selected_metrics": [
+        "risk",
+        "dup",
+        "data",
+        "unconfirmed",
+        "response",
+        "received_unconfirmed"
+      ],
+      "tie_guard": "Relative 1e-12 invokes fsum. No tolerance in comparisons."
+    },
+    "replay": {
+      "master_seed": 20261217,
+      "seed_sequence": "[20261217,c0,episode,stream,20]",
+      "streams": [
+        "external",
+        "collocated",
+        "DATA",
+        "ACK",
+        "recognition"
+      ],
+      "engine": "NumPy PCG64",
+      "H": 50,
+      "episodes": {
+        "primary": 128,
+        "diagnostic": 512
+      },
+      "primary": [
+        0,
+        2048,
+        4096,
+        6144,
+        8192,
+        10240,
+        12288,
+        14336,
+        16384,
+        18432,
+        20480,
+        22528,
+        24576,
+        26624,
+        28672,
+        30720,
+        32768,
+        34816,
+        36864,
+        38912,
+        40960,
+        43008,
+        45056,
+        47104,
+        49152,
+        51200,
+        53248,
+        55296,
+        57344,
+        59392,
+        61440,
+        63488
+      ],
+      "uncertainty": "95% pointwise untruncated t interval on independent episode means or paired differences, df n-1",
+      "diagnostic": {
+        "scenarios": [
+          "external_only",
+          "combined"
+        ],
+        "criteria": "Combined natural B2 independent pass, B2 Markov fail, B3 feasible. Exact fsum H50 from Stage 20B event arrays.",
+        "strata": [
+          "(1,1.1]",
+          "(1.1,1.5]",
+          "(1.5,infinity)"
+        ],
+        "order": [
+          "ratio",
+          "c0"
+        ],
+        "rule": "0-based floor((j+.5)*n/8), nearest available rank, then lower rank, c0. All circular distances >= 50. First selected rank per stratum illustrates event order."
+      },
+      "pass_rule": "upper <= 1e-4 pass, lower > 1e-4 fail, else ambiguous"
+    }
+  },
+  "21A": {
+    "source_config_sha256": "b45f67e798cfbcd113230ce103218704548eb7bf78e176b3fc9d7e3a1c9d93c7",
+    "schema_version": "paper01-stage21a-chronological-v1",
+    "validation_seeds": [
+      1,
+      17,
+      126,
+      20201217,
+      20201218
+    ],
+    "kernel_calibration": {
+      "duration_per_interval_us": 1000,
+      "paths_per_enabled_source_per_positive_boundary_state_pair": 512,
+      "method": "Exact individual-source CTMC paths conditioned on 1 ms boundary states; pair independent source paths by index; exact endpoint transition weights; skip impossible pairs; distinct seeds.",
+      "seed_external": 2001,
+      "seed_collocated": 2002,
+      "stationary_prior": true,
+      "known_synthetic_parameters": true,
+      "notes": "No causal estimation claim. Preserve joint DATA and ACK overlap within each subevent, no held paths used in calibration.",
+      "stored_primary": "baseline/bridges_primary.npz",
+      "scope": "Original 512 paths for verification. Selections reuse original event arrays."
+    },
+    "clock": {
+      "session_events": 6000,
+      "seconds": 60,
+      "start_counters": [
+        0,
+        2048,
+        4096,
+        6144,
+        8192,
+        10240,
+        12288,
+        14336,
+        16384,
+        18432,
+        20480,
+        22528,
+        24576,
+        26624,
+        28672,
+        30720,
+        32768,
+        34816,
+        36864,
+        38912,
+        40960,
+        43008,
+        45056,
+        47104,
+        49152,
+        51200,
+        53248,
+        55296,
+        57344,
+        59392,
+        61440,
+        63488
+      ],
+      "control_every_events": 50,
+      "H": 50,
+      "L": 5,
+      "epsilon": 0.0001,
+      "activation": "joint before first subevent",
+      "initial": "all37",
+      "startup": 5,
+      "complete_epochs": 119,
+      "partial_tail": 45
+    },
+    "profiles": {
+      "scenario_order": [
+        "quiet",
+        "external_only",
+        "local_only",
+        "combined"
+      ],
+      "S0": {
+        "period": 6000,
+        "boundaries": [
+          0,
+          6000
+        ],
+        "labels": [
+          3
+        ]
+      },
+      "S1": {
+        "period": 1200,
+        "boundaries": [
+          0,
+          173,
+          516,
+          863,
+          1037,
+          1200
+        ],
+        "labels": [
+          0,
+          1,
+          3,
+          2,
+          0
+        ]
+      },
+      "S2": {
+        "period": 200,
+        "boundaries": [
+          0,
+          37,
+          83,
+          127,
+          169,
+          200
+        ],
+        "labels": [
+          0,
+          1,
+          3,
+          2,
+          0
+        ]
+      }
+    },
+    "controller": {
+      "bank": "all37 and 37 single exclusions, lexicographic enabled tuples",
+      "K": [
+        37,
+        36
+      ],
+      "policies": [
+        "B0",
+        "B1-A",
+        "B2-A",
+        "B3-Direct",
+        "B5-R",
+        "B5-T"
+      ],
+      "own_model": [
+        "Markov",
+        "independent",
+        "independent",
+        "Markov",
+        "Markov",
+        "Markov"
+      ],
+      "B0": "static all37, context only, failures recorded without search or fallback",
+      "B1_A": "restricted union of full map, original marginal PER K36 and active incumbent",
+      "risk_order": "largest feasible K, then minimum own risk, then enabled tuple",
+      "B5_T": "largest feasible K, then total DATA, duplicates, Markov risk, enabled tuple",
+      "fallback": "minimum own risk, larger K, enabled tuple. Flag and reset streak.",
+      "guard": [
+        "B1-A",
+        "B2-A",
+        "B5-R",
+        "B5-T"
+      ],
+      "margin_factor": 0.8,
+      "qualifying_checks": 2,
+      "bypass": "if incumbent fails, choose raw immediately and reset streak, retaining five-event lag",
+      "inputs": "current regime, current counter, prior state and immutable own-model activation scores",
+      "scoring": "all H50 activation means by math.fsum. Original nonnegative circular rolling cross-check. No decision tolerance.",
+      "comparison": "B3-Direct has identical B5-R risk objective without guard"
+    },
+    "replay": {
+      "master_seed": 20261218,
+      "generator": "PCG64(SeedSequence([20261218,j,stream,21]))",
+      "streams": [
+        "external",
+        "collocated",
+        "DATA",
+        "ACK",
+        "recognition"
+      ],
+      "source_duration_us": 60000000,
+      "uniform_shape": [
+        6000,
+        4
+      ],
+      "uniform_order": "C absolute n then subevent, one array per packet stream",
+      "hashes": "SHA256 of little-endian float64 in C order. Per-j shared timelines and uniforms across policies and profiles.",
+      "n_independent": 32,
+      "n_profile_sessions": 96,
+      "n_unique_profile_frames": 576000,
+      "n_policy_frames": 3456000
+    },
+    "statistics": {
+      "pointwise": "two-sided untruncated Student t over session means or paired differences by j, df n-1",
+      "recovery": "first qualifying margin check within a reduced-K spell to actual restoration, censor at n=6000",
+      "switch_clock": "most recent regime change within the spell observed by the release decision",
+      "missing": "undefined times omitted with explicit denominators",
+      "stable": "all activation frames match the decision-time label",
+      "stress_plot": "first S2 B5-R transition with forecast pass and trajectory above target, illustrative only"
+    }
+  },
+  "22": {
+    "source_config_sha256": "ce241d12e115406cfc07d3e8083cc440d888665d35edd064a2c618e7a74c84fd",
+    "utc": "2026-12-17T21:56:02.174059+00:00",
+    "profiles": [
+      "S0",
+      "S1",
+      "S2"
+    ],
+    "policies": [
+      "B0",
+      "B1-A",
+      "B2-A",
+      "B5-R"
+    ],
+    "clips": [
+      "speech_1272",
+      "speech_237",
+      "music_piano",
+      "music_band"
+    ],
+    "sessions": 32,
+    "blocks": 28,
+    "frame_count": 208,
+    "ignored_tail": 176,
+    "first_frame": 0,
+    "last_frame": 5823,
+    "policy_indices": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "seed": 20261220,
+    "seed_sequence": [
+      "20261220",
+      "j",
+      "profile_index",
+      "22"
+    ],
+    "conditional_draws": 64,
+    "predeclared": [
+      "S1",
+      0,
+      0
+    ]
+  }
+}

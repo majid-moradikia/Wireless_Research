@@ -1,0 +1,15 @@
+# The manifest hashes shipped bytes, including the original CSV line endings.
+* -text
+*.py diff=python
+*.md diff
+*.csv diff whitespace=cr-at-eol
+*.json whitespace=cr-at-eol
+*.txt whitespace=cr-at-eol
+# Preserve Matplotlib's vector path separators on generated output.
+Paper_01_AFH/results/reference/figures/*.svg whitespace=-blank-at-eol
+*.ipynb diff
+*.png binary
+*.wav binary
+*.npy binary
+*.npz binary
+*.pdf binary

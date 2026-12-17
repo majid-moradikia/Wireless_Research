@@ -1,0 +1,88 @@
+stage,metric,observed,expected,absolute_error,atol,passed
+20,component passes,9.0,9.0,0.0,0.0,True
+20B,external_only H50 B0,56288.0,56288.0,0.0,0.0,True
+20B,external_only H50 B1,60974.0,60974.0,0.0,0.0,True
+20B,external_only H50 B2,62640.0,62640.0,0.0,0.0,True
+20B,external_only H50 B3,65458.0,65458.0,0.0,0.0,True
+20B,external_only B3 n37,56288.0,56288.0,0.0,0.0,True
+20B,external_only B3 n36,9170.0,9170.0,0.0,0.0,True
+20B,external_only B3 n_none,78.0,78.0,0.0,0.0,True
+20B,external_only H50 B4,65458.0,65458.0,0.0,0.0,True
+20B,external_only B4 n37,56288.0,56288.0,0.0,0.0,True
+20B,external_only B4 n36,9170.0,9170.0,0.0,0.0,True
+20B,external_only B4 n_none,78.0,78.0,0.0,0.0,True
+20B,combined H50 B0,56288.0,56288.0,0.0,0.0,True
+20B,combined H50 B1,60974.0,60974.0,0.0,0.0,True
+20B,combined H50 B2,62640.0,62640.0,0.0,0.0,True
+20B,combined H50 B3,65458.0,65458.0,0.0,0.0,True
+20B,combined B3 n37,56288.0,56288.0,0.0,0.0,True
+20B,combined B3 n36,9170.0,9170.0,0.0,0.0,True
+20B,combined B3 n_none,78.0,78.0,0.0,0.0,True
+20B,combined H50 B4,65458.0,65458.0,0.0,0.0,True
+20B,combined B4 n37,56288.0,56288.0,0.0,0.0,True
+20B,combined B4 n36,9170.0,9170.0,0.0,0.0,True
+20B,combined B4 n_none,78.0,78.0,0.0,0.0,True
+20C,B0 mean held risk,3.2847750191255375e-05,3.284775e-05,1.9125537742067933e-13,5.01e-12,True
+20C,B0 available,32.0,32.0,0.0,0.0,True
+20C,B1 mean held risk,2.3028205214539525e-05,2.302821e-05,4.7854604766437835e-12,5.01e-12,True
+20C,B1 available,31.0,31.0,0.0,0.0,True
+20C,B2 mean held risk,2.1549600725175878e-05,2.15496e-05,7.251758770570899e-13,5.01e-12,True
+20C,B2 available,32.0,32.0,0.0,0.0,True
+20C,B3 mean held risk,1.7545196958645457e-05,1.75452e-05,3.0413545420711167e-12,5.01e-12,True
+20C,B3 available,32.0,32.0,0.0,0.0,True
+20C,B4-D mean held risk,1.9626097519665518e-05,1.96261e-05,2.4803344802841985e-12,5.01e-12,True
+20C,B4-D available,32.0,32.0,0.0,0.0,True
+20C,B4-T mean held risk,1.8308541199385947e-05,1.830854e-05,1.1993859478178805e-12,5.01e-12,True
+20C,B4-T available,32.0,32.0,0.0,0.0,True
+20C,n_rows,729.0,729.0,0.0,0.0,True
+20C,n_case_episodes,161664.0,161664.0,0.0,0.0,True
+20C,n_case_frames,8083200.0,8083200.0,0.0,0.0,True
+20C,B3 primary resolved,32.0,32.0,0.0,0.0,True
+20C,B4-D primary resolved,32.0,32.0,0.0,0.0,True
+20C,B4-T primary resolved,32.0,32.0,0.0,0.0,True
+20C,B2 diagnostic false passes,8.0,8.0,0.0,0.0,True
+20C,B2 diagnostic ambiguous,16.0,16.0,0.0,0.0,True
+20C,B3 diagnostic resolved,24.0,24.0,0.0,0.0,True
+21A,n_frames,3456000.0,3456000.0,0.0,0.0,True
+21A,changes,9555.0,9555.0,0.0,0.0,True
+21A,n_complete,68544.0,68544.0,0.0,0.0,True
+21A,session keys,576.0,576.0,0.0,0.0,True
+21A,S0 B0 ppm,72.86711951925905,72.87,0.0028804807409557043,0.00501,True
+21A,S0 B5-R ppm,9.058524800036597,9.06,0.0014751999634032842,0.00501,True
+21A,S0 singleton misses,2.0,2.0,0.0,0.0,True
+21A,S0 longest run,1.0,1.0,0.0,0.0,True
+21A,S1 B0 ppm,51.954858954643285,51.95,0.004858954643282232,0.00501,True
+21A,S1 B5-R ppm,6.283748370564712,6.28,0.0037483705647121113,0.00501,True
+21A,S1 singleton misses,2.0,2.0,0.0,0.0,True
+21A,S1 longest run,1.0,1.0,0.0,0.0,True
+21A,S2 B0 ppm,43.901013342122965,43.9,0.001013342122966776,0.00501,True
+21A,S2 B5-R ppm,5.297185969996757,5.3,0.0028140300032424292,0.00501,True
+21A,S2 singleton misses,1.0,1.0,0.0,0.0,True
+21A,S2 longest run,1.0,1.0,0.0,0.0,True
+21A,S2 includes zero,1.0,1.0,0.0,0.0,True
+22,n,2236416.0,2236416.0,0.0,0.0,True
+22,blocks,10752.0,10752.0,0.0,0.0,True
+22,actual_received_unconfirmed,749.0,749.0,0.0,0.0,True
+22,multi_blocks,0.0,0.0,0.0,0.0,True
+22,B0 observed misses,32.0,32.0,0.0,0.0,True
+22,B1-A observed misses,14.0,14.0,0.0,0.0,True
+22,B2-A observed misses,12.0,12.0,0.0,0.0,True
+22,B5-R observed misses,5.0,5.0,0.0,0.0,True
+22,frozen draws,24576.0,24576.0,0.0,0.0,True
+22,exact adjacent exclusions,340.0,340.0,0.0,0.0,True
+22,expected D intervals,72.0,72.0,0.0,0.0,True
+22,maximum paired discrepancy,2.220446049250313e-16,0.0,2.220446049250313e-16,5e-13,True
+22,B0 minimum reduction %,81.61352373381693,81.6135,2.3733816931326146e-05,5.1e-05,True
+22,B0 maximum reduction %,90.93736317960996,90.9374,3.6820390036496065e-05,5.1e-05,True
+22,B0 negative upper endpoint,12.0,12.0,0.0,0.0,True
+22,B1-A minimum reduction %,50.329417880415676,50.3294,1.788041567607479e-05,5.1e-05,True
+22,B1-A maximum reduction %,73.57971691965433,73.5797,1.6919654328262368e-05,5.1e-05,True
+22,B1-A negative upper endpoint,7.0,7.0,0.0,0.0,True
+22,B2-A minimum reduction %,26.612241150791977,26.6122,4.1150791975752554e-05,5.1e-05,True
+22,B2-A maximum reduction %,68.33820647564256,68.3382,6.475642564396367e-06,5.1e-05,True
+22,B2-A negative upper endpoint,3.0,3.0,0.0,0.0,True
+22,S0 speech1272 B0,145.19625552545295,145.2,0.0037444745470338603,0.00501,True
+22,S0 speech1272 B1-A,61.63895076617146,61.64,0.0010492338285388314,0.00501,True
+22,S0 speech1272 B2-A,36.22274942745871,36.22,0.0027494274587098744,0.00501,True
+22,S0 speech1272 B5-R,18.67982372113809,18.68,0.00017627886191107223,0.00501,True
+22,higher B5-R pair count vs B2-A,3.0,3.0,0.0,0.0,True

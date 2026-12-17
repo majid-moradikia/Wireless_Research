@@ -1,0 +1,9 @@
+scenario,model,ordered_tuples,max_event_error,all37_cycle_mean,all37_H50_above
+quiet,independent,132345,0.0,2.6710594427816773e-05,2112
+quiet,Markov,132345,0.0,2.6710594427816773e-05,2112
+external_only,independent,132345,0.0,5.688892927769534e-05,6456
+external_only,Markov,132345,0.0,6.704601584007075e-05,9248
+local_only,independent,132345,0.0,2.671059442781678e-05,2112
+local_only,Markov,132345,0.0,2.671059442781678e-05,2112
+combined,independent,132345,0.0,5.688892927769534e-05,6456
+combined,Markov,132345,0.0,6.704601584007075e-05,9248

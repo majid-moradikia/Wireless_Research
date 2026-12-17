@@ -1,0 +1,150 @@
+Stage 20
+PASS 20  115 members, CRC and SHA-256  53e4f7a957988e5517ca64b6f22ebd3983d385e298b91a9f56363953a6f2cdd9
+PASS sampled NAK, duplicate recognition, early stopping and run boundaries
+PASS paired forward-only invariance across reverse conditions, sampled delivery and visits
+PASS paired forward-only invariance across reverse conditions, sampled delivery and visits
+PASS all frozen inputs and selected maps still match lock.
+PASS manifest lock, complete V01-V09, production kernel endpoints and rejection counts
+PASS all bank memberships and full-precision risk flags, 48 B2/B3 checks and 24 B4 reference selections
+PASS 600 logged events, 2,400 ordered potential attempts, max explicit tree error 3.775e-15
+PASS 51 scenario/map pairs x 128 disjoint episode IDs, comparison means, all stream and audit counts
+PASS all 12 long session risk means reconstructed from saved RF, scalar CSA and DATA product
+PASS bank_summary.csv  20 data rows
+PASS selections.csv  100 data rows
+PASS matched_summary.csv  357 data rows
+PASS paired_differences.csv  504 data rows
+PASS long_summary.csv  28 data rows
+PASS long_risk_concentration.csv  12 data rows
+
+Stage 20B
+PASS 20B  147 members, CRC and SHA-256  e5c80b6edd440fa866322905afb044e80677aa17a02e5e548270da6d4bf7cf78
+PASS byte-identical Stage 20 modules and reference results from signed-off pilot manifest
+PASS sampled NAK, duplicate recognition, early stopping and run boundaries
+PASS circular fixtures H=1..7, equality and next float, exact ties, failed screens, diagnostic K36 and unavailable B4
+PASS all37 H=50 c0=1000, 56 prior scalar results, max error 0
+PASS 38 legal maps, all 2,490,368 ordered event paths, 132,345 distinct tuples, scalar wrap checks
+PASS reverse-only forward invariance, max absolute error 1.1102230246251565e-16
+PASS reverse-only forward invariance, max absolute error 0.0
+PASS 6080 map/model/H/metric identities, max absolute cycle error 1.332e-15, max direct error 1.776e-15
+PASS direct selection cross-check, 1440 policy records including any unavailable
+PASS held path and packet provenance, exact forward delivery, paired reverse invariance, state mass, no false ACK and stopping
+PASS both locks, prior reproduction, full-cycle checks and all paired replays.
+PASS input_hashes 74 SHA-256 entries
+PASS selection_lock 37 SHA-256 entries
+PASS held_inputs_lock 3 SHA-256 entries
+PASS 16 compressed selection arrays, all 9,437,184 policy records vs flags and coverage, 136 independent direct-sum case checks
+PASS primary grid, threshold selection and circular separation, 5,120 RF spans hashes, held conditional means and bridge audit sizes
+PASS web_audit.csv  4 data rows
+PASS pilot_regression.csv  56 data rows
+PASS coverage.csv  144 data rows
+PASS screening.csv  16 data rows
+PASS tradeoffs.csv  384 data rows
+PASS held_counts.csv  200 data rows
+PASS held_paired_summary.csv  560 data rows
+
+Stage 20C
+PASS 20C  191 members, CRC and SHA-256  c312e7892ff345e4c12af21cb5fc1c1a21a694cb088d6a58fd6794bac045b3b0
+PASS 118 code, instructions and baseline hashes. Stage 20B manifest c901c4e6b11d0693b1e99176e3e65c1a2ce868cb3f63ad15ddc84bd39de39160
+PASS circular fixtures H=1..7, equality and next float, exact ties, failed screens, diagnostic K36 and unavailable B4
+PASS sampled NAK, duplicate recognition, early stopping and run boundaries
+PASS B4-T K, inclusive epsilon, next float, T/D/risk/tuple ties and no-feasible fixtures
+PASS 38 masks, all 2,490,368 original CSA #2 tuples and scalar wrap checks
+PASS 1520 circular window checks, direct max error 8.881784197001252e-16
+PASS every supplied reference to displayed precision, inclusive feasibility, exact objectives
+PASS all 38 maps by direct summation: 238 scenario/start tests, 1936 policy rows, 6 unavailable, 729 distinct held records
+PASS 512 locked calibration, 729 distinct map/start/scenario keys, both estimators
+PASS 2048 locked calibration, 729 distinct map/start/scenario keys, both estimators
+PASS 8192 locked calibration, 729 distinct map/start/scenario keys, both estimators
+PASS 81,920 new, 12,800 prior and 6 bridge PCG64 states distinct. All 2,048 matched primary episode inputs changed.
+PASS new vs Stage 20B episode diagnostics on 30,912 shared primary scenario / start / map / episode keys.
+PASS 16,384 independent H50 episodes, 819,200 unique frame positions, 161,664 scenario/map episode evaluations. Paired path and packet hashes, chronological delivery, state mass, no false ACK and stopping verified.
+PASS both locks, source, archived inputs and figure inventory. Selection lock SHA256 e7b93e65226eb291fb3929c1708db0e7d0e6779ae2d758d377db68f5c74f4fa3
+PASS input_hashes 118 SHA-256 values
+PASS selection_lock 21 SHA-256 values
+PASS held_inputs_lock 4 SHA-256 values
+PASS severity ranks, distances, grid and 24 diagnostic starts
+PASS 2,883,584 policy records, all Stage 20B decisions and feasible-set inequalities
+PASS 729 distinct frozen cases, all three calibration contrasts and status changes
+PASS input lock, 16,384 RF episodes, 741,877 ON intervals in 32,768 source hashes
+PASS 1,936 policy rows, 729 cases, 416 distinct forward risks, 161,664 episode records, means, intervals, classifications and errors
+PASS 327,680 exact left-minus-right paired episode vectors, all contrast means and intervals
+PASS 2,400 ordered diagnostic events, 50-event means and episode-zero risk products
+PASS reference_audit.csv  15 data rows
+PASS coverage.csv  44 data rows
+PASS objective_summary.csv  24 data rows
+PASS objective_pairs.csv  144 data rows
+PASS diagnostic_targets.csv  24 data rows
+PASS held_counts.csv  248 data rows
+PASS held_policy_summary.csv  770 data rows
+PASS held_paired_summary.csv  560 data rows
+PASS calibration_summary.csv  24 data rows
+
+Stage 21A
+PASS 21A  240 members, CRC and SHA-256  6d0e3407312f8e3d3e65153be5839c0890444dddb8eaac2c2bdfc1c270b2883e
+PASS 117 pinned or recorded source and input hashes. Stage 20C manifest 328399268c5f054d2c660083c3fbf6ca72380d20b106c2d6ee5fac98d9d4329d
+PASS sampled NAK, duplicate recognition, early stopping and run boundaries
+PASS circular fixtures H=1..7, equality and next float, exact ties, failed screens, diagnostic K36 and unavailable B4
+PASS all 38 masks and 2,490,368 sequences against CSA #2, scalar counter wrap
+PASS 5850480 direct fsum scalar checks, max rolling discrepancy 1.1102230246251565e-15 cache bytes 46803840 first combined empty bank 31819
+PASS guard and bypass Four guarded policies. Margin equality, next float, interrupted streaks, urgent and fallback resets.
+PASS B1 retention Restricted proposal, changing proposal, incumbent-only rescue and restricted least-risk fallback.
+PASS lexicographic objectives K first, T then D then risk, exact tuple tie, inclusive threshold and direct restoration.
+PASS joint activation and wrap [(0, 65533, 0), (1, 65534, 0), (2, 65535, 0), (3, 0, 0), (4, 1, 0), (5, 2, 1)] then no request for identical map
+PASS first empty combined bank c0=31814 ca=31819 least risk 0.0001056804016652 map index 8
+PASS prefix invariance All six policies match through n=100. A change at 101 cannot replace a pending map at 105.
+PASS independent scalar snapshot reconstruction 69120 assessments and 3456000 endpoint-synchronized active maps; no overwritten updates
+PASS no-regime-change Markov reconstruction on 41856 complete epochs, max error 0.0
+PASS 32 uninterrupted 60 s path pairs, 96 packet planes, 160 distinct stream states separate from both calibration streams. Scalar overlap checks 106752 max error 0.0
+PASS chronological held recursion, shared path and packet hashes, both forward invariances, 2 counter wraps and no false ACK over 3,456,000 policy frames.
+PASS 8/32 chronological grids, complete epoch timing, actual active K and ex post risk checks
+PASS 16/32 chronological grids, complete epoch timing, actual active K and ex post risk checks
+PASS 24/32 chronological grids, complete epoch timing, actual active K and ex post risk checks
+PASS 32/32 chronological grids, complete epoch timing, actual active K and ex post risk checks
+PASS 576 session records, 119 complete epochs each. Startup 5 and final 45 remain in whole-session means.
+PASS decision and RF hashes, coded inputs, all trajectories and nine figures. Decision lock SHA256 6fe034d319e2fe1b95fc35fc4a63d1885ff8ebc5fbcacdba40b5df705dfc7040
+PASS decision and RF locks, 69,120 timed proposals and 9555 synchronized changes
+PASS 160 distinct stream hashes and 32 paired chronologies. Direct clipped overlaps in 2,304,000 windows, max absolute error 0.
+PASS 3,456,000 policy frames, all 13,824,000 planned subevent flag bytes, indices, deliveries, confirmations, counts and 576 session totals. Max conditional error 8.882e-16.
+PASS 6,486 scalar CSA #2 and probability-tree checks from raw intervals across regimes, activation boundaries, wraps and tails. Max absolute error 4.885e-15.
+PASS all 69,120 stored decisions from frozen own-model tables, full applied trace and guard resets
+PASS 576 session records, 2,016 matched contrasts, 6359 pointwise intervals and 68,544 complete epochs
+PASS activations.csv  9,555 data rows
+PASS sessions.csv  576 data rows
+PASS summary.csv  1,602 data rows
+PASS paired_summary.csv  5,607 data rows
+PASS epoch_summary.csv  108 data rows
+PASS recovery.csv  4,424 data rows
+
+Stage 22
+PASS 22  243 members, CRC and SHA-256  89d07602e35a275947f42b47670edac7901fb68906d3bad5529d9038f46627df
+PASS 92 frozen dependencies, 4 prepared WAV hashes and native library
+PASS positive recurrences vs complete enumeration including rare, certain and impossible events
+PASS locked timing, gates and maps, all 9,555 applied changes and counters
+PASS exact labels, map and hop indices, subevents and projection through j=07
+PASS exact labels, map and hop indices, subevents and projection through j=15
+PASS exact labels, map and hop indices, subevents and projection through j=23
+PASS exact labels, map and hop indices, subevents and projection through j=31
+PASS 3,456,000 frozen frames, 2,236,416 retained positions, 10,752 disjoint blocks within traces. 749 delivered without confirmation, zero erased by ACK.
+PASS speech_1272 | 208 x 60 bytes | aligned SNR 18.778 dB | 208 singletons, 207 adjacent pairs, 2 PLC controls
+PASS speech_237 | 208 x 60 bytes | aligned SNR 19.851 dB | 208 singletons, 207 adjacent pairs, 2 PLC controls
+PASS music_piano | 208 x 60 bytes | aligned SNR 24.714 dB | 208 singletons, 207 adjacent pairs, 2 PLC controls
+PASS music_band | 208 x 60 bytes | aligned SNR 21.425 dB | 208 singletons, 207 adjacent pairs, 2 PLC controls
+PASS full-grid replays, mask reuse, residual separation, decoded PCM and example hashes
+PASS 384 RF and 1,536 clip session rows aligned to matched draw vectors. 18 RF and 72 clip contrasts, each using 32 paired sessions. Pointwise 95% t intervals include Monte Carlo variability once.
+PASS 92 frozen dependencies, 4 prepared WAV hashes and native library
+PASS all 43,008 output masks derived independently from original DATA receive bits, frame indices, content pairing and example selection
+PASS speech_1272, 208 packet hashes, 2,023 unique native re-decodes, 10,752 realized outputs, all analytic tables, controls, WAVs and conditional D values
+PASS speech_237, 208 packet hashes, 2,023 unique native re-decodes, 10,752 realized outputs, all analytic tables, controls, WAVs and conditional D values
+PASS music_piano, 208 packet hashes, 2,023 unique native re-decodes, 10,752 realized outputs, all analytic tables, controls, WAVs and conditional D values
+PASS music_band, 208 packet hashes, 2,023 unique native re-decodes, 10,752 realized outputs, all analytic tables, controls, WAVs and conditional D values
+PASS odds products for 10,752 blocks, 2,236,416 singleton and 2,225,664 adjacent weights
+PASS inverse CDF and suffix odds reproduced 24,576 draw IDs and masks, 1,626 unique masks, 340 exact pair draws excluded from remainder
+PASS all exact, sampled and realized terms, matched conditional SEs, 522 paired pointwise 95% intervals
+PASS Stage 22 audio audit
+PASS codec.csv  4 data rows
+PASS radio_counts.csv  12 data rows
+PASS prob_summary.csv  12 data rows
+PASS audio_sessions.csv  1,536 data rows
+PASS objective.csv  48 data rows
+PASS audio_paired_summary.csv  72 data rows
+PASS examples.csv  16 data rows

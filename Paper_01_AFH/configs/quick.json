@@ -1,0 +1,17 @@
+{
+  "mode": "quick",
+  "version": "1.0.0",
+  "config": "configs/pilot.json",
+  "source": "configs/studies.json",
+  "stages": [
+    "20C",
+    "21A"
+  ],
+  "study_output": false,
+  "horizon": 50,
+  "counter": 1000,
+  "profile": "S0",
+  "history": 0,
+  "policy": "B0",
+  "evidence": false
+}

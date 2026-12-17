@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this unpublished research software by author, working title, version and commit."
+title: "Deadline-constrained, correlation-aware adaptive frequency hopping for Bluetooth LE Audio"
+type: software
+authors:
+  - family-names: "Moradikia"
+    given-names: "Majid"
+version: "1.0.0"
+abstract: "Unpublished research software for a controlled simulation of finite-horizon map selection and LC3 audio replay."

@@ -1,0 +1,4 @@
+stratum,lower_exclusive,upper_inclusive,n_candidates,requested,selected,unavailable
+low,1.0,1.1,126,8,8,0
+middle,1.1,1.5,1314,8,8,0
+high,1.5,inf,1378,8,8,0
