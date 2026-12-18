@@ -1,0 +1,2689 @@
+uid,phase,j,decision,events,contribution_ppm
+1,1,0,Same map,5050,0.0
+1,1,0,Only B5-R excludes,50,-3.1319285852533042e-06
+1,1,0,Only B2-M excludes,0,0.0
+1,1,0,Different exclusions,900,-0.9239211628526983
+1,1,1,Same map,5500,0.0
+1,1,1,Only B5-R excludes,0,0.0
+1,1,1,Only B2-M excludes,0,0.0
+1,1,1,Different exclusions,500,-0.0726736519189211
+1,1,2,Same map,5650,0.0
+1,1,2,Only B5-R excludes,0,0.0
+1,1,2,Only B2-M excludes,0,0.0
+1,1,2,Different exclusions,350,-0.29365506689701354
+1,1,3,Same map,5550,0.0
+1,1,3,Only B5-R excludes,0,0.0
+1,1,3,Only B2-M excludes,0,0.0
+1,1,3,Different exclusions,450,0.017433251457683915
+1,1,4,Same map,5600,0.0
+1,1,4,Only B5-R excludes,0,0.0
+1,1,4,Only B2-M excludes,0,0.0
+1,1,4,Different exclusions,400,0.07305010333686429
+1,1,5,Same map,5550,0.0
+1,1,5,Only B5-R excludes,0,0.0
+1,1,5,Only B2-M excludes,0,0.0
+1,1,5,Different exclusions,450,0.05881554833008832
+1,1,6,Same map,5455,0.0
+1,1,6,Only B5-R excludes,0,0.0
+1,1,6,Only B2-M excludes,0,0.0
+1,1,6,Different exclusions,545,-0.003954726164045513
+1,1,7,Same map,5550,0.0
+1,1,7,Only B5-R excludes,0,0.0
+1,1,7,Only B2-M excludes,0,0.0
+1,1,7,Different exclusions,450,-0.018854058442270446
+1,1,8,Same map,5650,0.0
+1,1,8,Only B5-R excludes,0,0.0
+1,1,8,Only B2-M excludes,0,0.0
+1,1,8,Different exclusions,350,-0.016794443653947087
+1,1,9,Same map,5800,0.0
+1,1,9,Only B5-R excludes,0,0.0
+1,1,9,Only B2-M excludes,0,0.0
+1,1,9,Different exclusions,200,7.114011160075412e-05
+1,1,10,Same map,5400,0.0
+1,1,10,Only B5-R excludes,0,0.0
+1,1,10,Only B2-M excludes,50,2.51379519445776e-06
+1,1,10,Different exclusions,550,-0.026693533104853777
+1,1,11,Same map,5405,0.0
+1,1,11,Only B5-R excludes,50,-0.001990473044212484
+1,1,11,Only B2-M excludes,0,0.0
+1,1,11,Different exclusions,545,-0.03706017191909744
+1,1,12,Same map,5600,0.0
+1,1,12,Only B5-R excludes,50,-0.010667398634443137
+1,1,12,Only B2-M excludes,50,0.0023953699051392726
+1,1,12,Different exclusions,300,0.00012823522606317302
+1,1,13,Same map,5700,0.0
+1,1,13,Only B5-R excludes,50,-0.01060442427363613
+1,1,13,Only B2-M excludes,50,1.462543762626395e-07
+1,1,13,Different exclusions,200,0.004833429574166388
+1,1,14,Same map,5850,0.0
+1,1,14,Only B5-R excludes,0,0.0
+1,1,14,Only B2-M excludes,0,0.0
+1,1,14,Different exclusions,150,-0.008606493579437909
+1,1,15,Same map,5750,0.0
+1,1,15,Only B5-R excludes,0,0.0
+1,1,15,Only B2-M excludes,0,0.0
+1,1,15,Different exclusions,250,-0.008216152599401363
+1,1,16,Same map,5400,0.0
+1,1,16,Only B5-R excludes,50,6.325621029727634e-05
+1,1,16,Only B2-M excludes,0,0.0
+1,1,16,Different exclusions,550,0.0025555371517883324
+1,1,17,Same map,5800,0.0
+1,1,17,Only B5-R excludes,0,0.0
+1,1,17,Only B2-M excludes,0,0.0
+1,1,17,Different exclusions,200,0.0004032175824008704
+1,1,18,Same map,5600,0.0
+1,1,18,Only B5-R excludes,0,0.0
+1,1,18,Only B2-M excludes,0,0.0
+1,1,18,Different exclusions,400,-0.008543080136957351
+1,1,19,Same map,5700,0.0
+1,1,19,Only B5-R excludes,0,0.0
+1,1,19,Only B2-M excludes,0,0.0
+1,1,19,Different exclusions,300,0.01036157378103465
+1,1,20,Same map,5800,0.0
+1,1,20,Only B5-R excludes,0,0.0
+1,1,20,Only B2-M excludes,0,0.0
+1,1,20,Different exclusions,200,-0.0068203705756531225
+1,1,21,Same map,5700,0.0
+1,1,21,Only B5-R excludes,0,0.0
+1,1,21,Only B2-M excludes,0,0.0
+1,1,21,Different exclusions,300,-0.01894288808360825
+1,1,22,Same map,5700,0.0
+1,1,22,Only B5-R excludes,0,0.0
+1,1,22,Only B2-M excludes,50,-3.8717198726380164e-07
+1,1,22,Different exclusions,250,-0.010460578682188878
+1,1,23,Same map,5550,0.0
+1,1,23,Only B5-R excludes,0,0.0
+1,1,23,Only B2-M excludes,50,0.014308604934174412
+1,1,23,Different exclusions,400,-0.039346619700972536
+1,1,24,Same map,5400,0.0
+1,1,24,Only B5-R excludes,0,0.0
+1,1,24,Only B2-M excludes,100,1.826912182438653e-05
+1,1,24,Different exclusions,500,-8.98744596481532
+1,1,25,Same map,5600,0.0
+1,1,25,Only B5-R excludes,0,0.0
+1,1,25,Only B2-M excludes,50,-0.0023117608380045446
+1,1,25,Different exclusions,350,0.007740668067990768
+1,1,26,Same map,5650,0.0
+1,1,26,Only B5-R excludes,0,0.0
+1,1,26,Only B2-M excludes,50,-0.008601018138427662
+1,1,26,Different exclusions,300,0.012768019279995968
+1,1,27,Same map,5400,0.0
+1,1,27,Only B5-R excludes,0,0.0
+1,1,27,Only B2-M excludes,50,-0.017745864831850523
+1,1,27,Different exclusions,550,-0.05590764961942938
+1,1,28,Same map,5600,0.0
+1,1,28,Only B5-R excludes,0,0.0
+1,1,28,Only B2-M excludes,50,-3.4602229566767414e-06
+1,1,28,Different exclusions,350,0.010031941150822506
+1,1,29,Same map,5800,0.0
+1,1,29,Only B5-R excludes,0,0.0
+1,1,29,Only B2-M excludes,50,5.0898662782238946e-06
+1,1,29,Different exclusions,150,-0.06646077956631183
+1,1,30,Same map,5650,0.0
+1,1,30,Only B5-R excludes,0,0.0
+1,1,30,Only B2-M excludes,0,0.0
+1,1,30,Different exclusions,350,-0.023277985832564966
+1,1,31,Same map,5250,0.0
+1,1,31,Only B5-R excludes,0,0.0
+1,1,31,Only B2-M excludes,0,0.0
+1,1,31,Different exclusions,750,0.010904721308314146
+1,2,0,Same map,5600,0.0
+1,2,0,Only B5-R excludes,0,0.0
+1,2,0,Only B2-M excludes,0,0.0
+1,2,0,Different exclusions,400,-0.000629277745675403
+1,2,1,Same map,5500,0.0
+1,2,1,Only B5-R excludes,50,8.410381171601928e-07
+1,2,1,Only B2-M excludes,0,0.0
+1,2,1,Different exclusions,450,0.006733890554627988
+1,2,2,Same map,5605,0.0
+1,2,2,Only B5-R excludes,0,0.0
+1,2,2,Only B2-M excludes,0,0.0
+1,2,2,Different exclusions,395,-0.020780880676555424
+1,2,3,Same map,5600,0.0
+1,2,3,Only B5-R excludes,0,0.0
+1,2,3,Only B2-M excludes,0,0.0
+1,2,3,Different exclusions,400,0.01713206903545671
+1,2,4,Same map,5755,0.0
+1,2,4,Only B5-R excludes,0,0.0
+1,2,4,Only B2-M excludes,0,0.0
+1,2,4,Different exclusions,245,0.0025729775259891704
+1,2,5,Same map,5650,0.0
+1,2,5,Only B5-R excludes,0,0.0
+1,2,5,Only B2-M excludes,0,0.0
+1,2,5,Different exclusions,350,0.026872309675346727
+1,2,6,Same map,5650,0.0
+1,2,6,Only B5-R excludes,50,-1.0646180472423692e-06
+1,2,6,Only B2-M excludes,0,0.0
+1,2,6,Different exclusions,300,-0.0016240355201570297
+1,2,7,Same map,5850,0.0
+1,2,7,Only B5-R excludes,0,0.0
+1,2,7,Only B2-M excludes,0,0.0
+1,2,7,Different exclusions,150,-0.01040112126207727
+1,2,8,Same map,5455,0.0
+1,2,8,Only B5-R excludes,0,0.0
+1,2,8,Only B2-M excludes,0,0.0
+1,2,8,Different exclusions,545,-0.010624141203594699
+1,2,9,Same map,5600,0.0
+1,2,9,Only B5-R excludes,0,0.0
+1,2,9,Only B2-M excludes,0,0.0
+1,2,9,Different exclusions,400,0.030802265496575994
+1,2,10,Same map,5400,0.0
+1,2,10,Only B5-R excludes,50,-0.009389678305368255
+1,2,10,Only B2-M excludes,0,0.0
+1,2,10,Different exclusions,550,0.019590130443685842
+1,2,11,Same map,5550,0.0
+1,2,11,Only B5-R excludes,50,-0.010411180336788442
+1,2,11,Only B2-M excludes,0,0.0
+1,2,11,Different exclusions,400,-0.019894123129454253
+1,2,12,Same map,5750,0.0
+1,2,12,Only B5-R excludes,0,0.0
+1,2,12,Only B2-M excludes,0,0.0
+1,2,12,Different exclusions,250,-0.008760821036278895
+1,2,13,Same map,5750,0.0
+1,2,13,Only B5-R excludes,0,0.0
+1,2,13,Only B2-M excludes,0,0.0
+1,2,13,Different exclusions,250,0.003952145462959232
+1,2,14,Same map,5800,0.0
+1,2,14,Only B5-R excludes,0,0.0
+1,2,14,Only B2-M excludes,0,0.0
+1,2,14,Different exclusions,200,-0.003662927244970636
+1,2,15,Same map,5600,0.0
+1,2,15,Only B5-R excludes,50,-1.1264883667872245e-05
+1,2,15,Only B2-M excludes,0,0.0
+1,2,15,Different exclusions,350,-0.003737178590327666
+1,2,16,Same map,5800,0.0
+1,2,16,Only B5-R excludes,50,-9.964008910971224e-06
+1,2,16,Only B2-M excludes,0,0.0
+1,2,16,Different exclusions,150,0.010192299175231177
+1,2,17,Same map,5555,0.0
+1,2,17,Only B5-R excludes,0,0.0
+1,2,17,Only B2-M excludes,0,0.0
+1,2,17,Different exclusions,445,4.699522103228975e-05
+1,2,18,Same map,5650,0.0
+1,2,18,Only B5-R excludes,0,0.0
+1,2,18,Only B2-M excludes,0,0.0
+1,2,18,Different exclusions,350,-0.027494229024877664
+1,2,19,Same map,5205,0.0
+1,2,19,Only B5-R excludes,0,0.0
+1,2,19,Only B2-M excludes,0,0.0
+1,2,19,Different exclusions,795,-0.009829290050544798
+1,2,20,Same map,5250,0.0
+1,2,20,Only B5-R excludes,0,0.0
+1,2,20,Only B2-M excludes,0,0.0
+1,2,20,Different exclusions,750,-0.009364963647632044
+1,2,21,Same map,5050,0.0
+1,2,21,Only B5-R excludes,50,0.003738963469645836
+1,2,21,Only B2-M excludes,0,0.0
+1,2,21,Different exclusions,900,-0.05178514705503437
+1,2,22,Same map,5200,0.0
+1,2,22,Only B5-R excludes,50,1.2767373315258743e-05
+1,2,22,Only B2-M excludes,0,0.0
+1,2,22,Different exclusions,750,0.024306256917727514
+1,2,23,Same map,5350,0.0
+1,2,23,Only B5-R excludes,50,2.200517135835516e-07
+1,2,23,Only B2-M excludes,0,0.0
+1,2,23,Different exclusions,600,0.01303543078257857
+1,2,24,Same map,5800,0.0
+1,2,24,Only B5-R excludes,50,-0.010397654456925807
+1,2,24,Only B2-M excludes,0,0.0
+1,2,24,Different exclusions,150,0.0007991037413837395
+1,2,25,Same map,5805,0.0
+1,2,25,Only B5-R excludes,0,0.0
+1,2,25,Only B2-M excludes,95,0.003014105872836351
+1,2,25,Different exclusions,100,-0.024553949662726202
+1,2,26,Same map,5700,0.0
+1,2,26,Only B5-R excludes,0,0.0
+1,2,26,Only B2-M excludes,50,0.002793027439246402
+1,2,26,Different exclusions,250,-0.011435328788129574
+1,2,27,Same map,5400,0.0
+1,2,27,Only B5-R excludes,0,0.0
+1,2,27,Only B2-M excludes,50,6.411464757974067e-07
+1,2,27,Different exclusions,550,0.010514087429363656
+1,2,28,Same map,5400,0.0
+1,2,28,Only B5-R excludes,100,-0.010419727627657525
+1,2,28,Only B2-M excludes,50,-0.01040578641504171
+1,2,28,Different exclusions,450,0.00354084072077755
+1,2,29,Same map,5400,0.0
+1,2,29,Only B5-R excludes,0,0.0
+1,2,29,Only B2-M excludes,0,0.0
+1,2,29,Different exclusions,600,-0.01078012324591578
+1,2,30,Same map,5600,0.0
+1,2,30,Only B5-R excludes,100,0.010189458421586042
+1,2,30,Only B2-M excludes,0,0.0
+1,2,30,Different exclusions,300,0.008934122835602699
+1,2,31,Same map,5700,0.0
+1,2,31,Only B5-R excludes,0,0.0
+1,2,31,Only B2-M excludes,0,0.0
+1,2,31,Different exclusions,300,0.005720699777969676
+1,3,0,Same map,4850,0.0
+1,3,0,Only B5-R excludes,300,0.3636530573871425
+1,3,0,Only B2-M excludes,100,2.896853731660334
+1,3,0,Different exclusions,750,-0.012780373660410372
+1,3,1,Same map,4905,0.0
+1,3,1,Only B5-R excludes,150,0.7358627432372022
+1,3,1,Only B2-M excludes,250,0.0010820364045267092
+1,3,1,Different exclusions,695,-0.007387601995508471
+1,3,2,Same map,4950,0.0
+1,3,2,Only B5-R excludes,150,0.736182211721815
+1,3,2,Only B2-M excludes,250,0.03584158192901455
+1,3,2,Different exclusions,650,0.0030077327119704205
+1,3,3,Same map,5150,0.0
+1,3,3,Only B5-R excludes,50,0.3659542978123287
+1,3,3,Only B2-M excludes,250,0.025383317270207262
+1,3,3,Different exclusions,550,-0.00807092818893927
+1,3,4,Same map,5400,0.0
+1,3,4,Only B5-R excludes,50,-0.003043284352101073
+1,3,4,Only B2-M excludes,150,0.017675242820039964
+1,3,4,Different exclusions,400,0.0036852580446961056
+1,3,5,Same map,5400,0.0
+1,3,5,Only B5-R excludes,50,-0.003050198081337636
+1,3,5,Only B2-M excludes,100,-3.9886862621620145e-06
+1,3,5,Different exclusions,450,0.010387475760039287
+1,3,6,Same map,4950,0.0
+1,3,6,Only B5-R excludes,200,-0.001532400219262018
+1,3,6,Only B2-M excludes,150,-0.037759783435420566
+1,3,6,Different exclusions,700,-0.0804863300347608
+1,3,7,Same map,5100,0.0
+1,3,7,Only B5-R excludes,250,-0.019143715941340872
+1,3,7,Only B2-M excludes,150,2.7790768161200297
+1,3,7,Different exclusions,500,0.022672641238184008
+1,3,8,Same map,5100,0.0
+1,3,8,Only B5-R excludes,300,-0.09129546911947413
+1,3,8,Only B2-M excludes,100,-0.006877797013667397
+1,3,8,Different exclusions,500,-0.007336825724861471
+1,3,9,Same map,5000,0.0
+1,3,9,Only B5-R excludes,100,-0.007958195349678256
+1,3,9,Only B2-M excludes,200,0.48407265956199474
+1,3,9,Different exclusions,700,0.01118137370884055
+1,3,10,Same map,5400,0.0
+1,3,10,Only B5-R excludes,0,0.0
+1,3,10,Only B2-M excludes,150,0.48625849915724917
+1,3,10,Different exclusions,450,0.008831146031702212
+1,3,11,Same map,5200,0.0
+1,3,11,Only B5-R excludes,200,-0.005874151979796014
+1,3,11,Only B2-M excludes,200,0.4803849247131249
+1,3,11,Different exclusions,400,0.0019409743093061346
+1,3,12,Same map,5550,0.0
+1,3,12,Only B5-R excludes,150,0.0013796625533744663
+1,3,12,Only B2-M excludes,100,0.36944443278960226
+1,3,12,Different exclusions,200,-0.0009331772056282025
+1,3,13,Same map,5100,0.0
+1,3,13,Only B5-R excludes,150,0.0013340780323129312
+1,3,13,Only B2-M excludes,150,0.3750958788541791
+1,3,13,Different exclusions,600,-2.7689752453036167
+1,3,14,Same map,4855,0.0
+1,3,14,Only B5-R excludes,50,-0.010913756881614221
+1,3,14,Only B2-M excludes,200,0.3810413903938155
+1,3,14,Different exclusions,895,-0.0018232274337626263
+1,3,15,Same map,4950,0.0
+1,3,15,Only B5-R excludes,100,0.43872684303542475
+1,3,15,Only B2-M excludes,200,-0.004226140136770997
+1,3,15,Different exclusions,750,-0.018621418704359485
+1,3,16,Same map,4800,0.0
+1,3,16,Only B5-R excludes,250,0.4578879979807437
+1,3,16,Only B2-M excludes,150,0.006179157973307398
+1,3,16,Different exclusions,800,-0.03169087230333174
+1,3,17,Same map,5250,0.0
+1,3,17,Only B5-R excludes,200,-0.10109884132575703
+1,3,17,Only B2-M excludes,50,0.00019127768137529807
+1,3,17,Different exclusions,500,0.0026453417486386314
+1,3,18,Same map,4755,0.0
+1,3,18,Only B5-R excludes,300,-0.007448136353935055
+1,3,18,Only B2-M excludes,200,0.4503075619808159
+1,3,18,Different exclusions,745,0.00958132499587498
+1,3,19,Same map,4900,0.0
+1,3,19,Only B5-R excludes,150,-0.015438465541310205
+1,3,19,Only B2-M excludes,300,0.4550791141161517
+1,3,19,Different exclusions,650,18.974780179267643
+1,3,20,Same map,4850,0.0
+1,3,20,Only B5-R excludes,200,-0.010520222621950537
+1,3,20,Only B2-M excludes,150,0.0033388539991583955
+1,3,20,Different exclusions,800,0.0548200633152206
+1,3,21,Same map,5250,0.0
+1,3,21,Only B5-R excludes,150,-15.212043891388591
+1,3,21,Only B2-M excludes,50,0.0018074276071392897
+1,3,21,Different exclusions,550,-0.0702453887862769
+1,3,22,Same map,5350,0.0
+1,3,22,Only B5-R excludes,250,-0.03411713745358055
+1,3,22,Only B2-M excludes,0,0.0
+1,3,22,Different exclusions,400,-0.010019793513173806
+1,3,23,Same map,5400,0.0
+1,3,23,Only B5-R excludes,200,-0.008764233137437885
+1,3,23,Only B2-M excludes,200,0.3769044751319041
+1,3,23,Different exclusions,200,-0.01088781334329938
+1,3,24,Same map,5400,0.0
+1,3,24,Only B5-R excludes,250,-0.0032151622409258146
+1,3,24,Only B2-M excludes,150,0.3684387046952388
+1,3,24,Different exclusions,200,0.010656170368516961
+1,3,25,Same map,5205,0.0
+1,3,25,Only B5-R excludes,100,-0.0496326091555789
+1,3,25,Only B2-M excludes,145,0.3757616235206987
+1,3,25,Different exclusions,550,1.9559399124460288
+1,3,26,Same map,5150,0.0
+1,3,26,Only B5-R excludes,250,0.0010880892310222564
+1,3,26,Only B2-M excludes,100,0.0067909474643810235
+1,3,26,Different exclusions,500,0.012354033141224062
+1,3,27,Same map,4650,0.0
+1,3,27,Only B5-R excludes,450,0.31057748026631465
+1,3,27,Only B2-M excludes,350,0.01995856461777527
+1,3,27,Different exclusions,550,-0.005106878397177316
+1,3,28,Same map,4955,0.0
+1,3,28,Only B5-R excludes,200,0.3123813839339561
+1,3,28,Only B2-M excludes,350,0.3818415395686126
+1,3,28,Different exclusions,495,-0.021767847994695364
+1,3,29,Same map,4700,0.0
+1,3,29,Only B5-R excludes,200,0.33960318060015116
+1,3,29,Only B2-M excludes,250,3.172386530419614
+1,3,29,Different exclusions,850,15.23175818002293
+1,3,30,Same map,5350,0.0
+1,3,30,Only B5-R excludes,100,-0.0005459896554623003
+1,3,30,Only B2-M excludes,50,0.37128306154453844
+1,3,30,Different exclusions,500,-0.012476311650938236
+1,3,31,Same map,4950,0.0
+1,3,31,Only B5-R excludes,300,-0.0009663435593623836
+1,3,31,Only B2-M excludes,100,-0.002833523784573363
+1,3,31,Different exclusions,650,21.865045780137855
+2,1,0,Same map,5550,0.0
+2,1,0,Only B5-R excludes,0,0.0
+2,1,0,Only B2-M excludes,0,0.0
+2,1,0,Different exclusions,450,-0.04805932461750774
+2,1,1,Same map,5400,0.0
+2,1,1,Only B5-R excludes,0,0.0
+2,1,1,Only B2-M excludes,0,0.0
+2,1,1,Different exclusions,600,0.020918331009088065
+2,1,2,Same map,5550,0.0
+2,1,2,Only B5-R excludes,100,-0.008578126818113959
+2,1,2,Only B2-M excludes,0,0.0
+2,1,2,Different exclusions,350,0.006464015559069612
+2,1,3,Same map,5600,0.0
+2,1,3,Only B5-R excludes,0,0.0
+2,1,3,Only B2-M excludes,0,0.0
+2,1,3,Different exclusions,400,2.11530532693646e-05
+2,1,4,Same map,5650,0.0
+2,1,4,Only B5-R excludes,0,0.0
+2,1,4,Only B2-M excludes,0,0.0
+2,1,4,Different exclusions,350,-0.00801890072886424
+2,1,5,Same map,5700,0.0
+2,1,5,Only B5-R excludes,0,0.0
+2,1,5,Only B2-M excludes,0,0.0
+2,1,5,Different exclusions,300,0.21323171918669645
+2,1,6,Same map,5500,0.0
+2,1,6,Only B5-R excludes,0,0.0
+2,1,6,Only B2-M excludes,0,0.0
+2,1,6,Different exclusions,500,-0.01899372400265867
+2,1,7,Same map,5850,0.0
+2,1,7,Only B5-R excludes,0,0.0
+2,1,7,Only B2-M excludes,0,0.0
+2,1,7,Different exclusions,150,-113.79375935892088
+2,1,8,Same map,5900,0.0
+2,1,8,Only B5-R excludes,0,0.0
+2,1,8,Only B2-M excludes,0,0.0
+2,1,8,Different exclusions,100,0.004769194481722773
+2,1,9,Same map,5800,0.0
+2,1,9,Only B5-R excludes,50,-1.4633793175769555e-05
+2,1,9,Only B2-M excludes,0,0.0
+2,1,9,Different exclusions,150,0.01448240032042407
+2,1,10,Same map,5900,0.0
+2,1,10,Only B5-R excludes,0,0.0
+2,1,10,Only B2-M excludes,0,0.0
+2,1,10,Different exclusions,100,0.002386647667870629
+2,1,11,Same map,5900,0.0
+2,1,11,Only B5-R excludes,0,0.0
+2,1,11,Only B2-M excludes,0,0.0
+2,1,11,Different exclusions,100,-2.4681866340083588e-05
+2,1,12,Same map,5650,0.0
+2,1,12,Only B5-R excludes,0,0.0
+2,1,12,Only B2-M excludes,0,0.0
+2,1,12,Different exclusions,350,-0.007057407707977585
+2,1,13,Same map,5650,0.0
+2,1,13,Only B5-R excludes,0,0.0
+2,1,13,Only B2-M excludes,50,0.001988409834835637
+2,1,13,Different exclusions,300,0.0012040663181290734
+2,1,14,Same map,5700,0.0
+2,1,14,Only B5-R excludes,0,0.0
+2,1,14,Only B2-M excludes,0,0.0
+2,1,14,Different exclusions,300,0.012283101308222358
+2,1,15,Same map,5700,0.0
+2,1,15,Only B5-R excludes,0,0.0
+2,1,15,Only B2-M excludes,50,0.011577792422694397
+2,1,15,Different exclusions,250,0.0023995726690369196
+2,1,16,Same map,5500,0.0
+2,1,16,Only B5-R excludes,0,0.0
+2,1,16,Only B2-M excludes,50,0.0029648779274652616
+2,1,16,Different exclusions,450,-0.05661476610155088
+2,1,17,Same map,5450,0.0
+2,1,17,Only B5-R excludes,0,0.0
+2,1,17,Only B2-M excludes,50,0.008052181136419189
+2,1,17,Different exclusions,500,-0.00889883199075155
+2,1,18,Same map,5500,0.0
+2,1,18,Only B5-R excludes,150,1.0482387784647307
+2,1,18,Only B2-M excludes,100,0.8893553510836713
+2,1,18,Different exclusions,250,0.008668788636752307
+2,1,19,Same map,5450,0.0
+2,1,19,Only B5-R excludes,150,1.004676025689304
+2,1,19,Only B2-M excludes,50,0.8813693057969153
+2,1,19,Different exclusions,350,0.02291185681092277
+2,1,20,Same map,5250,0.0
+2,1,20,Only B5-R excludes,150,1.0269726659787153
+2,1,20,Only B2-M excludes,50,-0.005062887568452826
+2,1,20,Different exclusions,550,0.007802499172209108
+2,1,21,Same map,5400,0.0
+2,1,21,Only B5-R excludes,0,0.0
+2,1,21,Only B2-M excludes,0,0.0
+2,1,21,Different exclusions,600,0.06667205558804663
+2,1,22,Same map,5550,0.0
+2,1,22,Only B5-R excludes,50,-6.608442276073061e-05
+2,1,22,Only B2-M excludes,0,0.0
+2,1,22,Different exclusions,400,-0.007120456053782996
+2,1,23,Same map,5500,0.0
+2,1,23,Only B5-R excludes,50,-1.0077180007026545e-06
+2,1,23,Only B2-M excludes,50,0.008525375254547345
+2,1,23,Different exclusions,400,0.010329839894779433
+2,1,24,Same map,5350,0.0
+2,1,24,Only B5-R excludes,0,0.0
+2,1,24,Only B2-M excludes,50,-9.12361099239136e-05
+2,1,24,Different exclusions,600,-0.007567300824552227
+2,1,25,Same map,5800,0.0
+2,1,25,Only B5-R excludes,0,0.0
+2,1,25,Only B2-M excludes,0,0.0
+2,1,25,Different exclusions,200,-0.025226777763333496
+2,1,26,Same map,5900,0.0
+2,1,26,Only B5-R excludes,0,0.0
+2,1,26,Only B2-M excludes,0,0.0
+2,1,26,Different exclusions,100,8.977237929680108
+2,1,27,Same map,5700,0.0
+2,1,27,Only B5-R excludes,50,-4.447572632835519e-06
+2,1,27,Only B2-M excludes,0,0.0
+2,1,27,Different exclusions,250,1.0742328442523013
+2,1,28,Same map,5600,0.0
+2,1,28,Only B5-R excludes,100,-0.0022511122032244945
+2,1,28,Only B2-M excludes,0,0.0
+2,1,28,Different exclusions,300,1.0690280142035682
+2,1,29,Same map,5700,0.0
+2,1,29,Only B5-R excludes,50,-0.018799681725687283
+2,1,29,Only B2-M excludes,0,0.0
+2,1,29,Different exclusions,250,1.0909749298061195
+2,1,30,Same map,5850,0.0
+2,1,30,Only B5-R excludes,0,0.0
+2,1,30,Only B2-M excludes,0,0.0
+2,1,30,Different exclusions,150,-0.009322653567413637
+2,1,31,Same map,5655,0.0
+2,1,31,Only B5-R excludes,0,0.0
+2,1,31,Only B2-M excludes,0,0.0
+2,1,31,Different exclusions,345,-0.008939168632358486
+2,2,0,Same map,5400,0.0
+2,2,0,Only B5-R excludes,0,0.0
+2,2,0,Only B2-M excludes,0,0.0
+2,2,0,Different exclusions,600,0.0038121698008777246
+2,2,1,Same map,5400,0.0
+2,2,1,Only B5-R excludes,0,0.0
+2,2,1,Only B2-M excludes,0,0.0
+2,2,1,Different exclusions,600,-0.027833143041715202
+2,2,2,Same map,5750,0.0
+2,2,2,Only B5-R excludes,0,0.0
+2,2,2,Only B2-M excludes,0,0.0
+2,2,2,Different exclusions,250,0.009170848871500907
+2,2,3,Same map,5800,0.0
+2,2,3,Only B5-R excludes,0,0.0
+2,2,3,Only B2-M excludes,0,0.0
+2,2,3,Different exclusions,200,0.018561217367946112
+2,2,4,Same map,5550,0.0
+2,2,4,Only B5-R excludes,50,0.009404248273774942
+2,2,4,Only B2-M excludes,0,0.0
+2,2,4,Different exclusions,400,0.020791142561425332
+2,2,5,Same map,5700,0.0
+2,2,5,Only B5-R excludes,0,0.0
+2,2,5,Only B2-M excludes,0,0.0
+2,2,5,Different exclusions,300,-0.02161565461365559
+2,2,6,Same map,5450,0.0
+2,2,6,Only B5-R excludes,0,0.0
+2,2,6,Only B2-M excludes,0,0.0
+2,2,6,Different exclusions,550,-0.005206066163843588
+2,2,7,Same map,5550,0.0
+2,2,7,Only B5-R excludes,0,0.0
+2,2,7,Only B2-M excludes,0,0.0
+2,2,7,Different exclusions,450,-0.006942136536069158
+2,2,8,Same map,5800,0.0
+2,2,8,Only B5-R excludes,0,0.0
+2,2,8,Only B2-M excludes,0,0.0
+2,2,8,Different exclusions,200,-0.006886176498497676
+2,2,9,Same map,5750,0.0
+2,2,9,Only B5-R excludes,0,0.0
+2,2,9,Only B2-M excludes,50,1.974819682441981e-06
+2,2,9,Different exclusions,200,0.01256816664419757
+2,2,10,Same map,5800,0.0
+2,2,10,Only B5-R excludes,0,0.0
+2,2,10,Only B2-M excludes,0,0.0
+2,2,10,Different exclusions,200,-0.008037164546510708
+2,2,11,Same map,5850,0.0
+2,2,11,Only B5-R excludes,0,0.0
+2,2,11,Only B2-M excludes,0,0.0
+2,2,11,Different exclusions,150,-6.284183572837232e-07
+2,2,12,Same map,5650,0.0
+2,2,12,Only B5-R excludes,0,0.0
+2,2,12,Only B2-M excludes,0,0.0
+2,2,12,Different exclusions,350,-0.010378053628805688
+2,2,13,Same map,5500,0.0
+2,2,13,Only B5-R excludes,0,0.0
+2,2,13,Only B2-M excludes,0,0.0
+2,2,13,Different exclusions,500,-0.017482386402157
+2,2,14,Same map,5600,0.0
+2,2,14,Only B5-R excludes,0,0.0
+2,2,14,Only B2-M excludes,0,0.0
+2,2,14,Different exclusions,400,0.0033138145184147204
+2,2,15,Same map,5600,0.0
+2,2,15,Only B5-R excludes,0,0.0
+2,2,15,Only B2-M excludes,0,0.0
+2,2,15,Different exclusions,400,-0.006939074753056779
+2,2,16,Same map,5650,0.0
+2,2,16,Only B5-R excludes,0,0.0
+2,2,16,Only B2-M excludes,0,0.0
+2,2,16,Different exclusions,350,0.0063299170089951085
+2,2,17,Same map,5700,0.0
+2,2,17,Only B5-R excludes,0,0.0
+2,2,17,Only B2-M excludes,0,0.0
+2,2,17,Different exclusions,300,-0.015692013692585275
+2,2,18,Same map,5605,0.0
+2,2,18,Only B5-R excludes,0,0.0
+2,2,18,Only B2-M excludes,0,0.0
+2,2,18,Different exclusions,395,0.028353946398297324
+2,2,19,Same map,5550,0.0
+2,2,19,Only B5-R excludes,0,0.0
+2,2,19,Only B2-M excludes,0,0.0
+2,2,19,Different exclusions,450,0.014234598340751954
+2,2,20,Same map,5400,0.0
+2,2,20,Only B5-R excludes,50,-2.6615237069933337e-05
+2,2,20,Only B2-M excludes,50,0.0037396479320211356
+2,2,20,Different exclusions,500,0.03634500682241356
+2,2,21,Same map,5350,0.0
+2,2,21,Only B5-R excludes,50,-0.009393069298212202
+2,2,21,Only B2-M excludes,50,0.00998497161361572
+2,2,21,Different exclusions,550,-0.019498448097758917
+2,2,22,Same map,5400,0.0
+2,2,22,Only B5-R excludes,0,0.0
+2,2,22,Only B2-M excludes,50,0.019375701344386098
+2,2,22,Different exclusions,550,-0.01506397476842929
+2,2,23,Same map,5600,0.0
+2,2,23,Only B5-R excludes,0,0.0
+2,2,23,Only B2-M excludes,0,0.0
+2,2,23,Different exclusions,400,-0.01302470242034003
+2,2,24,Same map,5800,0.0
+2,2,24,Only B5-R excludes,0,0.0
+2,2,24,Only B2-M excludes,0,0.0
+2,2,24,Different exclusions,200,-0.016866301311453995
+2,2,25,Same map,5650,0.0
+2,2,25,Only B5-R excludes,0,0.0
+2,2,25,Only B2-M excludes,0,0.0
+2,2,25,Different exclusions,350,0.008983741508035034
+2,2,26,Same map,5700,0.0
+2,2,26,Only B5-R excludes,0,0.0
+2,2,26,Only B2-M excludes,0,0.0
+2,2,26,Different exclusions,300,-0.0035694256374439633
+2,2,27,Same map,5550,0.0
+2,2,27,Only B5-R excludes,50,-1.2761471067584883e-06
+2,2,27,Only B2-M excludes,0,0.0
+2,2,27,Different exclusions,400,-0.010394270753207709
+2,2,28,Same map,5400,0.0
+2,2,28,Only B5-R excludes,100,-0.04424906069792867
+2,2,28,Only B2-M excludes,0,0.0
+2,2,28,Different exclusions,500,0.01753029513957571
+2,2,29,Same map,5350,0.0
+2,2,29,Only B5-R excludes,50,-0.03383887200754151
+2,2,29,Only B2-M excludes,0,0.0
+2,2,29,Different exclusions,600,0.01179144513421568
+2,2,30,Same map,5700,0.0
+2,2,30,Only B5-R excludes,50,-0.024642196186778112
+2,2,30,Only B2-M excludes,0,0.0
+2,2,30,Different exclusions,250,0.014129205917008352
+2,2,31,Same map,5700,0.0
+2,2,31,Only B5-R excludes,0,0.0
+2,2,31,Only B2-M excludes,0,0.0
+2,2,31,Different exclusions,300,-0.012438842236001136
+2,3,0,Same map,4555,0.0
+2,3,0,Only B5-R excludes,200,2.791255393138733
+2,3,0,Only B2-M excludes,350,2.807984717851385
+2,3,0,Different exclusions,895,-0.016364185351573173
+2,3,1,Same map,5050,0.0
+2,3,1,Only B5-R excludes,150,-0.01505204459541053
+2,3,1,Only B2-M excludes,100,2.817096555830005
+2,3,1,Different exclusions,700,-0.005957759652383184
+2,3,2,Same map,5350,0.0
+2,3,2,Only B5-R excludes,100,0.009392658000372492
+2,3,2,Only B2-M excludes,150,0.0003305763275409697
+2,3,2,Different exclusions,400,-0.007368997545745989
+2,3,3,Same map,5700,0.0
+2,3,3,Only B5-R excludes,150,0.36705558903119684
+2,3,3,Only B2-M excludes,50,-0.002548683427517096
+2,3,3,Different exclusions,100,0.00022254884592009432
+2,3,4,Same map,5450,0.0
+2,3,4,Only B5-R excludes,200,-14.862643743877511
+2,3,4,Only B2-M excludes,200,1.1342101427363602
+2,3,4,Different exclusions,150,-0.00030897614682900314
+2,3,5,Same map,5100,0.0
+2,3,5,Only B5-R excludes,350,-14.869389049287971
+2,3,5,Only B2-M excludes,200,0.006226761550631806
+2,3,5,Different exclusions,350,-0.0002971839161510054
+2,3,6,Same map,5050,0.0
+2,3,6,Only B5-R excludes,350,-0.009563635835284537
+2,3,6,Only B2-M excludes,200,0.017185071876211804
+2,3,6,Different exclusions,400,-15.22546801571322
+2,3,7,Same map,4955,0.0
+2,3,7,Only B5-R excludes,300,-0.019003779689349774
+2,3,7,Only B2-M excludes,245,0.8305928390533016
+2,3,7,Different exclusions,500,0.0018198510507559907
+2,3,8,Same map,4950,0.0
+2,3,8,Only B5-R excludes,150,0.001892156951201513
+2,3,8,Only B2-M excludes,350,0.8251208833262287
+2,3,8,Different exclusions,550,-0.09216551162291618
+2,3,9,Same map,4950,0.0
+2,3,9,Only B5-R excludes,50,0.004184819025678375
+2,3,9,Only B2-M excludes,300,0.3509716875086999
+2,3,9,Different exclusions,700,-0.05591644981120284
+2,3,10,Same map,5150,0.0
+2,3,10,Only B5-R excludes,0,0.0
+2,3,10,Only B2-M excludes,200,2.9002328524495375
+2,3,10,Different exclusions,650,0.5099554051989418
+2,3,11,Same map,5300,0.0
+2,3,11,Only B5-R excludes,0,0.0
+2,3,11,Only B2-M excludes,100,0.018654380481923662
+2,3,11,Different exclusions,600,18.517302900744934
+2,3,12,Same map,5500,0.0
+2,3,12,Only B5-R excludes,0,0.0
+2,3,12,Only B2-M excludes,100,2.887582582857853
+2,3,12,Different exclusions,400,18.496773666439747
+2,3,13,Same map,5750,0.0
+2,3,13,Only B5-R excludes,0,0.0
+2,3,13,Only B2-M excludes,100,0.00037159943929391783
+2,3,13,Different exclusions,150,-0.0021593845535911043
+2,3,14,Same map,5700,0.0
+2,3,14,Only B5-R excludes,0,0.0
+2,3,14,Only B2-M excludes,250,-0.014454483447880317
+2,3,14,Different exclusions,50,-3.742069207918214e-07
+2,3,15,Same map,5150,0.0
+2,3,15,Only B5-R excludes,150,-0.09344130617186792
+2,3,15,Only B2-M excludes,250,2.8862612167723074
+2,3,15,Different exclusions,450,15.194721789966424
+2,3,16,Same map,5355,0.0
+2,3,16,Only B5-R excludes,150,-0.002852289829939248
+2,3,16,Only B2-M excludes,100,0.001098700811915633
+2,3,16,Different exclusions,395,0.007584024953672052
+2,3,17,Same map,5200,0.0
+2,3,17,Only B5-R excludes,150,0.007023853752441677
+2,3,17,Only B2-M excludes,100,0.0003084163626359423
+2,3,17,Different exclusions,550,-0.10221836082704118
+2,3,18,Same map,5400,0.0
+2,3,18,Only B5-R excludes,50,2.7946801852223864
+2,3,18,Only B2-M excludes,150,-0.006562133874776285
+2,3,18,Different exclusions,400,-0.044607580232270946
+2,3,19,Same map,5150,0.0
+2,3,19,Only B5-R excludes,100,0.0025662535630813247
+2,3,19,Only B2-M excludes,50,0.00018763982156929482
+2,3,19,Different exclusions,700,0.024664978102051874
+2,3,20,Same map,5150,0.0
+2,3,20,Only B5-R excludes,100,-0.013646780780852446
+2,3,20,Only B2-M excludes,100,0.010728938253263737
+2,3,20,Different exclusions,650,0.1014393169448883
+2,3,21,Same map,5150,0.0
+2,3,21,Only B5-R excludes,100,-0.00015606749831355507
+2,3,21,Only B2-M excludes,100,-0.06916075905138298
+2,3,21,Different exclusions,650,3.2758557654752507
+2,3,22,Same map,5150,0.0
+2,3,22,Only B5-R excludes,100,2.966828748757969e-06
+2,3,22,Only B2-M excludes,200,0.37070364552782115
+2,3,22,Different exclusions,550,3.2669219540402183
+2,3,23,Same map,4900,0.0
+2,3,23,Only B5-R excludes,150,0.004114419871842657
+2,3,23,Only B2-M excludes,150,0.37486729152948145
+2,3,23,Different exclusions,800,2.9147112498007295
+2,3,24,Same map,5200,0.0
+2,3,24,Only B5-R excludes,100,0.00498083267805075
+2,3,24,Only B2-M excludes,100,0.0075431685250376265
+2,3,24,Different exclusions,600,-0.0098763311501687
+2,3,25,Same map,5405,0.0
+2,3,25,Only B5-R excludes,0,0.0
+2,3,25,Only B2-M excludes,150,0.37907182406668943
+2,3,25,Different exclusions,445,-0.003350032140114027
+2,3,26,Same map,5400,0.0
+2,3,26,Only B5-R excludes,0,0.0
+2,3,26,Only B2-M excludes,150,0.36859286787612483
+2,3,26,Different exclusions,450,0.01782875445713361
+2,3,27,Same map,5450,0.0
+2,3,27,Only B5-R excludes,50,-6.679604253143955e-05
+2,3,27,Only B2-M excludes,250,0.39656461000849974
+2,3,27,Different exclusions,250,21.90108085989217
+2,3,28,Same map,5650,0.0
+2,3,28,Only B5-R excludes,100,0.00016679599539505045
+2,3,28,Only B2-M excludes,100,0.019327615931491637
+2,3,28,Different exclusions,150,0.012133476725209431
+2,3,29,Same map,5700,0.0
+2,3,29,Only B5-R excludes,200,-21.90355716315106
+2,3,29,Only B2-M excludes,50,0.0009564748079639568
+2,3,29,Different exclusions,50,-0.00017457308304997865
+2,3,30,Same map,5450,0.0
+2,3,30,Only B5-R excludes,150,0.002794001136472675
+2,3,30,Only B2-M excludes,100,-0.00029705563798702677
+2,3,30,Different exclusions,300,-0.03170254737163414
+2,3,31,Same map,5205,0.0
+2,3,31,Only B5-R excludes,200,-0.0003075428457489089
+2,3,31,Only B2-M excludes,150,0.007079347673913874
+2,3,31,Different exclusions,445,5.998630690599723e-05
+3,1,0,Same map,5750,0.0
+3,1,0,Only B5-R excludes,0,0.0
+3,1,0,Only B2-M excludes,0,0.0
+3,1,0,Different exclusions,250,-0.015085576199715471
+3,1,1,Same map,5750,0.0
+3,1,1,Only B5-R excludes,0,0.0
+3,1,1,Only B2-M excludes,0,0.0
+3,1,1,Different exclusions,250,-0.001993640073648506
+3,1,2,Same map,5850,0.0
+3,1,2,Only B5-R excludes,0,0.0
+3,1,2,Only B2-M excludes,0,0.0
+3,1,2,Different exclusions,150,0.0017704229749696244
+3,1,3,Same map,5750,0.0
+3,1,3,Only B5-R excludes,0,0.0
+3,1,3,Only B2-M excludes,0,0.0
+3,1,3,Different exclusions,250,-0.01557971460348354
+3,1,4,Same map,5750,0.0
+3,1,4,Only B5-R excludes,0,0.0
+3,1,4,Only B2-M excludes,0,0.0
+3,1,4,Different exclusions,250,0.003138109086167856
+3,1,5,Same map,5900,0.0
+3,1,5,Only B5-R excludes,0,0.0
+3,1,5,Only B2-M excludes,0,0.0
+3,1,5,Different exclusions,100,1.564475194802949e-06
+3,1,6,Same map,5850,0.0
+3,1,6,Only B5-R excludes,0,0.0
+3,1,6,Only B2-M excludes,0,0.0
+3,1,6,Different exclusions,150,0.004418542324247929
+3,1,7,Same map,5900,0.0
+3,1,7,Only B5-R excludes,0,0.0
+3,1,7,Only B2-M excludes,0,0.0
+3,1,7,Different exclusions,100,-1.694410935289301e-06
+3,1,8,Same map,5900,0.0
+3,1,8,Only B5-R excludes,0,0.0
+3,1,8,Only B2-M excludes,0,0.0
+3,1,8,Different exclusions,100,-0.010463732528902104
+3,1,9,Same map,5750,0.0
+3,1,9,Only B5-R excludes,0,0.0
+3,1,9,Only B2-M excludes,0,0.0
+3,1,9,Different exclusions,250,-0.0008822630070384465
+3,1,10,Same map,5800,0.0
+3,1,10,Only B5-R excludes,0,0.0
+3,1,10,Only B2-M excludes,0,0.0
+3,1,10,Different exclusions,200,-0.016575260634277014
+3,1,11,Same map,5700,0.0
+3,1,11,Only B5-R excludes,0,0.0
+3,1,11,Only B2-M excludes,0,0.0
+3,1,11,Different exclusions,300,6.214730676834994e-05
+3,1,12,Same map,5450,0.0
+3,1,12,Only B5-R excludes,50,-0.007122915005010308
+3,1,12,Only B2-M excludes,0,0.0
+3,1,12,Different exclusions,500,-0.01912628357930824
+3,1,13,Same map,5500,0.0
+3,1,13,Only B5-R excludes,100,-0.022912034688083095
+3,1,13,Only B2-M excludes,0,0.0
+3,1,13,Different exclusions,400,0.023740271496196005
+3,1,14,Same map,5300,0.0
+3,1,14,Only B5-R excludes,50,-0.004768098576688694
+3,1,14,Only B2-M excludes,50,-3.2500804959558725e-06
+3,1,14,Different exclusions,600,0.011150987840268831
+3,1,15,Same map,5450,0.0
+3,1,15,Only B5-R excludes,50,-0.8874818831323068
+3,1,15,Only B2-M excludes,50,-6.239867041494472e-07
+3,1,15,Different exclusions,450,-0.0031372606398897464
+3,1,16,Same map,5700,0.0
+3,1,16,Only B5-R excludes,0,0.0
+3,1,16,Only B2-M excludes,0,0.0
+3,1,16,Different exclusions,300,0.0025093091507374576
+3,1,17,Same map,5800,0.0
+3,1,17,Only B5-R excludes,0,0.0
+3,1,17,Only B2-M excludes,0,0.0
+3,1,17,Different exclusions,200,0.002549181087223612
+3,1,18,Same map,5750,0.0
+3,1,18,Only B5-R excludes,0,0.0
+3,1,18,Only B2-M excludes,0,0.0
+3,1,18,Different exclusions,250,-0.010420988358597522
+3,1,19,Same map,5800,0.0
+3,1,19,Only B5-R excludes,0,0.0
+3,1,19,Only B2-M excludes,0,0.0
+3,1,19,Different exclusions,200,-0.010224726008504992
+3,1,20,Same map,5650,0.0
+3,1,20,Only B5-R excludes,0,0.0
+3,1,20,Only B2-M excludes,0,0.0
+3,1,20,Different exclusions,350,-0.0060252605199891465
+3,1,21,Same map,5650,0.0
+3,1,21,Only B5-R excludes,0,0.0
+3,1,21,Only B2-M excludes,0,0.0
+3,1,21,Different exclusions,350,0.007842341866565608
+3,1,22,Same map,5500,0.0
+3,1,22,Only B5-R excludes,50,-1.1708755014275588e-07
+3,1,22,Only B2-M excludes,50,-0.002358779899769401
+3,1,22,Different exclusions,400,-0.032905524431185766
+3,1,23,Same map,5700,0.0
+3,1,23,Only B5-R excludes,50,-7.853157865882741e-07
+3,1,23,Only B2-M excludes,50,-0.017164011223423845
+3,1,23,Different exclusions,200,-0.0018577065660827833
+3,1,24,Same map,5800,0.0
+3,1,24,Only B5-R excludes,0,0.0
+3,1,24,Only B2-M excludes,0,0.0
+3,1,24,Different exclusions,200,0.0043982452367023585
+3,1,25,Same map,5600,0.0
+3,1,25,Only B5-R excludes,0,0.0
+3,1,25,Only B2-M excludes,100,0.018413478681721735
+3,1,25,Different exclusions,300,-0.008593957656043285
+3,1,26,Same map,5700,0.0
+3,1,26,Only B5-R excludes,0,0.0
+3,1,26,Only B2-M excludes,50,0.010284597554438378
+3,1,26,Different exclusions,250,0.0025524020467665113
+3,1,27,Same map,5700,0.0
+3,1,27,Only B5-R excludes,0,0.0
+3,1,27,Only B2-M excludes,50,0.010283966764306398
+3,1,27,Different exclusions,250,0.01215640825146522
+3,1,28,Same map,5605,0.0
+3,1,28,Only B5-R excludes,50,-0.008125813863298643
+3,1,28,Only B2-M excludes,0,0.0
+3,1,28,Different exclusions,345,-0.041516546673869996
+3,1,29,Same map,5400,0.0
+3,1,29,Only B5-R excludes,0,0.0
+3,1,29,Only B2-M excludes,0,0.0
+3,1,29,Different exclusions,600,-0.003936309644948487
+3,1,30,Same map,5050,0.0
+3,1,30,Only B5-R excludes,0,0.0
+3,1,30,Only B2-M excludes,0,0.0
+3,1,30,Different exclusions,950,-0.07023568731184707
+3,1,31,Same map,5100,0.0
+3,1,31,Only B5-R excludes,0,0.0
+3,1,31,Only B2-M excludes,0,0.0
+3,1,31,Different exclusions,900,0.003190059223276736
+3,2,0,Same map,5700,0.0
+3,2,0,Only B5-R excludes,0,0.0
+3,2,0,Only B2-M excludes,0,0.0
+3,2,0,Different exclusions,300,2.275747485160457e-05
+3,2,1,Same map,5700,0.0
+3,2,1,Only B5-R excludes,100,-0.013873618899449991
+3,2,1,Only B2-M excludes,0,0.0
+3,2,1,Different exclusions,200,-0.00021491498915878537
+3,2,2,Same map,5650,0.0
+3,2,2,Only B5-R excludes,100,-2.392910271192304e-06
+3,2,2,Only B2-M excludes,0,0.0
+3,2,2,Different exclusions,250,-2.8867943421335126e-05
+3,2,3,Same map,5650,0.0
+3,2,3,Only B5-R excludes,50,-0.0101952971348851
+3,2,3,Only B2-M excludes,50,0.0033300905934180764
+3,2,3,Different exclusions,250,-0.006690433619669794
+3,2,4,Same map,5450,0.0
+3,2,4,Only B5-R excludes,0,0.0
+3,2,4,Only B2-M excludes,50,0.012694297563588258
+3,2,4,Different exclusions,500,0.0001953563627341571
+3,2,5,Same map,5350,0.0
+3,2,5,Only B5-R excludes,0,0.0
+3,2,5,Only B2-M excludes,50,0.013525992816594197
+3,2,5,Different exclusions,600,-0.006706710253613491
+3,2,6,Same map,5600,0.0
+3,2,6,Only B5-R excludes,0,0.0
+3,2,6,Only B2-M excludes,0,0.0
+3,2,6,Different exclusions,400,0.004181451159025174
+3,2,7,Same map,5650,0.0
+3,2,7,Only B5-R excludes,0,0.0
+3,2,7,Only B2-M excludes,0,0.0
+3,2,7,Different exclusions,350,0.0002225904622531824
+3,2,8,Same map,5650,0.0
+3,2,8,Only B5-R excludes,0,0.0
+3,2,8,Only B2-M excludes,0,0.0
+3,2,8,Different exclusions,350,0.009341977899246649
+3,2,9,Same map,5800,0.0
+3,2,9,Only B5-R excludes,0,0.0
+3,2,9,Only B2-M excludes,0,0.0
+3,2,9,Different exclusions,200,5.499929477343041e-05
+3,2,10,Same map,5500,0.0
+3,2,10,Only B5-R excludes,0,0.0
+3,2,10,Only B2-M excludes,0,0.0
+3,2,10,Different exclusions,500,-0.038754749105484244
+3,2,11,Same map,5450,0.0
+3,2,11,Only B5-R excludes,50,0.009163599986630647
+3,2,11,Only B2-M excludes,0,0.0
+3,2,11,Different exclusions,500,0.0032811552925729993
+3,2,12,Same map,5500,0.0
+3,2,12,Only B5-R excludes,0,0.0
+3,2,12,Only B2-M excludes,50,0.01040799956943448
+3,2,12,Different exclusions,450,0.009160747286859443
+3,2,13,Same map,5650,0.0
+3,2,13,Only B5-R excludes,0,0.0
+3,2,13,Only B2-M excludes,0,0.0
+3,2,13,Different exclusions,350,0.0013413784260212283
+3,2,14,Same map,5700,0.0
+3,2,14,Only B5-R excludes,0,0.0
+3,2,14,Only B2-M excludes,0,0.0
+3,2,14,Different exclusions,300,0.0003277050183873655
+3,2,15,Same map,5600,0.0
+3,2,15,Only B5-R excludes,100,-0.009762427230407765
+3,2,15,Only B2-M excludes,0,0.0
+3,2,15,Different exclusions,300,0.001355545375366321
+3,2,16,Same map,5600,0.0
+3,2,16,Only B5-R excludes,100,-0.010409703994787413
+3,2,16,Only B2-M excludes,0,0.0
+3,2,16,Different exclusions,300,-1.364357096498973e-05
+3,2,17,Same map,5500,0.0
+3,2,17,Only B5-R excludes,50,1.5676103038254216e-06
+3,2,17,Only B2-M excludes,0,0.0
+3,2,17,Different exclusions,450,0.019091986910851278
+3,2,18,Same map,5500,0.0
+3,2,18,Only B5-R excludes,0,0.0
+3,2,18,Only B2-M excludes,50,0.0154522131796923
+3,2,18,Different exclusions,450,59.317166223050215
+3,2,19,Same map,5400,0.0
+3,2,19,Only B5-R excludes,0,0.0
+3,2,19,Only B2-M excludes,100,0.034067642989512925
+3,2,19,Different exclusions,500,-0.014043241602567357
+3,2,20,Same map,5300,0.0
+3,2,20,Only B5-R excludes,0,0.0
+3,2,20,Only B2-M excludes,100,0.051705593521716255
+3,2,20,Different exclusions,600,-0.028525959003648807
+3,2,21,Same map,5650,0.0
+3,2,21,Only B5-R excludes,0,0.0
+3,2,21,Only B2-M excludes,0,0.0
+3,2,21,Different exclusions,350,-0.029333277684798095
+3,2,22,Same map,5800,0.0
+3,2,22,Only B5-R excludes,0,0.0
+3,2,22,Only B2-M excludes,0,0.0
+3,2,22,Different exclusions,200,-0.009198066002149953
+3,2,23,Same map,5500,0.0
+3,2,23,Only B5-R excludes,100,-0.017117665641220716
+3,2,23,Only B2-M excludes,0,0.0
+3,2,23,Different exclusions,400,0.009395230627774366
+3,2,24,Same map,5550,0.0
+3,2,24,Only B5-R excludes,0,0.0
+3,2,24,Only B2-M excludes,0,0.0
+3,2,24,Different exclusions,450,-5.4677336292244155e-06
+3,2,25,Same map,5650,0.0
+3,2,25,Only B5-R excludes,0,0.0
+3,2,25,Only B2-M excludes,0,0.0
+3,2,25,Different exclusions,350,-0.01986562597837902
+3,2,26,Same map,5400,0.0
+3,2,26,Only B5-R excludes,0,0.0
+3,2,26,Only B2-M excludes,0,0.0
+3,2,26,Different exclusions,600,-0.010867441048883646
+3,2,27,Same map,5700,0.0
+3,2,27,Only B5-R excludes,0,0.0
+3,2,27,Only B2-M excludes,50,0.027318095889144293
+3,2,27,Different exclusions,250,-0.02062669112098591
+3,2,28,Same map,5650,0.0
+3,2,28,Only B5-R excludes,0,0.0
+3,2,28,Only B2-M excludes,50,-1.6395091446000223e-06
+3,2,28,Different exclusions,300,-0.005120989631789119
+3,2,29,Same map,5450,0.0
+3,2,29,Only B5-R excludes,0,0.0
+3,2,29,Only B2-M excludes,50,0.0104065478550713
+3,2,29,Different exclusions,500,0.009253208765341839
+3,2,30,Same map,5500,0.0
+3,2,30,Only B5-R excludes,0,0.0
+3,2,30,Only B2-M excludes,0,0.0
+3,2,30,Different exclusions,500,-0.002654395849025094
+3,2,31,Same map,5650,0.0
+3,2,31,Only B5-R excludes,0,0.0
+3,2,31,Only B2-M excludes,0,0.0
+3,2,31,Different exclusions,350,-0.010411174519700072
+3,3,0,Same map,5150,0.0
+3,3,0,Only B5-R excludes,250,-37.1080852256705
+3,3,0,Only B2-M excludes,250,0.007717885142682622
+3,3,0,Different exclusions,350,79.682885676626
+3,3,1,Same map,5450,0.0
+3,3,1,Only B5-R excludes,50,0.0005134522777965207
+3,3,1,Only B2-M excludes,200,-0.0021016305905302277
+3,3,1,Different exclusions,300,79.70041925517434
+3,3,2,Same map,5350,0.0
+3,3,2,Only B5-R excludes,100,-0.00017423839813570456
+3,3,2,Only B2-M excludes,200,0.006684643269366208
+3,3,2,Different exclusions,350,0.03375409361348634
+3,3,3,Same map,5300,0.0
+3,3,3,Only B5-R excludes,100,-1.3668534395452793e-06
+3,3,3,Only B2-M excludes,100,0.018062230945877875
+3,3,3,Different exclusions,500,0.01144716412275612
+3,3,4,Same map,4800,0.0
+3,3,4,Only B5-R excludes,100,0.017556402613584373
+3,3,4,Only B2-M excludes,400,0.027854840985487874
+3,3,4,Different exclusions,700,-21.913446059882247
+3,3,5,Same map,5000,0.0
+3,3,5,Only B5-R excludes,150,2.7554785140255706
+3,3,5,Only B2-M excludes,250,2.7738878385582004
+3,3,5,Different exclusions,600,-0.07044593074795068
+3,3,6,Same map,4855,0.0
+3,3,6,Only B5-R excludes,150,0.003091000540350976
+3,3,6,Only B2-M excludes,400,0.027726584424997328
+3,3,6,Different exclusions,595,0.00461434202341574
+3,3,7,Same map,5150,0.0
+3,3,7,Only B5-R excludes,150,-0.00968134185285228
+3,3,7,Only B2-M excludes,100,0.000364397798438894
+3,3,7,Different exclusions,600,0.07846930617480372
+3,3,8,Same map,5050,0.0
+3,3,8,Only B5-R excludes,100,-0.010282394940625182
+3,3,8,Only B2-M excludes,150,0.010513075155700227
+3,3,8,Different exclusions,700,0.0010721937350343454
+3,3,9,Same map,5150,0.0
+3,3,9,Only B5-R excludes,0,0.0
+3,3,9,Only B2-M excludes,200,0.01346050843083992
+3,3,9,Different exclusions,650,0.0006713010548886387
+3,3,10,Same map,5150,0.0
+3,3,10,Only B5-R excludes,0,0.0
+3,3,10,Only B2-M excludes,250,0.38062890055374826
+3,3,10,Different exclusions,600,-0.00027905034616777693
+3,3,11,Same map,5000,0.0
+3,3,11,Only B5-R excludes,0,0.0
+3,3,11,Only B2-M excludes,150,0.3734778266670115
+3,3,11,Different exclusions,850,0.0016253865503923599
+3,3,12,Same map,5150,0.0
+3,3,12,Only B5-R excludes,100,0.3789076279179374
+3,3,12,Only B2-M excludes,100,0.37776581266023757
+3,3,12,Different exclusions,650,-0.004364364985637068
+3,3,13,Same map,5150,0.0
+3,3,13,Only B5-R excludes,200,0.36452303789902174
+3,3,13,Only B2-M excludes,0,0.0
+3,3,13,Different exclusions,650,-0.0052219420187460865
+3,3,14,Same map,5300,0.0
+3,3,14,Only B5-R excludes,100,-0.002569368150184851
+3,3,14,Only B2-M excludes,100,0.01049362564730423
+3,3,14,Different exclusions,500,0.012083679143641318
+3,3,15,Same map,5200,0.0
+3,3,15,Only B5-R excludes,200,-0.0023993145946262025
+3,3,15,Only B2-M excludes,250,5.533739817816757
+3,3,15,Different exclusions,350,-0.0008534553160521732
+3,3,16,Same map,5100,0.0
+3,3,16,Only B5-R excludes,100,6.86501322960769e-06
+3,3,16,Only B2-M excludes,200,0.009002603286770963
+3,3,16,Different exclusions,600,-0.006295089775540001
+3,3,17,Same map,4900,0.0
+3,3,17,Only B5-R excludes,300,-0.002513315283089049
+3,3,17,Only B2-M excludes,150,0.03146634203271094
+3,3,17,Different exclusions,650,-0.12156106944273243
+3,3,18,Same map,5100,0.0
+3,3,18,Only B5-R excludes,400,0.04442231926313312
+3,3,18,Only B2-M excludes,0,0.0
+3,3,18,Different exclusions,500,0.0013789754636340241
+3,3,19,Same map,5250,0.0
+3,3,19,Only B5-R excludes,400,-0.03942505623099465
+3,3,19,Only B2-M excludes,50,0.00016300720916011802
+3,3,19,Different exclusions,300,-0.021002733617178318
+3,3,20,Same map,5155,0.0
+3,3,20,Only B5-R excludes,200,-0.006863819728520724
+3,3,20,Only B2-M excludes,145,0.003489116610073718
+3,3,20,Different exclusions,500,0.00972112961636787
+3,3,21,Same map,5150,0.0
+3,3,21,Only B5-R excludes,0,0.0
+3,3,21,Only B2-M excludes,300,0.02645936936994929
+3,3,21,Different exclusions,550,-0.026609668996826433
+3,3,22,Same map,4850,0.0
+3,3,22,Only B5-R excludes,100,-0.00018056025617423267
+3,3,22,Only B2-M excludes,250,0.015897794015787992
+3,3,22,Different exclusions,800,0.016366348970254165
+3,3,23,Same map,4750,0.0
+3,3,23,Only B5-R excludes,300,-0.004400047200137511
+3,3,23,Only B2-M excludes,200,0.011325186159814798
+3,3,23,Different exclusions,750,0.014484653148771962
+3,3,24,Same map,4800,0.0
+3,3,24,Only B5-R excludes,350,-0.013272729283464587
+3,3,24,Only B2-M excludes,350,5.599956042038299
+3,3,24,Different exclusions,500,0.0053143051967502125
+3,3,25,Same map,4905,0.0
+3,3,25,Only B5-R excludes,250,-21.891184134934043
+3,3,25,Only B2-M excludes,250,0.10544079260268131
+3,3,25,Different exclusions,595,0.37865477053075014
+3,3,26,Same map,5250,0.0
+3,3,26,Only B5-R excludes,100,-2.759079858111734e-05
+3,3,26,Only B2-M excludes,200,0.08992669461782538
+3,3,26,Different exclusions,450,0.013211413090007805
+3,3,27,Same map,5450,0.0
+3,3,27,Only B5-R excludes,50,6.759183375243865e-05
+3,3,27,Only B2-M excludes,0,0.0
+3,3,27,Different exclusions,500,-0.010439107850993288
+3,3,28,Same map,5250,0.0
+3,3,28,Only B5-R excludes,150,-0.0009460549310381922
+3,3,28,Only B2-M excludes,0,0.0
+3,3,28,Different exclusions,600,-0.008041976931134525
+3,3,29,Same map,5000,0.0
+3,3,29,Only B5-R excludes,350,0.012750465333508772
+3,3,29,Only B2-M excludes,0,0.0
+3,3,29,Different exclusions,650,0.1094649352106462
+3,3,30,Same map,4650,0.0
+3,3,30,Only B5-R excludes,600,0.0009403498639221795
+3,3,30,Only B2-M excludes,100,-0.00594856177780398
+3,3,30,Different exclusions,650,0.5191680481513623
+3,3,31,Same map,4900,0.0
+3,3,31,Only B5-R excludes,600,-21.891908494560383
+3,3,31,Only B2-M excludes,150,0.007740876036909995
+3,3,31,Different exclusions,350,-0.017749307861960002
+4,1,0,Same map,5500,0.0
+4,1,0,Only B5-R excludes,0,0.0
+4,1,0,Only B2-M excludes,0,0.0
+4,1,0,Different exclusions,500,0.004237286171251464
+4,1,1,Same map,5500,0.0
+4,1,1,Only B5-R excludes,100,-0.03259385575240428
+4,1,1,Only B2-M excludes,0,0.0
+4,1,1,Different exclusions,400,0.0003217861088157227
+4,1,2,Same map,5700,0.0
+4,1,2,Only B5-R excludes,50,-0.002418605746974256
+4,1,2,Only B2-M excludes,0,0.0
+4,1,2,Different exclusions,250,-0.020860659880590465
+4,1,3,Same map,5400,0.0
+4,1,3,Only B5-R excludes,100,-7.134371790367335e-06
+4,1,3,Only B2-M excludes,0,0.0
+4,1,3,Different exclusions,500,-0.023370314183381057
+4,1,4,Same map,5500,0.0
+4,1,4,Only B5-R excludes,0,0.0
+4,1,4,Only B2-M excludes,0,0.0
+4,1,4,Different exclusions,500,0.001765474189026959
+4,1,5,Same map,5600,0.0
+4,1,5,Only B5-R excludes,50,-0.007126632089335986
+4,1,5,Only B2-M excludes,0,0.0
+4,1,5,Different exclusions,350,0.0023702330885728346
+4,1,6,Same map,5750,0.0
+4,1,6,Only B5-R excludes,0,0.0
+4,1,6,Only B2-M excludes,0,0.0
+4,1,6,Different exclusions,250,0.8814806177789568
+4,1,7,Same map,5400,0.0
+4,1,7,Only B5-R excludes,0,0.0
+4,1,7,Only B2-M excludes,0,0.0
+4,1,7,Different exclusions,600,-0.018464756829252433
+4,1,8,Same map,5050,0.0
+4,1,8,Only B5-R excludes,0,0.0
+4,1,8,Only B2-M excludes,0,0.0
+4,1,8,Different exclusions,950,0.03918798968721714
+4,1,9,Same map,5300,0.0
+4,1,9,Only B5-R excludes,50,-3.267861997218211e-06
+4,1,9,Only B2-M excludes,0,0.0
+4,1,9,Different exclusions,650,-0.007269584370007183
+4,1,10,Same map,5350,0.0
+4,1,10,Only B5-R excludes,0,0.0
+4,1,10,Only B2-M excludes,0,0.0
+4,1,10,Different exclusions,650,-0.010853569221702924
+4,1,11,Same map,5650,0.0
+4,1,11,Only B5-R excludes,0,0.0
+4,1,11,Only B2-M excludes,0,0.0
+4,1,11,Different exclusions,350,0.00854863416293708
+4,1,12,Same map,5900,0.0
+4,1,12,Only B5-R excludes,0,0.0
+4,1,12,Only B2-M excludes,0,0.0
+4,1,12,Different exclusions,100,0.002270107318457387
+4,1,13,Same map,5855,0.0
+4,1,13,Only B5-R excludes,0,0.0
+4,1,13,Only B2-M excludes,45,0.24686802952348974
+4,1,13,Different exclusions,100,-0.01039479136118013
+4,1,14,Same map,5700,0.0
+4,1,14,Only B5-R excludes,0,0.0
+4,1,14,Only B2-M excludes,150,0.26755116718735894
+4,1,14,Different exclusions,150,0.008607980799302781
+4,1,15,Same map,5600,0.0
+4,1,15,Only B5-R excludes,0,0.0
+4,1,15,Only B2-M excludes,100,0.25793098114995816
+4,1,15,Different exclusions,300,0.010711096370769184
+4,1,16,Same map,5550,0.0
+4,1,16,Only B5-R excludes,50,-0.0005461642891154338
+4,1,16,Only B2-M excludes,200,0.27639702061164617
+4,1,16,Different exclusions,200,-0.008594457844131466
+4,1,17,Same map,5700,0.0
+4,1,17,Only B5-R excludes,50,-0.0005456343180953205
+4,1,17,Only B2-M excludes,100,0.2629117831542899
+4,1,17,Different exclusions,150,0.24479075269240783
+4,1,18,Same map,5800,0.0
+4,1,18,Only B5-R excludes,0,0.0
+4,1,18,Only B2-M excludes,100,0.2628122836363387
+4,1,18,Different exclusions,100,-0.06072381814525411
+4,1,19,Same map,5700,0.0
+4,1,19,Only B5-R excludes,0,0.0
+4,1,19,Only B2-M excludes,0,0.0
+4,1,19,Different exclusions,300,-0.011426276453796482
+4,1,20,Same map,5500,0.0
+4,1,20,Only B5-R excludes,0,0.0
+4,1,20,Only B2-M excludes,0,0.0
+4,1,20,Different exclusions,500,-0.011586874515382496
+4,1,21,Same map,5500,0.0
+4,1,21,Only B5-R excludes,0,0.0
+4,1,21,Only B2-M excludes,0,0.0
+4,1,21,Different exclusions,500,0.01285896193319438
+4,1,22,Same map,5500,0.0
+4,1,22,Only B5-R excludes,0,0.0
+4,1,22,Only B2-M excludes,0,0.0
+4,1,22,Different exclusions,500,0.013391411991179498
+4,1,23,Same map,5650,0.0
+4,1,23,Only B5-R excludes,0,0.0
+4,1,23,Only B2-M excludes,0,0.0
+4,1,23,Different exclusions,350,-0.004204571390439089
+4,1,24,Same map,5600,0.0
+4,1,24,Only B5-R excludes,0,0.0
+4,1,24,Only B2-M excludes,0,0.0
+4,1,24,Different exclusions,400,-0.0028492824806816124
+4,1,25,Same map,5450,0.0
+4,1,25,Only B5-R excludes,50,0.008609863052366109
+4,1,25,Only B2-M excludes,0,0.0
+4,1,25,Different exclusions,500,-0.029260279090883443
+4,1,26,Same map,5600,0.0
+4,1,26,Only B5-R excludes,0,0.0
+4,1,26,Only B2-M excludes,0,0.0
+4,1,26,Different exclusions,400,-0.012885333215439007
+4,1,27,Same map,5550,0.0
+4,1,27,Only B5-R excludes,0,0.0
+4,1,27,Only B2-M excludes,50,0.04333624712888519
+4,1,27,Different exclusions,400,0.0038440751178295757
+4,1,28,Same map,5555,0.0
+4,1,28,Only B5-R excludes,0,0.0
+4,1,28,Only B2-M excludes,50,0.043228058163140494
+4,1,28,Different exclusions,395,0.0030205779940297764
+4,1,29,Same map,5150,0.0
+4,1,29,Only B5-R excludes,100,-0.012279907990248026
+4,1,29,Only B2-M excludes,50,-0.8258397633602784
+4,1,29,Different exclusions,700,0.012660584930598991
+4,1,30,Same map,5250,0.0
+4,1,30,Only B5-R excludes,0,0.0
+4,1,30,Only B2-M excludes,0,0.0
+4,1,30,Different exclusions,750,0.005711606032417224
+4,1,31,Same map,5450,0.0
+4,1,31,Only B5-R excludes,0,0.0
+4,1,31,Only B2-M excludes,0,0.0
+4,1,31,Different exclusions,550,0.0002856307222922183
+4,2,0,Same map,5600,0.0
+4,2,0,Only B5-R excludes,0,0.0
+4,2,0,Only B2-M excludes,50,-0.001207422576617842
+4,2,0,Different exclusions,350,0.03334254361630389
+4,2,1,Same map,5600,0.0
+4,2,1,Only B5-R excludes,0,0.0
+4,2,1,Only B2-M excludes,50,0.023459762349771266
+4,2,1,Different exclusions,350,0.05073074979994821
+4,2,2,Same map,5700,0.0
+4,2,2,Only B5-R excludes,0,0.0
+4,2,2,Only B2-M excludes,0,0.0
+4,2,2,Different exclusions,300,0.0008379004268428751
+4,2,3,Same map,5600,0.0
+4,2,3,Only B5-R excludes,50,0.00021466590096009755
+4,2,3,Only B2-M excludes,50,2.6171343096837213e-05
+4,2,3,Different exclusions,300,0.0034019810287681156
+4,2,4,Same map,5600,0.0
+4,2,4,Only B5-R excludes,50,-0.02060375375855581
+4,2,4,Only B2-M excludes,0,0.0
+4,2,4,Different exclusions,350,0.019320742018523244
+4,2,5,Same map,5600,0.0
+4,2,5,Only B5-R excludes,100,0.010407108965832775
+4,2,5,Only B2-M excludes,0,0.0
+4,2,5,Different exclusions,300,0.008042416098229907
+4,2,6,Same map,5500,0.0
+4,2,6,Only B5-R excludes,50,7.19633541490373e-08
+4,2,6,Only B2-M excludes,0,0.0
+4,2,6,Different exclusions,450,0.007361572011199126
+4,2,7,Same map,5400,0.0
+4,2,7,Only B5-R excludes,0,0.0
+4,2,7,Only B2-M excludes,0,0.0
+4,2,7,Different exclusions,600,0.03637194217078704
+4,2,8,Same map,5600,0.0
+4,2,8,Only B5-R excludes,0,0.0
+4,2,8,Only B2-M excludes,0,0.0
+4,2,8,Different exclusions,400,-0.00692769631380223
+4,2,9,Same map,5400,0.0
+4,2,9,Only B5-R excludes,0,0.0
+4,2,9,Only B2-M excludes,0,0.0
+4,2,9,Different exclusions,600,-0.014671337236831053
+4,2,10,Same map,5800,0.0
+4,2,10,Only B5-R excludes,0,0.0
+4,2,10,Only B2-M excludes,50,0.010412707489712878
+4,2,10,Different exclusions,150,0.008041093644237074
+4,2,11,Same map,5850,0.0
+4,2,11,Only B5-R excludes,0,0.0
+4,2,11,Only B2-M excludes,50,1.2968329320084686e-05
+4,2,11,Different exclusions,100,-0.01826501750881074
+4,2,12,Same map,5500,0.0
+4,2,12,Only B5-R excludes,0,0.0
+4,2,12,Only B2-M excludes,50,1.2320738688284319e-05
+4,2,12,Different exclusions,450,-0.01554880126924575
+4,2,13,Same map,5250,0.0
+4,2,13,Only B5-R excludes,0,0.0
+4,2,13,Only B2-M excludes,0,0.0
+4,2,13,Different exclusions,750,-0.007781393838776007
+4,2,14,Same map,5255,0.0
+4,2,14,Only B5-R excludes,0,0.0
+4,2,14,Only B2-M excludes,0,0.0
+4,2,14,Different exclusions,745,-0.04224940448371238
+4,2,15,Same map,5550,0.0
+4,2,15,Only B5-R excludes,0,0.0
+4,2,15,Only B2-M excludes,0,0.0
+4,2,15,Different exclusions,450,-0.0005865953563528532
+4,2,16,Same map,5800,0.0
+4,2,16,Only B5-R excludes,0,0.0
+4,2,16,Only B2-M excludes,0,0.0
+4,2,16,Different exclusions,200,-0.020198416455369274
+4,2,17,Same map,5850,0.0
+4,2,17,Only B5-R excludes,0,0.0
+4,2,17,Only B2-M excludes,0,0.0
+4,2,17,Different exclusions,150,0.005021285724907967
+4,2,18,Same map,5650,0.0
+4,2,18,Only B5-R excludes,0,0.0
+4,2,18,Only B2-M excludes,50,1.6231827183875658e-06
+4,2,18,Different exclusions,300,-0.0051483369227304215
+4,2,19,Same map,5450,0.0
+4,2,19,Only B5-R excludes,0,0.0
+4,2,19,Only B2-M excludes,50,-5.021497401598519e-07
+4,2,19,Different exclusions,500,0.008607363871253434
+4,2,20,Same map,5300,0.0
+4,2,20,Only B5-R excludes,50,-0.013732860353266658
+4,2,20,Only B2-M excludes,0,0.0
+4,2,20,Different exclusions,650,0.044644517157564186
+4,2,21,Same map,5405,0.0
+4,2,21,Only B5-R excludes,50,-0.0033733012896347064
+4,2,21,Only B2-M excludes,0,0.0
+4,2,21,Different exclusions,545,0.0068024559108765415
+4,2,22,Same map,5600,0.0
+4,2,22,Only B5-R excludes,50,-0.00337509679132464
+4,2,22,Only B2-M excludes,0,0.0
+4,2,22,Different exclusions,350,-0.0012463552757105336
+4,2,23,Same map,5750,0.0
+4,2,23,Only B5-R excludes,0,0.0
+4,2,23,Only B2-M excludes,0,0.0
+4,2,23,Different exclusions,250,-0.017917218041240177
+4,2,24,Same map,5800,0.0
+4,2,24,Only B5-R excludes,0,0.0
+4,2,24,Only B2-M excludes,0,0.0
+4,2,24,Different exclusions,200,-0.00018155462452799462
+4,2,25,Same map,5650,0.0
+4,2,25,Only B5-R excludes,0,0.0
+4,2,25,Only B2-M excludes,0,0.0
+4,2,25,Different exclusions,350,9.446407779561206e-05
+4,2,26,Same map,5850,0.0
+4,2,26,Only B5-R excludes,0,0.0
+4,2,26,Only B2-M excludes,0,0.0
+4,2,26,Different exclusions,150,-0.04203286941889766
+4,2,27,Same map,5950,0.0
+4,2,27,Only B5-R excludes,0,0.0
+4,2,27,Only B2-M excludes,0,0.0
+4,2,27,Different exclusions,50,-0.003750854032614606
+4,2,28,Same map,5850,0.0
+4,2,28,Only B5-R excludes,0,0.0
+4,2,28,Only B2-M excludes,0,0.0
+4,2,28,Different exclusions,150,-0.006677914570576682
+4,2,29,Same map,5800,0.0
+4,2,29,Only B5-R excludes,0,0.0
+4,2,29,Only B2-M excludes,0,0.0
+4,2,29,Different exclusions,200,-0.010399705701069361
+4,2,30,Same map,5500,0.0
+4,2,30,Only B5-R excludes,50,5.3267205655583244e-06
+4,2,30,Only B2-M excludes,0,0.0
+4,2,30,Different exclusions,450,0.01995840838857802
+4,2,31,Same map,5350,0.0
+4,2,31,Only B5-R excludes,50,-2.8538889900217603e-05
+4,2,31,Only B2-M excludes,50,0.003766785529294875
+4,2,31,Different exclusions,550,0.010178425768406517
+4,3,0,Same map,5700,0.0
+4,3,0,Only B5-R excludes,150,0.003288200370117345
+4,3,0,Only B2-M excludes,150,0.014657555004651142
+4,3,0,Different exclusions,0,0.0
+4,3,1,Same map,5405,0.0
+4,3,1,Only B5-R excludes,200,-0.006266139862862536
+4,3,1,Only B2-M excludes,150,-0.004337587210683894
+4,3,1,Different exclusions,245,0.0063342158095044945
+4,3,2,Same map,5155,0.0
+4,3,2,Only B5-R excludes,350,-0.005461467115237322
+4,3,2,Only B2-M excludes,100,0.3711019846495048
+4,3,2,Different exclusions,395,-79.70842484736696
+4,3,3,Same map,4905,0.0
+4,3,3,Only B5-R excludes,250,-0.002021052673050619
+4,3,3,Only B2-M excludes,100,0.3729697318993641
+4,3,3,Different exclusions,745,24.667249349155714
+4,3,4,Same map,5000,0.0
+4,3,4,Only B5-R excludes,300,2.7747338267309076
+4,3,4,Only B2-M excludes,200,3.5173538544733494
+4,3,4,Different exclusions,500,-0.008680146874841291
+4,3,5,Same map,5100,0.0
+4,3,5,Only B5-R excludes,250,0.008519742784512802
+4,3,5,Only B2-M excludes,150,2.8957100829292854
+4,3,5,Different exclusions,500,-2.795628892485832
+4,3,6,Same map,5300,0.0
+4,3,6,Only B5-R excludes,250,0.009120729520859332
+4,3,6,Only B2-M excludes,50,2.9056246275161643
+4,3,6,Different exclusions,400,0.00264328525840686
+4,3,7,Same map,5150,0.0
+4,3,7,Only B5-R excludes,200,-0.010526185505502798
+4,3,7,Only B2-M excludes,100,0.010412586433153582
+4,3,7,Different exclusions,550,0.07125213529067863
+4,3,8,Same map,5050,0.0
+4,3,8,Only B5-R excludes,250,-0.059066486627472214
+4,3,8,Only B2-M excludes,100,0.02075591093405582
+4,3,8,Different exclusions,600,0.05447116738287975
+4,3,9,Same map,5200,0.0
+4,3,9,Only B5-R excludes,200,0.017451169658086213
+4,3,9,Only B2-M excludes,100,0.010295337861561143
+4,3,9,Different exclusions,500,0.03818079544054037
+4,3,10,Same map,5150,0.0
+4,3,10,Only B5-R excludes,150,-0.10012013639268687
+4,3,10,Only B2-M excludes,0,0.0
+4,3,10,Different exclusions,700,-0.0017806881842310721
+4,3,11,Same map,5205,0.0
+4,3,11,Only B5-R excludes,100,-2.80363243679739
+4,3,11,Only B2-M excludes,95,0.36219214511357656
+4,3,11,Different exclusions,600,0.005374957103359516
+4,3,12,Same map,5400,0.0
+4,3,12,Only B5-R excludes,100,0.37010884588347587
+4,3,12,Only B2-M excludes,200,0.3501335899070336
+4,3,12,Different exclusions,300,0.00017781391369360716
+4,3,13,Same map,5150,0.0
+4,3,13,Only B5-R excludes,100,0.3606026997965771
+4,3,13,Only B2-M excludes,200,0.35820552368946496
+4,3,13,Different exclusions,550,0.023914343116914514
+4,3,14,Same map,5150,0.0
+4,3,14,Only B5-R excludes,200,0.7366999005144226
+4,3,14,Only B2-M excludes,400,0.008598645128009811
+4,3,14,Different exclusions,250,0.06892953996771944
+4,3,15,Same map,5255,0.0
+4,3,15,Only B5-R excludes,150,0.3622109639201952
+4,3,15,Only B2-M excludes,245,2.79397285587879
+4,3,15,Different exclusions,350,-0.007610135541203944
+4,3,16,Same map,4900,0.0
+4,3,16,Only B5-R excludes,150,-0.001341615722321182
+4,3,16,Only B2-M excludes,600,2.682744895743597
+4,3,16,Different exclusions,350,0.000830432089878868
+4,3,17,Same map,4650,0.0
+4,3,17,Only B5-R excludes,100,-21.883044858378543
+4,3,17,Only B2-M excludes,400,0.38038938237059766
+4,3,17,Different exclusions,850,-0.010435105714802013
+4,3,18,Same map,4950,0.0
+4,3,18,Only B5-R excludes,50,-6.874502549222445e-07
+4,3,18,Only B2-M excludes,350,0.449326785370251
+4,3,18,Different exclusions,650,-0.0025231821255483787
+4,3,19,Same map,5050,0.0
+4,3,19,Only B5-R excludes,0,0.0
+4,3,19,Only B2-M excludes,300,0.36345044537881716
+4,3,19,Different exclusions,650,-21.86600041498787
+4,3,20,Same map,4900,0.0
+4,3,20,Only B5-R excludes,150,-0.023384644343154102
+4,3,20,Only B2-M excludes,500,0.006766894353742512
+4,3,20,Different exclusions,450,0.032930030841263565
+4,3,21,Same map,5150,0.0
+4,3,21,Only B5-R excludes,150,-0.033959678613248175
+4,3,21,Only B2-M excludes,350,2.790909593946573
+4,3,21,Different exclusions,350,0.03164765731323578
+4,3,22,Same map,5100,0.0
+4,3,22,Only B5-R excludes,150,-0.026182732718212313
+4,3,22,Only B2-M excludes,500,-0.0010854726189556772
+4,3,22,Different exclusions,250,-0.00574058734856425
+4,3,23,Same map,5200,0.0
+4,3,23,Only B5-R excludes,200,-0.00015945281177305804
+4,3,23,Only B2-M excludes,250,1.9171619626645355
+4,3,23,Different exclusions,350,0.0016417931802991958
+4,3,24,Same map,4750,0.0
+4,3,24,Only B5-R excludes,150,0.008575339159850275
+4,3,24,Only B2-M excludes,400,-0.0099900200140672
+4,3,24,Different exclusions,700,-0.0010318099997715432
+4,3,25,Same map,4650,0.0
+4,3,25,Only B5-R excludes,300,-21.895272556226463
+4,3,25,Only B2-M excludes,250,0.3792703536638249
+4,3,25,Different exclusions,800,-0.014496496674725199
+4,3,26,Same map,5250,0.0
+4,3,26,Only B5-R excludes,150,0.007119204966884751
+4,3,26,Only B2-M excludes,200,0.3737350141248714
+4,3,26,Different exclusions,400,21.997806139812674
+4,3,27,Same map,5300,0.0
+4,3,27,Only B5-R excludes,250,0.0046802834332608425
+4,3,27,Only B2-M excludes,100,0.36796124414756204
+4,3,27,Different exclusions,350,0.003694816168911308
+4,3,28,Same map,5200,0.0
+4,3,28,Only B5-R excludes,200,-0.020452372591598898
+4,3,28,Only B2-M excludes,100,0.37961150454216047
+4,3,28,Different exclusions,500,0.014537309701709236
+4,3,29,Same map,5255,0.0
+4,3,29,Only B5-R excludes,250,0.005999439132064677
+4,3,29,Only B2-M excludes,150,0.4035094684467662
+4,3,29,Different exclusions,345,-0.017970267748876743
+4,3,30,Same map,5400,0.0
+4,3,30,Only B5-R excludes,200,-0.006820916773244815
+4,3,30,Only B2-M excludes,150,0.3872584460998977
+4,3,30,Different exclusions,250,-0.017418517679376223
+4,3,31,Same map,5650,0.0
+4,3,31,Only B5-R excludes,200,-0.09734302832911743
+4,3,31,Only B2-M excludes,150,0.008865596104066745
+4,3,31,Different exclusions,0,0.0
+5,1,0,Same map,5650,0.0
+5,1,0,Only B5-R excludes,50,-0.010386418852064693
+5,1,0,Only B2-M excludes,0,0.0
+5,1,0,Different exclusions,300,-0.01584086655368549
+5,1,1,Same map,5600,0.0
+5,1,1,Only B5-R excludes,0,0.0
+5,1,1,Only B2-M excludes,0,0.0
+5,1,1,Different exclusions,400,-0.01251056783952248
+5,1,2,Same map,5850,0.0
+5,1,2,Only B5-R excludes,0,0.0
+5,1,2,Only B2-M excludes,50,-0.0018567686369776915
+5,1,2,Different exclusions,100,0.0053712145225250285
+5,1,3,Same map,5800,0.0
+5,1,3,Only B5-R excludes,0,0.0
+5,1,3,Only B2-M excludes,50,0.012814332269515857
+5,1,3,Different exclusions,150,0.012683660784052442
+5,1,4,Same map,5750,0.0
+5,1,4,Only B5-R excludes,0,0.0
+5,1,4,Only B2-M excludes,50,-0.010470049957958243
+5,1,4,Different exclusions,200,38.65323662377262
+5,1,5,Same map,5800,0.0
+5,1,5,Only B5-R excludes,0,0.0
+5,1,5,Only B2-M excludes,50,1.6817400368016967e-05
+5,1,5,Different exclusions,150,0.0009145776984904573
+5,1,6,Same map,5700,0.0
+5,1,6,Only B5-R excludes,50,-1.0797997128827322e-06
+5,1,6,Only B2-M excludes,50,2.0109291633288807e-05
+5,1,6,Different exclusions,200,-0.017155402984268004
+5,1,7,Same map,5700,0.0
+5,1,7,Only B5-R excludes,50,-9.183236866074991e-07
+5,1,7,Only B2-M excludes,50,1.816087429506381e-05
+5,1,7,Different exclusions,200,-0.006136696913410871
+5,1,8,Same map,5750,0.0
+5,1,8,Only B5-R excludes,0,0.0
+5,1,8,Only B2-M excludes,0,0.0
+5,1,8,Different exclusions,250,-0.015056504803352204
+5,1,9,Same map,5200,0.0
+5,1,9,Only B5-R excludes,0,0.0
+5,1,9,Only B2-M excludes,0,0.0
+5,1,9,Different exclusions,800,-0.020146824335614398
+5,1,10,Same map,5200,0.0
+5,1,10,Only B5-R excludes,0,0.0
+5,1,10,Only B2-M excludes,0,0.0
+5,1,10,Different exclusions,800,-0.017812357561253375
+5,1,11,Same map,5400,0.0
+5,1,11,Only B5-R excludes,0,0.0
+5,1,11,Only B2-M excludes,0,0.0
+5,1,11,Different exclusions,600,0.011879159008261806
+5,1,12,Same map,5650,0.0
+5,1,12,Only B5-R excludes,0,0.0
+5,1,12,Only B2-M excludes,0,0.0
+5,1,12,Different exclusions,350,-0.06623899519297059
+5,1,13,Same map,5500,0.0
+5,1,13,Only B5-R excludes,0,0.0
+5,1,13,Only B2-M excludes,0,0.0
+5,1,13,Different exclusions,500,-0.07729072077183852
+5,1,14,Same map,5600,0.0
+5,1,14,Only B5-R excludes,0,0.0
+5,1,14,Only B2-M excludes,0,0.0
+5,1,14,Different exclusions,400,-0.043214466176417034
+5,1,15,Same map,5600,0.0
+5,1,15,Only B5-R excludes,50,-0.010614650197817266
+5,1,15,Only B2-M excludes,0,0.0
+5,1,15,Different exclusions,350,-0.006599776266728214
+5,1,16,Same map,5700,0.0
+5,1,16,Only B5-R excludes,0,0.0
+5,1,16,Only B2-M excludes,0,0.0
+5,1,16,Different exclusions,300,-0.0103306987603732
+5,1,17,Same map,5450,0.0
+5,1,17,Only B5-R excludes,0,0.0
+5,1,17,Only B2-M excludes,0,0.0
+5,1,17,Different exclusions,550,-0.0539562783085251
+5,1,18,Same map,5400,0.0
+5,1,18,Only B5-R excludes,50,-0.008562477718021318
+5,1,18,Only B2-M excludes,0,0.0
+5,1,18,Different exclusions,550,-0.07490957771067835
+5,1,19,Same map,5500,0.0
+5,1,19,Only B5-R excludes,50,-0.010632854347676272
+5,1,19,Only B2-M excludes,0,0.0
+5,1,19,Different exclusions,450,0.001322044086745462
+5,1,20,Same map,5750,0.0
+5,1,20,Only B5-R excludes,50,-0.008550044441242438
+5,1,20,Only B2-M excludes,0,0.0
+5,1,20,Different exclusions,200,-0.008269253767073569
+5,1,21,Same map,5800,0.0
+5,1,21,Only B5-R excludes,50,-5.056187361648667e-07
+5,1,21,Only B2-M excludes,0,0.0
+5,1,21,Different exclusions,150,8.990071130382324
+5,1,22,Same map,5505,0.0
+5,1,22,Only B5-R excludes,50,-8.912356258672517e-07
+5,1,22,Only B2-M excludes,0,0.0
+5,1,22,Different exclusions,445,-0.02741776972857781
+5,1,23,Same map,5550,0.0
+5,1,23,Only B5-R excludes,0,0.0
+5,1,23,Only B2-M excludes,0,0.0
+5,1,23,Different exclusions,450,0.0074220235697751566
+5,1,24,Same map,5750,0.0
+5,1,24,Only B5-R excludes,0,0.0
+5,1,24,Only B2-M excludes,0,0.0
+5,1,24,Different exclusions,250,-0.014786990966305263
+5,1,25,Same map,5800,0.0
+5,1,25,Only B5-R excludes,0,0.0
+5,1,25,Only B2-M excludes,0,0.0
+5,1,25,Different exclusions,200,-0.01578067154990109
+5,1,26,Same map,5750,0.0
+5,1,26,Only B5-R excludes,0,0.0
+5,1,26,Only B2-M excludes,0,0.0
+5,1,26,Different exclusions,250,-0.01335511366620499
+5,1,27,Same map,5600,0.0
+5,1,27,Only B5-R excludes,0,0.0
+5,1,27,Only B2-M excludes,0,0.0
+5,1,27,Different exclusions,400,-0.005954267034827106
+5,1,28,Same map,5650,0.0
+5,1,28,Only B5-R excludes,0,0.0
+5,1,28,Only B2-M excludes,0,0.0
+5,1,28,Different exclusions,350,0.018948731281437786
+5,1,29,Same map,5700,0.0
+5,1,29,Only B5-R excludes,0,0.0
+5,1,29,Only B2-M excludes,0,0.0
+5,1,29,Different exclusions,300,-0.0005045977113785594
+5,1,30,Same map,5550,0.0
+5,1,30,Only B5-R excludes,50,-0.018936250010131387
+5,1,30,Only B2-M excludes,0,0.0
+5,1,30,Different exclusions,400,-0.07965737423348965
+5,1,31,Same map,5650,0.0
+5,1,31,Only B5-R excludes,50,-0.010330094506976997
+5,1,31,Only B2-M excludes,0,0.0
+5,1,31,Different exclusions,300,-0.010564937234187468
+5,2,0,Same map,5350,0.0
+5,2,0,Only B5-R excludes,0,0.0
+5,2,0,Only B2-M excludes,50,-0.008296574516912146
+5,2,0,Different exclusions,600,0.02755575132638626
+5,2,1,Same map,5600,0.0
+5,2,1,Only B5-R excludes,0,0.0
+5,2,1,Only B2-M excludes,0,0.0
+5,2,1,Different exclusions,400,0.013264347410990628
+5,2,2,Same map,5550,0.0
+5,2,2,Only B5-R excludes,0,0.0
+5,2,2,Only B2-M excludes,0,0.0
+5,2,2,Different exclusions,450,0.009944936621751343
+5,2,3,Same map,5500,0.0
+5,2,3,Only B5-R excludes,0,0.0
+5,2,3,Only B2-M excludes,0,0.0
+5,2,3,Different exclusions,500,-0.017386714756772382
+5,2,4,Same map,5750,0.0
+5,2,4,Only B5-R excludes,0,0.0
+5,2,4,Only B2-M excludes,0,0.0
+5,2,4,Different exclusions,250,-0.009126237328498401
+5,2,5,Same map,5705,0.0
+5,2,5,Only B5-R excludes,0,0.0
+5,2,5,Only B2-M excludes,0,0.0
+5,2,5,Different exclusions,295,-0.029314282245499028
+5,2,6,Same map,5650,0.0
+5,2,6,Only B5-R excludes,0,0.0
+5,2,6,Only B2-M excludes,0,0.0
+5,2,6,Different exclusions,350,0.0037208521005118473
+5,2,7,Same map,5700,0.0
+5,2,7,Only B5-R excludes,0,0.0
+5,2,7,Only B2-M excludes,0,0.0
+5,2,7,Different exclusions,300,-0.026863767406623665
+5,2,8,Same map,5700,0.0
+5,2,8,Only B5-R excludes,0,0.0
+5,2,8,Only B2-M excludes,0,0.0
+5,2,8,Different exclusions,300,0.01221938992737069
+5,2,9,Same map,5550,0.0
+5,2,9,Only B5-R excludes,0,0.0
+5,2,9,Only B2-M excludes,0,0.0
+5,2,9,Different exclusions,450,0.003220388441838361
+5,2,10,Same map,5700,0.0
+5,2,10,Only B5-R excludes,0,0.0
+5,2,10,Only B2-M excludes,0,0.0
+5,2,10,Different exclusions,300,-0.004709039960180047
+5,2,11,Same map,5450,0.0
+5,2,11,Only B5-R excludes,0,0.0
+5,2,11,Only B2-M excludes,0,0.0
+5,2,11,Different exclusions,550,-0.01191345861621303
+5,2,12,Same map,5350,0.0
+5,2,12,Only B5-R excludes,50,-0.00021134885506677187
+5,2,12,Only B2-M excludes,0,0.0
+5,2,12,Different exclusions,600,0.009375504664974766
+5,2,13,Same map,5400,0.0
+5,2,13,Only B5-R excludes,100,0.02039271791835405
+5,2,13,Only B2-M excludes,0,0.0
+5,2,13,Different exclusions,500,0.0012132810078661809
+5,2,14,Same map,5300,0.0
+5,2,14,Only B5-R excludes,50,3.0463272399534525e-05
+5,2,14,Only B2-M excludes,0,0.0
+5,2,14,Different exclusions,650,-0.0015949585341260212
+5,2,15,Same map,5250,0.0
+5,2,15,Only B5-R excludes,50,3.1050120527649014e-05
+5,2,15,Only B2-M excludes,50,0.0037672717093158925
+5,2,15,Different exclusions,650,0.014363288349499771
+5,2,16,Same map,5350,0.0
+5,2,16,Only B5-R excludes,50,-0.009398799797975286
+5,2,16,Only B2-M excludes,0,0.0
+5,2,16,Different exclusions,600,-0.015959379790676718
+5,2,17,Same map,5600,0.0
+5,2,17,Only B5-R excludes,50,-0.018661163987084357
+5,2,17,Only B2-M excludes,0,0.0
+5,2,17,Different exclusions,350,-0.011618768722599393
+5,2,18,Same map,5750,0.0
+5,2,18,Only B5-R excludes,50,-0.01866054284338233
+5,2,18,Only B2-M excludes,0,0.0
+5,2,18,Different exclusions,200,-7.86229260531467e-06
+5,2,19,Same map,5850,0.0
+5,2,19,Only B5-R excludes,0,0.0
+5,2,19,Only B2-M excludes,0,0.0
+5,2,19,Different exclusions,150,0.011327286075730468
+5,2,20,Same map,5800,0.0
+5,2,20,Only B5-R excludes,50,-5.660122855235952e-07
+5,2,20,Only B2-M excludes,0,0.0
+5,2,20,Different exclusions,150,0.009165678044320233
+5,2,21,Same map,5650,0.0
+5,2,21,Only B5-R excludes,0,0.0
+5,2,21,Only B2-M excludes,0,0.0
+5,2,21,Different exclusions,350,-0.000299309512204126
+5,2,22,Same map,5550,0.0
+5,2,22,Only B5-R excludes,0,0.0
+5,2,22,Only B2-M excludes,0,0.0
+5,2,22,Different exclusions,450,0.009186989319506707
+5,2,23,Same map,5250,0.0
+5,2,23,Only B5-R excludes,0,0.0
+5,2,23,Only B2-M excludes,0,0.0
+5,2,23,Different exclusions,750,0.04806618490326762
+5,2,24,Same map,5600,0.0
+5,2,24,Only B5-R excludes,0,0.0
+5,2,24,Only B2-M excludes,0,0.0
+5,2,24,Different exclusions,400,0.02024306113032699
+5,2,25,Same map,5800,0.0
+5,2,25,Only B5-R excludes,0,0.0
+5,2,25,Only B2-M excludes,0,0.0
+5,2,25,Different exclusions,200,0.005143681896633749
+5,2,26,Same map,5800,0.0
+5,2,26,Only B5-R excludes,0,0.0
+5,2,26,Only B2-M excludes,50,-0.007010967061060491
+5,2,26,Different exclusions,150,6.83439924409304e-06
+5,2,27,Same map,5500,0.0
+5,2,27,Only B5-R excludes,50,0.009388700545509582
+5,2,27,Only B2-M excludes,100,-0.002832444140033875
+5,2,27,Different exclusions,350,0.019783613546187302
+5,2,28,Same map,5305,0.0
+5,2,28,Only B5-R excludes,50,-0.0011784678006952045
+5,2,28,Only B2-M excludes,100,0.0031847241475162894
+5,2,28,Different exclusions,545,0.003264510857809322
+5,2,29,Same map,5400,0.0
+5,2,29,Only B5-R excludes,50,-0.014141644338304497
+5,2,29,Only B2-M excludes,50,-6.865116977260961e-07
+5,2,29,Different exclusions,500,0.012506882750777566
+5,2,30,Same map,5400,0.0
+5,2,30,Only B5-R excludes,0,0.0
+5,2,30,Only B2-M excludes,100,-0.008298163102615295
+5,2,30,Different exclusions,500,-0.009065663255333043
+5,2,31,Same map,5255,0.0
+5,2,31,Only B5-R excludes,0,0.0
+5,2,31,Only B2-M excludes,50,-0.008296596194113416
+5,2,31,Different exclusions,695,0.023407542041269276
+5,3,0,Same map,5550,0.0
+5,3,0,Only B5-R excludes,50,0.0013733027538700435
+5,3,0,Only B2-M excludes,50,0.010530127832006983
+5,3,0,Different exclusions,350,-0.08249935992400714
+5,3,1,Same map,5400,0.0
+5,3,1,Only B5-R excludes,100,-0.00017940878970749386
+5,3,1,Only B2-M excludes,100,-0.00018203181775349868
+5,3,1,Different exclusions,400,-0.09934569531383886
+5,3,2,Same map,5150,0.0
+5,3,2,Only B5-R excludes,150,0.005620327851507876
+5,3,2,Only B2-M excludes,250,0.018634300663462958
+5,3,2,Different exclusions,450,0.00917812622722436
+5,3,3,Same map,5000,0.0
+5,3,3,Only B5-R excludes,200,-0.009099114553996297
+5,3,3,Only B2-M excludes,500,3.227100326813205
+5,3,3,Different exclusions,300,-164.79610457813087
+5,3,4,Same map,5400,0.0
+5,3,4,Only B5-R excludes,150,0.00015809312429512085
+5,3,4,Only B2-M excludes,300,0.47555070480357897
+5,3,4,Different exclusions,150,0.003049403426778172
+5,3,5,Same map,5650,0.0
+5,3,5,Only B5-R excludes,100,-0.0011987700574791259
+5,3,5,Only B2-M excludes,100,0.46080592829629524
+5,3,5,Different exclusions,150,9.827304015615844e-05
+5,3,6,Same map,5500,0.0
+5,3,6,Only B5-R excludes,200,-0.0086093608947619
+5,3,6,Only B2-M excludes,0,0.0
+5,3,6,Different exclusions,300,-0.06792735217385766
+5,3,7,Same map,5450,0.0
+5,3,7,Only B5-R excludes,150,-0.0027308890661024857
+5,3,7,Only B2-M excludes,100,0.0014869791780606947
+5,3,7,Different exclusions,300,-0.0009531856888615041
+5,3,8,Same map,5400,0.0
+5,3,8,Only B5-R excludes,150,-0.0002174116751898295
+5,3,8,Only B2-M excludes,50,-2.0247873555576343e-05
+5,3,8,Different exclusions,400,-0.004020351964500782
+5,3,9,Same map,5600,0.0
+5,3,9,Only B5-R excludes,50,-0.06300100529119575
+5,3,9,Only B2-M excludes,50,-2.081587528564464e-05
+5,3,9,Different exclusions,300,-0.01848848571789069
+5,3,10,Same map,5450,0.0
+5,3,10,Only B5-R excludes,0,0.0
+5,3,10,Only B2-M excludes,150,0.372662505443757
+5,3,10,Different exclusions,400,-0.011320746230525154
+5,3,11,Same map,5850,0.0
+5,3,11,Only B5-R excludes,0,0.0
+5,3,11,Only B2-M excludes,100,0.36697815384327137
+5,3,11,Different exclusions,50,0.00034690546612058614
+5,3,12,Same map,5450,0.0
+5,3,12,Only B5-R excludes,50,0.007202678709884824
+5,3,12,Only B2-M excludes,200,0.38674942274011265
+5,3,12,Different exclusions,300,-0.0005601323739757869
+5,3,13,Same map,5200,0.0
+5,3,13,Only B5-R excludes,200,0.010369515672459459
+5,3,13,Only B2-M excludes,100,0.010237251757360765
+5,3,13,Different exclusions,500,-0.043789820735987674
+5,3,14,Same map,5105,0.0
+5,3,14,Only B5-R excludes,245,0.07559794974925443
+5,3,14,Only B2-M excludes,150,0.007896228405990753
+5,3,14,Different exclusions,500,0.009850488868923701
+5,3,15,Same map,5100,0.0
+5,3,15,Only B5-R excludes,250,-0.01835886882220624
+5,3,15,Only B2-M excludes,100,0.00100510792147144
+5,3,15,Different exclusions,550,0.021353419418902262
+5,3,16,Same map,5250,0.0
+5,3,16,Only B5-R excludes,200,-15.252399007465746
+5,3,16,Only B2-M excludes,100,0.00040283905344287664
+5,3,16,Different exclusions,450,-0.02231283381057869
+5,3,17,Same map,5250,0.0
+5,3,17,Only B5-R excludes,150,-0.001394586197600631
+5,3,17,Only B2-M excludes,200,0.025281935609633772
+5,3,17,Different exclusions,400,-0.0101987826793794
+5,3,18,Same map,5450,0.0
+5,3,18,Only B5-R excludes,100,-0.0004915317801685255
+5,3,18,Only B2-M excludes,100,0.01815611334840074
+5,3,18,Different exclusions,350,0.007737520115490714
+5,3,19,Same map,5450,0.0
+5,3,19,Only B5-R excludes,100,0.009201068419233974
+5,3,19,Only B2-M excludes,50,0.0004931839189214048
+5,3,19,Different exclusions,400,-0.019490286840940677
+5,3,20,Same map,5400,0.0
+5,3,20,Only B5-R excludes,50,0.00011775278953272466
+5,3,20,Only B2-M excludes,100,0.0010939695126307755
+5,3,20,Different exclusions,450,0.010342071074783658
+5,3,21,Same map,5350,0.0
+5,3,21,Only B5-R excludes,0,0.0
+5,3,21,Only B2-M excludes,150,0.378474487392516
+5,3,21,Different exclusions,500,-0.009817936695369539
+5,3,22,Same map,5300,0.0
+5,3,22,Only B5-R excludes,0,0.0
+5,3,22,Only B2-M excludes,250,0.3487351171517477
+5,3,22,Different exclusions,450,0.01556383780244272
+5,3,23,Same map,5100,0.0
+5,3,23,Only B5-R excludes,200,-15.234006047231341
+5,3,23,Only B2-M excludes,100,0.01363317002522701
+5,3,23,Different exclusions,600,0.019045390349432714
+5,3,24,Same map,5350,0.0
+5,3,24,Only B5-R excludes,100,-0.004663167131719331
+5,3,24,Only B2-M excludes,100,0.007529137501274156
+5,3,24,Different exclusions,450,-0.016810909271148092
+5,3,25,Same map,5355,0.0
+5,3,25,Only B5-R excludes,200,-0.0195368251565194
+5,3,25,Only B2-M excludes,100,-0.006998122528901183
+5,3,25,Different exclusions,345,-0.008208365148904249
+5,3,26,Same map,5250,0.0
+5,3,26,Only B5-R excludes,100,0.013319304532042666
+5,3,26,Only B2-M excludes,250,0.4494607281205807
+5,3,26,Different exclusions,400,2.8112001217500078
+5,3,27,Same map,4700,0.0
+5,3,27,Only B5-R excludes,300,-1.0003278873682315
+5,3,27,Only B2-M excludes,500,0.46826519016773305
+5,3,27,Different exclusions,500,0.00494430510500269
+5,3,28,Same map,4850,0.0
+5,3,28,Only B5-R excludes,250,-0.0002582464552555912
+5,3,28,Only B2-M excludes,400,-18.74811834695543
+5,3,28,Different exclusions,500,-0.053831076054536034
+5,3,29,Same map,4605,0.0
+5,3,29,Only B5-R excludes,300,-2.9190879207170486
+5,3,29,Only B2-M excludes,450,0.01868215746600871
+5,3,29,Different exclusions,645,18.925592223753114
+5,3,30,Same map,5150,0.0
+5,3,30,Only B5-R excludes,100,-0.010351670152033199
+5,3,30,Only B2-M excludes,200,0.011873610265101822
+5,3,30,Different exclusions,550,-0.009632909205737812
+5,3,31,Same map,5300,0.0
+5,3,31,Only B5-R excludes,100,0.0013729418163133816
+5,3,31,Only B2-M excludes,200,0.02200331603022793
+5,3,31,Different exclusions,400,0.027747805188624103
+6,1,0,Same map,5550,0.0
+6,1,0,Only B5-R excludes,0,0.0
+6,1,0,Only B2-M excludes,0,0.0
+6,1,0,Different exclusions,450,0.009765345877849505
+6,1,1,Same map,5450,0.0
+6,1,1,Only B5-R excludes,0,0.0
+6,1,1,Only B2-M excludes,0,0.0
+6,1,1,Different exclusions,550,0.0028052572894729988
+6,1,2,Same map,5450,0.0
+6,1,2,Only B5-R excludes,0,0.0
+6,1,2,Only B2-M excludes,0,0.0
+6,1,2,Different exclusions,550,-0.01722656245397143
+6,1,3,Same map,5550,0.0
+6,1,3,Only B5-R excludes,0,0.0
+6,1,3,Only B2-M excludes,50,5.366503471140814e-06
+6,1,3,Different exclusions,400,-0.016703650655279765
+6,1,4,Same map,5600,0.0
+6,1,4,Only B5-R excludes,0,0.0
+6,1,4,Only B2-M excludes,0,0.0
+6,1,4,Different exclusions,400,0.00013813074846258163
+6,1,5,Same map,5550,0.0
+6,1,5,Only B5-R excludes,0,0.0
+6,1,5,Only B2-M excludes,0,0.0
+6,1,5,Different exclusions,450,-0.00042582558897018155
+6,1,6,Same map,5500,0.0
+6,1,6,Only B5-R excludes,50,1.4311873858039052e-05
+6,1,6,Only B2-M excludes,0,0.0
+6,1,6,Different exclusions,450,-0.0062347277888172405
+6,1,7,Same map,5700,0.0
+6,1,7,Only B5-R excludes,50,-1.3098043601505623e-06
+6,1,7,Only B2-M excludes,0,0.0
+6,1,7,Different exclusions,250,-0.0061869731533483
+6,1,8,Same map,5450,0.0
+6,1,8,Only B5-R excludes,50,-1.3083065856305194e-06
+6,1,8,Only B2-M excludes,0,0.0
+6,1,8,Different exclusions,500,-0.007915497238997822
+6,1,9,Same map,5600,0.0
+6,1,9,Only B5-R excludes,0,0.0
+6,1,9,Only B2-M excludes,50,-0.008610638605927043
+6,1,9,Different exclusions,350,-0.032260544472121865
+6,1,10,Same map,5400,0.0
+6,1,10,Only B5-R excludes,100,-0.008482677908773549
+6,1,10,Only B2-M excludes,50,-0.008610002783883082
+6,1,10,Different exclusions,450,-0.008537532586512856
+6,1,11,Same map,5350,0.0
+6,1,11,Only B5-R excludes,100,-8.9900588331852
+6,1,11,Only B2-M excludes,150,-0.02090381311508719
+6,1,11,Different exclusions,400,0.012800593561105524
+6,1,12,Same map,5300,0.0
+6,1,12,Only B5-R excludes,100,6.545194717077127e-05
+6,1,12,Only B2-M excludes,150,0.0115953216361908
+6,1,12,Different exclusions,450,0.23559551874616372
+6,1,13,Same map,5600,0.0
+6,1,13,Only B5-R excludes,0,0.0
+6,1,13,Only B2-M excludes,50,0.008610757014729147
+6,1,13,Different exclusions,350,-0.008662891607196145
+6,1,14,Same map,5750,0.0
+6,1,14,Only B5-R excludes,0,0.0
+6,1,14,Only B2-M excludes,0,0.0
+6,1,14,Different exclusions,250,0.017648842048221734
+6,1,15,Same map,5505,0.0
+6,1,15,Only B5-R excludes,0,0.0
+6,1,15,Only B2-M excludes,100,0.25825233626783994
+6,1,15,Different exclusions,395,-0.2497418391307833
+6,1,16,Same map,5500,0.0
+6,1,16,Only B5-R excludes,0,0.0
+6,1,16,Only B2-M excludes,100,0.2662031838178983
+6,1,16,Different exclusions,400,-0.010213752917173455
+6,1,17,Same map,5800,0.0
+6,1,17,Only B5-R excludes,0,0.0
+6,1,17,Only B2-M excludes,100,0.25760585412694625
+6,1,17,Different exclusions,100,0.0006849875302834763
+6,1,18,Same map,5900,0.0
+6,1,18,Only B5-R excludes,0,0.0
+6,1,18,Only B2-M excludes,0,0.0
+6,1,18,Different exclusions,100,0.009437473158590599
+6,1,19,Same map,5855,0.0
+6,1,19,Only B5-R excludes,0,0.0
+6,1,19,Only B2-M excludes,0,0.0
+6,1,19,Different exclusions,145,-0.006190664775240127
+6,1,20,Same map,5850,0.0
+6,1,20,Only B5-R excludes,0,0.0
+6,1,20,Only B2-M excludes,0,0.0
+6,1,20,Different exclusions,150,0.09211899692683691
+6,1,21,Same map,5800,0.0
+6,1,21,Only B5-R excludes,0,0.0
+6,1,21,Only B2-M excludes,0,0.0
+6,1,21,Different exclusions,200,-0.016971119185673844
+6,1,22,Same map,5650,0.0
+6,1,22,Only B5-R excludes,0,0.0
+6,1,22,Only B2-M excludes,0,0.0
+6,1,22,Different exclusions,350,-0.013338124082668714
+6,1,23,Same map,5700,0.0
+6,1,23,Only B5-R excludes,0,0.0
+6,1,23,Only B2-M excludes,0,0.0
+6,1,23,Different exclusions,300,-1.3820190271626096e-05
+6,1,24,Same map,5705,0.0
+6,1,24,Only B5-R excludes,0,0.0
+6,1,24,Only B2-M excludes,0,0.0
+6,1,24,Different exclusions,295,0.004400818085137224
+6,1,25,Same map,5600,0.0
+6,1,25,Only B5-R excludes,50,-2.7766641636646296e-06
+6,1,25,Only B2-M excludes,0,0.0
+6,1,25,Different exclusions,350,0.24765070250484833
+6,1,26,Same map,5450,0.0
+6,1,26,Only B5-R excludes,0,0.0
+6,1,26,Only B2-M excludes,0,0.0
+6,1,26,Different exclusions,550,-0.053369865880136806
+6,1,27,Same map,5300,0.0
+6,1,27,Only B5-R excludes,0,0.0
+6,1,27,Only B2-M excludes,0,0.0
+6,1,27,Different exclusions,700,0.011323987120503117
+6,1,28,Same map,5355,0.0
+6,1,28,Only B5-R excludes,0,0.0
+6,1,28,Only B2-M excludes,0,0.0
+6,1,28,Different exclusions,645,0.010002987748691947
+6,1,29,Same map,5355,0.0
+6,1,29,Only B5-R excludes,0,0.0
+6,1,29,Only B2-M excludes,0,0.0
+6,1,29,Different exclusions,645,0.0074019887697326136
+6,1,30,Same map,5450,0.0
+6,1,30,Only B5-R excludes,0,0.0
+6,1,30,Only B2-M excludes,0,0.0
+6,1,30,Different exclusions,550,-0.005943440618108998
+6,1,31,Same map,5750,0.0
+6,1,31,Only B5-R excludes,0,0.0
+6,1,31,Only B2-M excludes,0,0.0
+6,1,31,Different exclusions,250,0.0001389251317474372
+6,2,0,Same map,5600,0.0
+6,2,0,Only B5-R excludes,0,0.0
+6,2,0,Only B2-M excludes,0,0.0
+6,2,0,Different exclusions,400,0.01937570873781463
+6,2,1,Same map,5200,0.0
+6,2,1,Only B5-R excludes,0,0.0
+6,2,1,Only B2-M excludes,100,0.026808339616675628
+6,2,1,Different exclusions,700,-0.04289772077802075
+6,2,2,Same map,5500,0.0
+6,2,2,Only B5-R excludes,0,0.0
+6,2,2,Only B2-M excludes,100,0.025414729154888082
+6,2,2,Different exclusions,400,0.01860209254819399
+6,2,3,Same map,5750,0.0
+6,2,3,Only B5-R excludes,0,0.0
+6,2,3,Only B2-M excludes,0,0.0
+6,2,3,Different exclusions,250,0.00653241246617243
+6,2,4,Same map,5750,0.0
+6,2,4,Only B5-R excludes,0,0.0
+6,2,4,Only B2-M excludes,0,0.0
+6,2,4,Different exclusions,250,0.007482105928049877
+6,2,5,Same map,5555,0.0
+6,2,5,Only B5-R excludes,0,0.0
+6,2,5,Only B2-M excludes,0,0.0
+6,2,5,Different exclusions,445,-0.03301439594795526
+6,2,6,Same map,5605,0.0
+6,2,6,Only B5-R excludes,0,0.0
+6,2,6,Only B2-M excludes,0,0.0
+6,2,6,Different exclusions,395,-0.011170070852025522
+6,2,7,Same map,5600,0.0
+6,2,7,Only B5-R excludes,0,0.0
+6,2,7,Only B2-M excludes,0,0.0
+6,2,7,Different exclusions,400,-0.013955018666047243
+6,2,8,Same map,5500,0.0
+6,2,8,Only B5-R excludes,0,0.0
+6,2,8,Only B2-M excludes,100,0.003661775034624992
+6,2,8,Different exclusions,400,-0.0038031082732266934
+6,2,9,Same map,5505,0.0
+6,2,9,Only B5-R excludes,50,0.022314648661760125
+6,2,9,Only B2-M excludes,0,0.0
+6,2,9,Different exclusions,445,-0.003655612173512681
+6,2,10,Same map,5650,0.0
+6,2,10,Only B5-R excludes,0,0.0
+6,2,10,Only B2-M excludes,50,-1.2973886047466212e-06
+6,2,10,Different exclusions,300,0.02054768534502939
+6,2,11,Same map,5600,0.0
+6,2,11,Only B5-R excludes,0,0.0
+6,2,11,Only B2-M excludes,0,0.0
+6,2,11,Different exclusions,400,-0.0028505191720273114
+6,2,12,Same map,5500,0.0
+6,2,12,Only B5-R excludes,50,1.1788156004196795e-06
+6,2,12,Only B2-M excludes,0,0.0
+6,2,12,Different exclusions,450,-0.0037912469644054763
+6,2,13,Same map,5450,0.0
+6,2,13,Only B5-R excludes,0,0.0
+6,2,13,Only B2-M excludes,0,0.0
+6,2,13,Different exclusions,550,0.009651534210473975
+6,2,14,Same map,5750,0.0
+6,2,14,Only B5-R excludes,0,0.0
+6,2,14,Only B2-M excludes,0,0.0
+6,2,14,Different exclusions,250,0.01279138930723669
+6,2,15,Same map,5600,0.0
+6,2,15,Only B5-R excludes,0,0.0
+6,2,15,Only B2-M excludes,0,0.0
+6,2,15,Different exclusions,400,0.0033712959478230066
+6,2,16,Same map,5550,0.0
+6,2,16,Only B5-R excludes,50,-1.1364571158972323e-08
+6,2,16,Only B2-M excludes,0,0.0
+6,2,16,Different exclusions,400,0.01016556280952478
+6,2,17,Same map,5650,0.0
+6,2,17,Only B5-R excludes,0,0.0
+6,2,17,Only B2-M excludes,0,0.0
+6,2,17,Different exclusions,350,-0.02106375752313434
+6,2,18,Same map,5850,0.0
+6,2,18,Only B5-R excludes,0,0.0
+6,2,18,Only B2-M excludes,0,0.0
+6,2,18,Different exclusions,150,-0.020813891719430454
+6,2,19,Same map,5850,0.0
+6,2,19,Only B5-R excludes,0,0.0
+6,2,19,Only B2-M excludes,0,0.0
+6,2,19,Different exclusions,150,-0.01415585467284481
+6,2,20,Same map,5455,0.0
+6,2,20,Only B5-R excludes,50,-2.7373693852999298e-06
+6,2,20,Only B2-M excludes,0,0.0
+6,2,20,Different exclusions,495,0.04100488829004153
+6,2,21,Same map,5450,0.0
+6,2,21,Only B5-R excludes,50,-0.005452789699017775
+6,2,21,Only B2-M excludes,0,0.0
+6,2,21,Different exclusions,500,0.005247680633228152
+6,2,22,Same map,5500,0.0
+6,2,22,Only B5-R excludes,0,0.0
+6,2,22,Only B2-M excludes,50,-0.0037384171214268863
+6,2,22,Different exclusions,450,-0.013389713178689472
+6,2,23,Same map,5650,0.0
+6,2,23,Only B5-R excludes,0,0.0
+6,2,23,Only B2-M excludes,0,0.0
+6,2,23,Different exclusions,350,-0.0004316335334027161
+6,2,24,Same map,5750,0.0
+6,2,24,Only B5-R excludes,0,0.0
+6,2,24,Only B2-M excludes,0,0.0
+6,2,24,Different exclusions,250,-0.008454535141806248
+6,2,25,Same map,5250,0.0
+6,2,25,Only B5-R excludes,50,-1.0109282765922005e-05
+6,2,25,Only B2-M excludes,50,2.837694422689414e-05
+6,2,25,Different exclusions,650,-0.0041275111700436375
+6,2,26,Same map,5700,0.0
+6,2,26,Only B5-R excludes,0,0.0
+6,2,26,Only B2-M excludes,50,9.34357523896391e-06
+6,2,26,Different exclusions,250,2.483142268791068e-06
+6,2,27,Same map,5600,0.0
+6,2,27,Only B5-R excludes,0,0.0
+6,2,27,Only B2-M excludes,0,0.0
+6,2,27,Different exclusions,400,0.014463758919500996
+6,2,28,Same map,5550,0.0
+6,2,28,Only B5-R excludes,50,0.003738285770861994
+6,2,28,Only B2-M excludes,0,0.0
+6,2,28,Different exclusions,400,-3.19742344498573e-05
+6,2,29,Same map,5600,0.0
+6,2,29,Only B5-R excludes,100,-0.031006525819486177
+6,2,29,Only B2-M excludes,0,0.0
+6,2,29,Different exclusions,300,0.010192781991337345
+6,2,30,Same map,5450,0.0
+6,2,30,Only B5-R excludes,150,-0.009982124399468932
+6,2,30,Only B2-M excludes,0,0.0
+6,2,30,Different exclusions,400,-0.0037403493993982124
+6,2,31,Same map,5300,0.0
+6,2,31,Only B5-R excludes,100,-0.006345434590796608
+6,2,31,Only B2-M excludes,0,0.0
+6,2,31,Different exclusions,600,-0.012453319828502564
+6,3,0,Same map,5300,0.0
+6,3,0,Only B5-R excludes,350,-1.9967900247562993
+6,3,0,Only B2-M excludes,50,-0.0016360487599132428
+6,3,0,Different exclusions,300,-0.020796074997508872
+6,3,1,Same map,5450,0.0
+6,3,1,Only B5-R excludes,300,-0.015182962723023117
+6,3,1,Only B2-M excludes,50,0.0002471997025106027
+6,3,1,Different exclusions,200,-0.3660995521653828
+6,3,2,Same map,5600,0.0
+6,3,2,Only B5-R excludes,150,0.004907620422299908
+6,3,2,Only B2-M excludes,100,0.00024109593290977806
+6,3,2,Different exclusions,150,0.0013500875227779995
+6,3,3,Same map,5155,0.0
+6,3,3,Only B5-R excludes,200,-0.0013868324416174392
+6,3,3,Only B2-M excludes,245,0.028249837604155906
+6,3,3,Different exclusions,400,0.01182389287735731
+6,3,4,Same map,5350,0.0
+6,3,4,Only B5-R excludes,250,0.009875009218962685
+6,3,4,Only B2-M excludes,200,2.782057375051933
+6,3,4,Different exclusions,200,-0.005826492533490596
+6,3,5,Same map,5200,0.0
+6,3,5,Only B5-R excludes,200,0.010040668118199963
+6,3,5,Only B2-M excludes,150,0.025343471509036705
+6,3,5,Different exclusions,450,-0.07297551921468584
+6,3,6,Same map,5300,0.0
+6,3,6,Only B5-R excludes,250,0.010098884422477883
+6,3,6,Only B2-M excludes,100,-0.002661671489802205
+6,3,6,Different exclusions,350,-0.05129084294181664
+6,3,7,Same map,5100,0.0
+6,3,7,Only B5-R excludes,400,0.0056114600828687045
+6,3,7,Only B2-M excludes,150,0.008246792812449135
+6,3,7,Different exclusions,350,0.003967456724655291
+6,3,8,Same map,5150,0.0
+6,3,8,Only B5-R excludes,300,-0.01861229871579123
+6,3,8,Only B2-M excludes,150,0.0009829448580433921
+6,3,8,Different exclusions,400,-21.951114317830083
+6,3,9,Same map,5000,0.0
+6,3,9,Only B5-R excludes,250,-0.014269735355517812
+6,3,9,Only B2-M excludes,150,-0.04782384429768541
+6,3,9,Different exclusions,600,-21.79998751134678
+6,3,10,Same map,4700,0.0
+6,3,10,Only B5-R excludes,400,-21.90574986317139
+6,3,10,Only B2-M excludes,300,-0.04341902050157018
+6,3,10,Different exclusions,600,0.0004174427760148198
+6,3,11,Same map,4650,0.0
+6,3,11,Only B5-R excludes,150,-0.031191090810093025
+6,3,11,Only B2-M excludes,350,-0.024225704356427694
+6,3,11,Different exclusions,850,-0.05453367204087947
+6,3,12,Same map,5250,0.0
+6,3,12,Only B5-R excludes,100,-0.003421244466468298
+6,3,12,Only B2-M excludes,250,0.37899153927638546
+6,3,12,Different exclusions,400,-0.08438491663027656
+6,3,13,Same map,5550,0.0
+6,3,13,Only B5-R excludes,100,2.784288846790297
+6,3,13,Only B2-M excludes,100,0.37319394318949883
+6,3,13,Different exclusions,250,-0.007645628308957396
+6,3,14,Same map,5105,0.0
+6,3,14,Only B5-R excludes,200,0.004234559072345838
+6,3,14,Only B2-M excludes,100,0.36610330488770954
+6,3,14,Different exclusions,595,0.07833815961087658
+6,3,15,Same map,5250,0.0
+6,3,15,Only B5-R excludes,250,0.0015299211001878158
+6,3,15,Only B2-M excludes,0,0.0
+6,3,15,Different exclusions,500,0.018792693683444935
+6,3,16,Same map,5350,0.0
+6,3,16,Only B5-R excludes,200,-19.14584504267486
+6,3,16,Only B2-M excludes,0,0.0
+6,3,16,Different exclusions,450,0.007665111505576501
+6,3,17,Same map,5550,0.0
+6,3,17,Only B5-R excludes,150,2.7690380252274354
+6,3,17,Only B2-M excludes,0,0.0
+6,3,17,Different exclusions,300,-0.013938547505004315
+6,3,18,Same map,5600,0.0
+6,3,18,Only B5-R excludes,150,0.007563637823134226
+6,3,18,Only B2-M excludes,100,0.0007762886847478449
+6,3,18,Different exclusions,150,0.003576952071760047
+6,3,19,Same map,5605,0.0
+6,3,19,Only B5-R excludes,200,0.0043873123957479
+6,3,19,Only B2-M excludes,100,2.8920797746965907
+6,3,19,Different exclusions,95,0.0024283360924971017
+6,3,20,Same map,5155,0.0
+6,3,20,Only B5-R excludes,300,-21.881685054785354
+6,3,20,Only B2-M excludes,145,0.0007627609775880703
+6,3,20,Different exclusions,400,0.010759388739025691
+6,3,21,Same map,5150,0.0
+6,3,21,Only B5-R excludes,200,0.0014682398537613944
+6,3,21,Only B2-M excludes,50,1.2063196451166358e-06
+6,3,21,Different exclusions,600,-0.05717204854379465
+6,3,22,Same map,5700,0.0
+6,3,22,Only B5-R excludes,50,-21.549414055847787
+6,3,22,Only B2-M excludes,50,-7.424562042020525e-07
+6,3,22,Different exclusions,200,0.0009936570195305658
+6,3,23,Same map,5800,0.0
+6,3,23,Only B5-R excludes,100,7.769527003545936e-05
+6,3,23,Only B2-M excludes,100,2.819514493545323
+6,3,23,Different exclusions,0,0.0
+6,3,24,Same map,5650,0.0
+6,3,24,Only B5-R excludes,100,6.549777665637678e-05
+6,3,24,Only B2-M excludes,100,0.000193252519306385
+6,3,24,Different exclusions,150,0.03879045267082324
+6,3,25,Same map,5500,0.0
+6,3,25,Only B5-R excludes,100,-4.76685867022294e-05
+6,3,25,Only B2-M excludes,150,0.014777445272753287
+6,3,25,Different exclusions,250,-0.00237563641205173
+6,3,26,Same map,5350,0.0
+6,3,26,Only B5-R excludes,0,0.0
+6,3,26,Only B2-M excludes,150,0.007549663412195247
+6,3,26,Different exclusions,500,0.01536054435358534
+6,3,27,Same map,5250,0.0
+6,3,27,Only B5-R excludes,50,0.004525328107520587
+6,3,27,Only B2-M excludes,200,2.786293789879829
+6,3,27,Different exclusions,500,-0.0011057711229108885
+6,3,28,Same map,5350,0.0
+6,3,28,Only B5-R excludes,50,-6.566626740831308e-06
+6,3,28,Only B2-M excludes,150,0.0018962496096100387
+6,3,28,Different exclusions,450,0.042888014746692134
+6,3,29,Same map,5700,0.0
+6,3,29,Only B5-R excludes,50,-6.620333598650222e-06
+6,3,29,Only B2-M excludes,50,3.699078357078656e-06
+6,3,29,Different exclusions,200,0.01027482030201716
+6,3,30,Same map,5550,0.0
+6,3,30,Only B5-R excludes,0,0.0
+6,3,30,Only B2-M excludes,100,-0.13615502963637222
+6,3,30,Different exclusions,350,0.0005624354412032246
+6,3,31,Same map,5555,0.0
+6,3,31,Only B5-R excludes,0,0.0
+6,3,31,Only B2-M excludes,145,-21.886484655135966
+6,3,31,Different exclusions,300,-0.009898008750086337
+7,1,0,Same map,5300,0.0
+7,1,0,Only B5-R excludes,0,0.0
+7,1,0,Only B2-M excludes,0,0.0
+7,1,0,Different exclusions,700,0.007130679810947029
+7,1,1,Same map,5350,0.0
+7,1,1,Only B5-R excludes,0,0.0
+7,1,1,Only B2-M excludes,50,-6.480788001427923e-07
+7,1,1,Different exclusions,600,-0.0008475481483292354
+7,1,2,Same map,5300,0.0
+7,1,2,Only B5-R excludes,0,0.0
+7,1,2,Only B2-M excludes,50,-2.6502872494730276e-07
+7,1,2,Different exclusions,650,0.011123988833097165
+7,1,3,Same map,5650,0.0
+7,1,3,Only B5-R excludes,0,0.0
+7,1,3,Only B2-M excludes,50,6.822797759136938e-07
+7,1,3,Different exclusions,300,-0.01267279736949699
+7,1,4,Same map,5650,0.0
+7,1,4,Only B5-R excludes,0,0.0
+7,1,4,Only B2-M excludes,0,0.0
+7,1,4,Different exclusions,350,-0.04969665463626753
+7,1,5,Same map,5650,0.0
+7,1,5,Only B5-R excludes,50,-6.5998866072356475e-06
+7,1,5,Only B2-M excludes,0,0.0
+7,1,5,Different exclusions,300,-0.04114774843645542
+7,1,6,Same map,5450,0.0
+7,1,6,Only B5-R excludes,50,-1.7815183894073465e-06
+7,1,6,Only B2-M excludes,0,0.0
+7,1,6,Different exclusions,500,0.006444021895996643
+7,1,7,Same map,5450,0.0
+7,1,7,Only B5-R excludes,0,0.0
+7,1,7,Only B2-M excludes,50,0.0024348553180642573
+7,1,7,Different exclusions,500,0.009197432447458827
+7,1,8,Same map,5450,0.0
+7,1,8,Only B5-R excludes,0,0.0
+7,1,8,Only B2-M excludes,50,0.003912478595871655
+7,1,8,Different exclusions,500,0.009202261942433457
+7,1,9,Same map,5700,0.0
+7,1,9,Only B5-R excludes,0,0.0
+7,1,9,Only B2-M excludes,0,0.0
+7,1,9,Different exclusions,300,5.302144942048797e-06
+7,1,10,Same map,5700,0.0
+7,1,10,Only B5-R excludes,0,0.0
+7,1,10,Only B2-M excludes,0,0.0
+7,1,10,Different exclusions,300,4.1575784221349705e-05
+7,1,11,Same map,5900,0.0
+7,1,11,Only B5-R excludes,50,6.967415566578646e-05
+7,1,11,Only B2-M excludes,0,0.0
+7,1,11,Different exclusions,50,-1.3746688625699577e-06
+7,1,12,Same map,5600,0.0
+7,1,12,Only B5-R excludes,50,5.3975376353001075e-05
+7,1,12,Only B2-M excludes,0,0.0
+7,1,12,Different exclusions,350,0.010947010643975285
+7,1,13,Same map,5600,0.0
+7,1,13,Only B5-R excludes,0,0.0
+7,1,13,Only B2-M excludes,0,0.0
+7,1,13,Different exclusions,400,0.05034221460269154
+7,1,14,Same map,5500,0.0
+7,1,14,Only B5-R excludes,0,0.0
+7,1,14,Only B2-M excludes,0,0.0
+7,1,14,Different exclusions,500,-0.49673795309096286
+7,1,15,Same map,5450,0.0
+7,1,15,Only B5-R excludes,0,0.0
+7,1,15,Only B2-M excludes,0,0.0
+7,1,15,Different exclusions,550,-113.82628103799054
+7,1,16,Same map,5500,0.0
+7,1,16,Only B5-R excludes,50,-3.905598357878853e-06
+7,1,16,Only B2-M excludes,0,0.0
+7,1,16,Different exclusions,450,38.678784621162436
+7,1,17,Same map,5650,0.0
+7,1,17,Only B5-R excludes,50,0.004390918881314264
+7,1,17,Only B2-M excludes,0,0.0
+7,1,17,Different exclusions,300,-0.0006020722884133127
+7,1,18,Same map,5750,0.0
+7,1,18,Only B5-R excludes,0,0.0
+7,1,18,Only B2-M excludes,0,0.0
+7,1,18,Different exclusions,250,0.0004597508937836409
+7,1,19,Same map,5650,0.0
+7,1,19,Only B5-R excludes,0,0.0
+7,1,19,Only B2-M excludes,0,0.0
+7,1,19,Different exclusions,350,-0.008649071233069221
+7,1,20,Same map,5600,0.0
+7,1,20,Only B5-R excludes,0,0.0
+7,1,20,Only B2-M excludes,0,0.0
+7,1,20,Different exclusions,400,0.002350843318173017
+7,1,21,Same map,5400,0.0
+7,1,21,Only B5-R excludes,0,0.0
+7,1,21,Only B2-M excludes,0,0.0
+7,1,21,Different exclusions,600,0.016638891578597267
+7,1,22,Same map,5450,0.0
+7,1,22,Only B5-R excludes,50,-1.564889167049468e-05
+7,1,22,Only B2-M excludes,100,0.3018122668823971
+7,1,22,Different exclusions,400,-0.014538020378220039
+7,1,23,Same map,5700,0.0
+7,1,23,Only B5-R excludes,50,-1.5479626869053694e-05
+7,1,23,Only B2-M excludes,0,0.0
+7,1,23,Different exclusions,250,-0.019013223691763698
+7,1,24,Same map,5850,0.0
+7,1,24,Only B5-R excludes,50,-0.0005730897285188894
+7,1,24,Only B2-M excludes,0,0.0
+7,1,24,Different exclusions,100,1.6135972046645754e-06
+7,1,25,Same map,5700,0.0
+7,1,25,Only B5-R excludes,50,-6.743416904405948e-05
+7,1,25,Only B2-M excludes,0,0.0
+7,1,25,Different exclusions,250,-5.82526323570666e-06
+7,1,26,Same map,5900,0.0
+7,1,26,Only B5-R excludes,0,0.0
+7,1,26,Only B2-M excludes,0,0.0
+7,1,26,Different exclusions,100,0.010379757718465226
+7,1,27,Same map,5500,0.0
+7,1,27,Only B5-R excludes,100,-0.0024271513390658733
+7,1,27,Only B2-M excludes,50,3.207746324332136e-06
+7,1,27,Different exclusions,350,8.909551157974287
+7,1,28,Same map,5750,0.0
+7,1,28,Only B5-R excludes,0,0.0
+7,1,28,Only B2-M excludes,50,0.008615921221633224
+7,1,28,Different exclusions,200,8.991247272882388
+7,1,29,Same map,5600,0.0
+7,1,29,Only B5-R excludes,0,0.0
+7,1,29,Only B2-M excludes,50,6.980854923996433e-05
+7,1,29,Different exclusions,350,-105.0906571328309
+7,1,30,Same map,5300,0.0
+7,1,30,Only B5-R excludes,0,0.0
+7,1,30,Only B2-M excludes,50,3.783648746718081e-05
+7,1,30,Different exclusions,650,0.055323193935522645
+7,1,31,Same map,5600,0.0
+7,1,31,Only B5-R excludes,0,0.0
+7,1,31,Only B2-M excludes,0,0.0
+7,1,31,Different exclusions,400,-0.01950066525037903
+7,2,0,Same map,5700,0.0
+7,2,0,Only B5-R excludes,0,0.0
+7,2,0,Only B2-M excludes,50,2.597897266342835e-07
+7,2,0,Different exclusions,250,-0.020598448367681363
+7,2,1,Same map,5650,0.0
+7,2,1,Only B5-R excludes,0,0.0
+7,2,1,Only B2-M excludes,100,0.007747412111041021
+7,2,1,Different exclusions,250,-0.010407891220472703
+7,2,2,Same map,5450,0.0
+7,2,2,Only B5-R excludes,0,0.0
+7,2,2,Only B2-M excludes,50,-3.905260470015085e-07
+7,2,2,Different exclusions,500,-0.004790452261103766
+7,2,3,Same map,5450,0.0
+7,2,3,Only B5-R excludes,50,0.010346169488701042
+7,2,3,Only B2-M excludes,0,0.0
+7,2,3,Different exclusions,500,-0.010450557691838874
+7,2,4,Same map,5650,0.0
+7,2,4,Only B5-R excludes,0,0.0
+7,2,4,Only B2-M excludes,0,0.0
+7,2,4,Different exclusions,350,-0.010377571470532664
+7,2,5,Same map,6000,0.0
+7,2,5,Only B5-R excludes,0,0.0
+7,2,5,Only B2-M excludes,0,0.0
+7,2,5,Different exclusions,0,0.0
+7,2,6,Same map,5950,0.0
+7,2,6,Only B5-R excludes,0,0.0
+7,2,6,Only B2-M excludes,0,0.0
+7,2,6,Different exclusions,50,4.813224292594491e-08
+7,2,7,Same map,5905,0.0
+7,2,7,Only B5-R excludes,0,0.0
+7,2,7,Only B2-M excludes,0,0.0
+7,2,7,Different exclusions,95,-1.2878339371170215e-05
+7,2,8,Same map,5850,0.0
+7,2,8,Only B5-R excludes,0,0.0
+7,2,8,Only B2-M excludes,0,0.0
+7,2,8,Different exclusions,150,0.004834253271035587
+7,2,9,Same map,5450,0.0
+7,2,9,Only B5-R excludes,50,-2.9383229169967504e-05
+7,2,9,Only B2-M excludes,50,-0.02516941799219014
+7,2,9,Different exclusions,450,-0.006199509178093476
+7,2,10,Same map,5300,0.0
+7,2,10,Only B5-R excludes,50,-0.019617656807319965
+7,2,10,Only B2-M excludes,0,0.0
+7,2,10,Different exclusions,650,-0.007577790118382686
+7,2,11,Same map,5450,0.0
+7,2,11,Only B5-R excludes,0,0.0
+7,2,11,Only B2-M excludes,0,0.0
+7,2,11,Different exclusions,550,0.034597549641707366
+7,2,12,Same map,5400,0.0
+7,2,12,Only B5-R excludes,0,0.0
+7,2,12,Only B2-M excludes,50,0.007359750196615021
+7,2,12,Different exclusions,550,-0.03236768814819832
+7,2,13,Same map,5800,0.0
+7,2,13,Only B5-R excludes,50,-0.010414937562338003
+7,2,13,Only B2-M excludes,0,0.0
+7,2,13,Different exclusions,150,-0.01043717357875701
+7,2,14,Same map,5550,0.0
+7,2,14,Only B5-R excludes,0,0.0
+7,2,14,Only B2-M excludes,50,1.2108734481323248e-07
+7,2,14,Different exclusions,400,0.0051463410429974195
+7,2,15,Same map,5600,0.0
+7,2,15,Only B5-R excludes,0,0.0
+7,2,15,Only B2-M excludes,50,1.209099722446863e-07
+7,2,15,Different exclusions,350,-0.026853162367209294
+7,2,16,Same map,5850,0.0
+7,2,16,Only B5-R excludes,0,0.0
+7,2,16,Only B2-M excludes,0,0.0
+7,2,16,Different exclusions,150,0.0012114891623904393
+7,2,17,Same map,5700,0.0
+7,2,17,Only B5-R excludes,0,0.0
+7,2,17,Only B2-M excludes,0,0.0
+7,2,17,Different exclusions,300,-0.013075995169642146
+7,2,18,Same map,5650,0.0
+7,2,18,Only B5-R excludes,0,0.0
+7,2,18,Only B2-M excludes,0,0.0
+7,2,18,Different exclusions,350,-0.0007832373681644012
+7,2,19,Same map,5350,0.0
+7,2,19,Only B5-R excludes,0,0.0
+7,2,19,Only B2-M excludes,0,0.0
+7,2,19,Different exclusions,650,0.017189505363062362
+7,2,20,Same map,5800,0.0
+7,2,20,Only B5-R excludes,0,0.0
+7,2,20,Only B2-M excludes,0,0.0
+7,2,20,Different exclusions,200,-0.010189080602213432
+7,2,21,Same map,5700,0.0
+7,2,21,Only B5-R excludes,0,0.0
+7,2,21,Only B2-M excludes,0,0.0
+7,2,21,Different exclusions,300,-0.003772613062364963
+7,2,22,Same map,5700,0.0
+7,2,22,Only B5-R excludes,0,0.0
+7,2,22,Only B2-M excludes,0,0.0
+7,2,22,Different exclusions,300,0.018501083882135987
+7,2,23,Same map,5350,0.0
+7,2,23,Only B5-R excludes,0,0.0
+7,2,23,Only B2-M excludes,50,-0.008462844385770085
+7,2,23,Different exclusions,600,-0.023005034078005665
+7,2,24,Same map,5750,0.0
+7,2,24,Only B5-R excludes,0,0.0
+7,2,24,Only B2-M excludes,0,0.0
+7,2,24,Different exclusions,250,-0.01411423054660366
+7,2,25,Same map,5900,0.0
+7,2,25,Only B5-R excludes,0,0.0
+7,2,25,Only B2-M excludes,0,0.0
+7,2,25,Different exclusions,100,-0.010407061398442184
+7,2,26,Same map,5850,0.0
+7,2,26,Only B5-R excludes,0,0.0
+7,2,26,Only B2-M excludes,0,0.0
+7,2,26,Different exclusions,150,1.0079898936808735e-05
+7,2,27,Same map,5900,0.0
+7,2,27,Only B5-R excludes,0,0.0
+7,2,27,Only B2-M excludes,0,0.0
+7,2,27,Different exclusions,100,1.118323875014557e-05
+7,2,28,Same map,5650,0.0
+7,2,28,Only B5-R excludes,0,0.0
+7,2,28,Only B2-M excludes,50,1.475638450940068e-07
+7,2,28,Different exclusions,300,-0.009950810830836985
+7,2,29,Same map,5450,0.0
+7,2,29,Only B5-R excludes,0,0.0
+7,2,29,Only B2-M excludes,100,-2.9044912373842186e-05
+7,2,29,Different exclusions,450,-0.02882120769974861
+7,2,30,Same map,5250,0.0
+7,2,30,Only B5-R excludes,0,0.0
+7,2,30,Only B2-M excludes,100,-1.1561448756584365e-06
+7,2,30,Different exclusions,650,-0.01869997028877696
+7,2,31,Same map,5500,0.0
+7,2,31,Only B5-R excludes,0,0.0
+7,2,31,Only B2-M excludes,50,-6.520894388039781e-07
+7,2,31,Different exclusions,450,-0.0154813590800528
+7,3,0,Same map,4850,0.0
+7,3,0,Only B5-R excludes,200,0.4186917485213038
+7,3,0,Only B2-M excludes,350,2.8099780760199717
+7,3,0,Different exclusions,600,-0.01697162265836554
+7,3,1,Same map,5050,0.0
+7,3,1,Only B5-R excludes,350,0.4488737616669463
+7,3,1,Only B2-M excludes,200,-0.3707879698048302
+7,3,1,Different exclusions,400,0.008382458550025647
+7,3,2,Same map,5050,0.0
+7,3,2,Only B5-R excludes,250,0.008690256250442646
+7,3,2,Only B2-M excludes,250,0.03178622595293767
+7,3,2,Different exclusions,450,0.012585990293222146
+7,3,3,Same map,5300,0.0
+7,3,3,Only B5-R excludes,200,-0.007002257768269309
+7,3,3,Only B2-M excludes,0,0.0
+7,3,3,Different exclusions,500,0.022446648771988407
+7,3,4,Same map,5400,0.0
+7,3,4,Only B5-R excludes,0,0.0
+7,3,4,Only B2-M excludes,100,0.009647995651363955
+7,3,4,Different exclusions,500,0.02371030085392671
+7,3,5,Same map,5505,0.0
+7,3,5,Only B5-R excludes,0,0.0
+7,3,5,Only B2-M excludes,145,0.0036311672321230736
+7,3,5,Different exclusions,350,-0.02418109226046317
+7,3,6,Same map,5400,0.0
+7,3,6,Only B5-R excludes,100,-0.006816460743409143
+7,3,6,Only B2-M excludes,150,0.003163468631759245
+7,3,6,Different exclusions,350,-0.0004962605271610398
+7,3,7,Same map,4900,0.0
+7,3,7,Only B5-R excludes,150,-0.0033183685794134624
+7,3,7,Only B2-M excludes,150,0.010918397233183995
+7,3,7,Different exclusions,800,-0.08090433866740612
+7,3,8,Same map,5155,0.0
+7,3,8,Only B5-R excludes,350,-0.07458319531544606
+7,3,8,Only B2-M excludes,145,-0.000505964656253053
+7,3,8,Different exclusions,350,-0.011347337246974877
+7,3,9,Same map,5100,0.0
+7,3,9,Only B5-R excludes,250,-15.22679911333866
+7,3,9,Only B2-M excludes,350,3.2045850080291167
+7,3,9,Different exclusions,300,0.011200874524266404
+7,3,10,Same map,5100,0.0
+7,3,10,Only B5-R excludes,250,-1.943289646638322
+7,3,10,Only B2-M excludes,350,0.39583531923875975
+7,3,10,Different exclusions,300,-0.0007350687170206853
+7,3,11,Same map,4950,0.0
+7,3,11,Only B5-R excludes,200,0.34964305177066185
+7,3,11,Only B2-M excludes,450,5.974472508574312
+7,3,11,Different exclusions,400,-0.0036313026148523248
+7,3,12,Same map,5150,0.0
+7,3,12,Only B5-R excludes,250,0.35734210471584205
+7,3,12,Only B2-M excludes,200,0.006682128340021886
+7,3,12,Different exclusions,400,-0.0027390968730828967
+7,3,13,Same map,5200,0.0
+7,3,13,Only B5-R excludes,250,0.36010882628578544
+7,3,13,Only B2-M excludes,300,0.021912160535136314
+7,3,13,Different exclusions,250,-0.009754997093254038
+7,3,14,Same map,5150,0.0
+7,3,14,Only B5-R excludes,150,-0.010040121254043613
+7,3,14,Only B2-M excludes,400,0.37475867595261153
+7,3,14,Different exclusions,300,-0.027780690241689276
+7,3,15,Same map,5100,0.0
+7,3,15,Only B5-R excludes,150,-0.01268107657121208
+7,3,15,Only B2-M excludes,450,0.42748537796703917
+7,3,15,Different exclusions,300,0.3754479384942546
+7,3,16,Same map,5250,0.0
+7,3,16,Only B5-R excludes,100,-1.851287621703514e-05
+7,3,16,Only B2-M excludes,400,0.3569752905829172
+7,3,16,Different exclusions,250,0.02224280715606411
+7,3,17,Same map,5200,0.0
+7,3,17,Only B5-R excludes,300,-0.09713937857523235
+7,3,17,Only B2-M excludes,100,-0.0008467564669503828
+7,3,17,Different exclusions,400,-0.023181285857078564
+7,3,18,Same map,5300,0.0
+7,3,18,Only B5-R excludes,300,0.012195811127999176
+7,3,18,Only B2-M excludes,0,0.0
+7,3,18,Different exclusions,400,-0.005886186704111167
+7,3,19,Same map,5200,0.0
+7,3,19,Only B5-R excludes,400,-0.02032024817653338
+7,3,19,Only B2-M excludes,50,5.138435631462443e-07
+7,3,19,Different exclusions,350,-0.03425323235300933
+7,3,20,Same map,5500,0.0
+7,3,20,Only B5-R excludes,150,-0.0027488099034358305
+7,3,20,Only B2-M excludes,100,-8.367479164482617e-08
+7,3,20,Different exclusions,250,0.00595104879546689
+7,3,21,Same map,5200,0.0
+7,3,21,Only B5-R excludes,150,-0.0071161033948391565
+7,3,21,Only B2-M excludes,250,-0.014553832982797988
+7,3,21,Different exclusions,400,0.018115066692956053
+7,3,22,Same map,5400,0.0
+7,3,22,Only B5-R excludes,0,0.0
+7,3,22,Only B2-M excludes,100,0.0004208970891135279
+7,3,22,Different exclusions,500,-0.09838194162128086
+7,3,23,Same map,5050,0.0
+7,3,23,Only B5-R excludes,200,-0.01852282735813237
+7,3,23,Only B2-M excludes,150,-0.0005937145241697734
+7,3,23,Different exclusions,600,0.015852189453256324
+7,3,24,Same map,5250,0.0
+7,3,24,Only B5-R excludes,250,-20.836953556279088
+7,3,24,Only B2-M excludes,50,0.00018201284143391387
+7,3,24,Different exclusions,450,0.002079130710786398
+7,3,25,Same map,5250,0.0
+7,3,25,Only B5-R excludes,300,-0.013129674109371457
+7,3,25,Only B2-M excludes,100,5.914157479059842e-06
+7,3,25,Different exclusions,350,-0.07366798437484444
+7,3,26,Same map,5450,0.0
+7,3,26,Only B5-R excludes,150,-0.0017263184263411468
+7,3,26,Only B2-M excludes,100,0.011736805966777432
+7,3,26,Different exclusions,300,-0.005237503218240991
+7,3,27,Same map,5500,0.0
+7,3,27,Only B5-R excludes,250,0.005774914730651348
+7,3,27,Only B2-M excludes,100,2.78010492586525
+7,3,27,Different exclusions,150,-0.003914096988979564
+7,3,28,Same map,5100,0.0
+7,3,28,Only B5-R excludes,350,-0.1119974188458793
+7,3,28,Only B2-M excludes,150,0.0014491416473780892
+7,3,28,Different exclusions,400,-0.09470527816999856
+7,3,29,Same map,4950,0.0
+7,3,29,Only B5-R excludes,500,-24.701156579084408
+7,3,29,Only B2-M excludes,100,0.0013368481661626482
+7,3,29,Different exclusions,450,-5.1943527496894384e-05
+7,3,30,Same map,4450,0.0
+7,3,30,Only B5-R excludes,400,-0.004060586130184972
+7,3,30,Only B2-M excludes,450,0.011901594259593215
+7,3,30,Different exclusions,700,-0.009224918668845821
+7,3,31,Same map,4600,0.0
+7,3,31,Only B5-R excludes,400,0.4383626843574094
+7,3,31,Only B2-M excludes,250,0.03692006589164955
+7,3,31,Different exclusions,750,-0.02899428297111452
