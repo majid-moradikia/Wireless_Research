@@ -1,6 +1,6 @@
 # Wireless Research
 
-**Majid Moradikia** · Private research portfolio
+**Majid Moradikia** · Research portfolio
 
 [**Paper 01 · Deadline-constrained, correlation-aware adaptive frequency hopping for Bluetooth LE Audio**](Paper_01_AFH/README.md) studies how ordered hops, correlated interference and delayed map changes affect receiver delivery and native LC3 audio. The working paper is unpublished.
 
