@@ -81,4 +81,16 @@ Seeds are literal integers. For the replay streams below, the list is the ordere
 
 ## 4. Review boundary
 
-The completed campaign ends at Stage 22. Stage 21B sensing remains deferred. No broader map search, additional interference sweep, joint scheduling, learning-based controller, device measurements or manuscript study has been added. Reference rendering and quick demonstrations are reproducibility aids. They add no experimental observations. See [limitations](LIMITATIONS.md) before comparing policies.
+The frozen v1.0.0 campaign ends at Stage 22. Stage 21B sensing remains deferred. Reference rendering and quick demonstrations add no experimental observations. See [limitations](LIMITATIONS.md) before comparing policies.
+
+## 5. Stage 23 · Stationary robustness
+
+This exploratory extension crosses eight hopping identifiers, four two-path phases and three external correlation times in S0. It reuses the 38-map bank, known statistics, recovery rules and activation timing. The primary comparison is B5-R minus B2-A at 2 ms for the 21 combinations with both inputs new. The replication unit is history `j`. Each of the 32 histories couples all settings and policies. B0 provides context.
+
+The historical anchor (20261218) and two-setting software check (23012026) remain separate from evaluation (23012027). Each seed starts PCG64 streams indexed by `[master, j, stream, 21]`. The calibration seeds remain 2001 and 2002. [Protocol and reasoning](STAGE23.md) · [Estimates and scope](STAGE23_RESULTS.md) · [Independent checks](STAGE23_VALIDATION.md).
+
+## 6. Stages 24 and 25 · Threshold matching and sensitivity
+
+The [shared design](../scripts/stage24_25/protocol.json) calibrates two factors on seven separate hopping identifiers, three phases and offset starting counters. B2-M matches the fraction of time with one channel excluded. B2-U targets map changes per minute and appears only in the nominal comparison. The common target remains 100 expected misses per million.
+
+The [runner](../scripts/stage24_25/run.py) separates smoke seed 25012410 from full seed 25012411. The primary nominal estimate averages 21 B5-R minus B2-M differences within each of 32 histories before inference. Nine additional B5-R versus B2-M tests share one Holm adjustment. [Protocol guide](STAGES24_25.md) · [Findings](STAGES24_25_RESULTS.md) · [Audit](STAGES24_25_VALIDATION.md).

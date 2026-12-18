@@ -21,6 +21,12 @@ Each notebook stands alone. Saved figures and tables can be read immediately. Fo
 | [04 · Dynamic controller](notebooks/04_Dynamic_AFH_Controller.ipynb) | Reassessment, activation lag, restoration, fallback, exposure and stale forecasts |
 | [05 · Real audio](notebooks/05_Real_Audio_Evaluation.ipynb) | Native packets, receiver masks, concealment, listening examples and rare-event weights |
 | [06 · Publication results](notebooks/06_Publication_Results.ipynb) | Ten linked exhibits, paired intervals and adverse results |
+| [07 · Robustness](notebooks/07_Robustness.ipynb) | Stage 23 transport risk and channel exclusions across 96 settings |
+| [08 · Threshold and mismatch](notebooks/08_Threshold_and_Mismatch.ipynb) | Stage 24 matches operating costs on separate calibration links. Stage 25 tests nine changes in assumptions or traffic. |
+
+**Stage 23 extension.** The first seven notebooks and reference exhibits describe the frozen v1.0.0 campaign. Stage 23 adds a stationary radio comparison with its own [protocol](docs/STAGE23.md), [results](docs/STAGE23_RESULTS.md) and [validation record](docs/STAGE23_VALIDATION.md). It uses a separate runner and leaves the original LC3 evaluation unchanged.
+
+**Stages 24 and 25.** Does accounting for persistent Wi-Fi activity still improve delivery when a simpler controller excludes a channel about as often? Follow the [study guide](docs/STAGES24_25.md), [results](docs/STAGES24_25_RESULTS.md), [saved tables and figures](results/stage24_25/) and [validation record](docs/STAGES24_25_VALIDATION.md). The two stages share a calibration and use fresh paired histories on the Stage 23 link grid.
 
 ## 2. Start on Windows
 
@@ -91,10 +97,12 @@ The RF evidence is synthetic. Separate earlier NIST measurements are supplementa
 
 ```text
 Paper_01_AFH/
-├── notebooks/                 seven executed .ipynb files
+├── notebooks/                 frozen 00–06, Stage 23 in 07, Stages 24 and 25 in 08
 ├── src/afh/                   radio, scoring, controller, audio and analysis helpers
 ├── configs/                   locked study inputs and run modes
 ├── data/                      provenance, excerpts, WLAN guide and fixtures
+├── results/stage23/           robustness tables, figure, plan and schedule locks
+├── results/stage24_25/        calibration, replay, paired comparisons and two figures
 ├── results/reference/
 │   ├── audio/                 encoded packets, clean, controlled and received audio
 │   ├── tables/                47 compact original CSVs

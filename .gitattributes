@@ -13,3 +13,4 @@ Paper_01_AFH/results/reference/figures/*.svg whitespace=-blank-at-eol
 *.npy binary
 *.npz binary
 *.pdf binary
+Paper_01_AFH/results/stage23/23_robustness.svg whitespace=-blank-at-eol
