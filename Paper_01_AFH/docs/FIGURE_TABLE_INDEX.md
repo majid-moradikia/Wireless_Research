@@ -1,5 +1,14 @@
 # Provisional figure and table index
 
+## Stages 24 and 25 · Reviewer comparisons
+
+| Exhibit | Inputs and interpretation |
+|---|---|
+| [24 · Threshold matching](../results/stage24_25/24_threshold.png) · [PDF](../results/stage24_25/24_threshold.pdf) | The upper panels show the [calibration sweep](../results/stage24_25/calibration.csv) and [locked factors](../results/stage24_25/factor.json). The lower panels compare B5-R with each simpler policy on held links. |
+| [25 · Mismatch](../results/stage24_25/25_mismatch.png) · [PDF](../results/stage24_25/25_mismatch.pdf) | [Paired estimates](../results/stage24_25/paired.csv) compare B5-R with B2-M. Negative risk differences favor B5-R. Positive exclusion differences mean more time on 36 channels. |
+
+[Notebook 08](../notebooks/08_Threshold_and_Mismatch.ipynb) reconstructs the primary comparison. Error bars are pointwise 95% intervals over 32 [paired histories](../results/stage24_25/blocks.csv). The [results](STAGES24_25_RESULTS.md) distinguish these intervals from the nine adjusted tests.
+
 ## Stage 23 · Robustness extension
 
 [23_robustness](../results/stage23/23_robustness.png) · [Vector SVG](../results/stage23/23_robustness.svg) · [Notebook 07, section 2](../notebooks/07_Robustness.ipynb) · [Interpretation](STAGE23_RESULTS.md)

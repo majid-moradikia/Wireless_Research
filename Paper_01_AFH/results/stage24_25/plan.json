@@ -1,0 +1,189 @@
+{
+  "code": {
+    "erlang.py": "0e0d2c54ea4bbbaa6fee00753b900fe97cf0387cc7000899f0df501c4a11c5a0",
+    "evaluate.py": "88391069ef09f3d495ea997f252b3224172a6dc2716984805e6ac1b39d916a53",
+    "models.py": "058ce8716aa8650409a5147e0eb2281922aa25f303bbd81aa5ab80dbcf01d83e",
+    "policy.py": "2aa12eb2bb15fb09a731f5f964e0f0831ff90a003fba0e34320aad4a994a031e",
+    "protocol.json": "e32ceff1f990886a52709fc9a2e7fb56e5c8d43f304899996e3620e9a94c6d2f",
+    "report.py": "358d110656e9455ad3fa57015a81ea4208a12df6b4888051d1249d14238772ca",
+    "run.py": "f504f039c00622156ec71e1f399e1fadc53526cf9ffc0e1f750e92bee1799a9a",
+    "test_erlang.py": "4faf19a9735f837cc551704b05e2f89925ae6bba16763d82766a727daa8c7ccf",
+    "test_policy.py": "ef8af6c85cb0f7e4317d6cfddbcdf9003296068d2e7bb16a50f9e53e9c2063d2",
+    "test_traffic.py": "4f2fbc35353d7c1c8ce61c4d7510ef308033a2919f00ff2547fd6b5f8c5db7be",
+    "traffic.py": "57e347546ef91a0d97c8594f3293db6e77c4fe1e7ed56c8c3c21054d76d5eec5"
+  },
+  "links": [
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      3,
+      2
+    ],
+    [
+      3,
+      3
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      4,
+      3
+    ],
+    [
+      5,
+      1
+    ],
+    [
+      5,
+      2
+    ],
+    [
+      5,
+      3
+    ],
+    [
+      6,
+      1
+    ],
+    [
+      6,
+      2
+    ],
+    [
+      6,
+      3
+    ],
+    [
+      7,
+      1
+    ],
+    [
+      7,
+      2
+    ],
+    [
+      7,
+      3
+    ]
+  ],
+  "mode": "full",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "protocol": {
+    "base": "41f2cc1558e1027b204266f0dec77bb5a5ad22f2",
+    "both_phase_quarter_turns": [
+      1,
+      2,
+      3
+    ],
+    "calibration_cids": [
+      "5392",
+      "3073",
+      "77CB",
+      "3A46",
+      "F1A5",
+      "F756",
+      "95E9"
+    ],
+    "calibration_offset": 1024,
+    "cases": {
+      "fade_error": {
+        "assume_phase_error_deg": 15
+      },
+      "gamma": {
+        "law": "gamma"
+      },
+      "high_load": {
+        "actual_p": 0.25,
+        "assume_p": 0.25
+      },
+      "high_p": {
+        "assume_p": 0.15
+      },
+      "long_tau": {
+        "assume_tau_us": 4000
+      },
+      "low_p": {
+        "assume_p": 0.05
+      },
+      "nominal": {},
+      "short_tau": {
+        "assume_tau_us": 1000
+      },
+      "switch_current": {
+        "shift_s2": true
+      },
+      "switch_delayed": {
+        "shift_s2": true,
+        "stale_events": 50
+      }
+    },
+    "design": "Paper01-Stages24-25-v1",
+    "epsilon": 0.0001,
+    "factor_rule": "B2-M minimizes absolute K36 time gap, then absolute map change gap, then takes largest factor. B2-U swaps the first two keys. Round gaps to 12 decimals. No outcome used.",
+    "grid_hundredths": [
+      1,
+      100
+    ],
+    "held_balance_tolerances": {
+      "changes_abs": 1.0,
+      "fraction_abs": 0.01
+    },
+    "held_uid": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "multiplicity": "Secondary stress B5-R minus B2-M, two-sided Holm family of 9. Other contrasts descriptive. Inference conditional on this design.",
+    "nominal": {
+      "external_busy": 0.1,
+      "external_tau_us": 2000,
+      "local_busy": 0.1,
+      "local_tau_us": 2000
+    },
+    "seed_full": 25012411,
+    "seed_smoke": 25012410,
+    "stage23_sha256sums": "cd96bb0d72ec6965530f9f6cbdaa0cfb9bbfe4c29548ba11d5b4b7c8f9bea584",
+    "target_comparison": "B5-R minus B2-M in nominal expected misses per million on fresh paths, one 95% paired Student interval across 32 histories after averaging over links within history."
+  },
+  "python": "3.12.10",
+  "scipy": "1.17.0",
+  "seed": 25012411,
+  "trajectories": 32
+}
