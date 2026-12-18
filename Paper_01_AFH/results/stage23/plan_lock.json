@@ -1,0 +1,105 @@
+{
+  "cells": 96,
+  "code": {
+    "__init__.py": "8205c8368d568209ded24d81c355da89f39fd776716dbd83aea71516e523163b",
+    "analysis23.py": "4079cf436467c73b9dc317159c09cd9de90a99b72701644429e0da6a9363cbd1",
+    "audio.py": "60c916ffad646af159b7c17f8f0f5262c5f6842409ff7c0671098d9b32fc27bb",
+    "channel_selection.py": "1110040a37c9688fdfe916e50cb0f66f78ae7557afdb4ccb9272de56bd46441e",
+    "context.py": "2b8ef225c780626cb2670c0ed43f216fce240d99168b971ddc2d5411a8be31d4",
+    "controller.py": "c878fc36ffb49fb6c7630ea3f0cfcd78d8767a1dd363ad58efcef5a42182a6db",
+    "hops23.py": "a4c298e0a8fc4630554711a3b029016b96a69f40801f1bd6145929e7449aa57f",
+    "interference.py": "6cbf73081a79eef400b245a3d1b1e52a48ea0f820d0d12b4af5439e9752a2c64",
+    "metrics.py": "e552154594277b64f6563c1980081f94c46bbb36f8925a97e39f5777be6e722b",
+    "optimization.py": "d9d594eebeff78a6cc6fa685b2e29dca70ec566322cbfb032882a3fc50c440ed",
+    "parity.py": "38426dc46399ca978b3e8554a2dd59f3ad62b6f95e01a5f9c765e16031106355",
+    "phy.py": "f5a98e99f3ecdc4831706fe1aca1ed289e58970523ed3d23be99f40a9b75b406",
+    "protocol23.json": "26d8e3a8403b881560e0f706056b17ba0eefcfdfcfa1336b70c56f1b21cfb7f2",
+    "reliability.py": "b00147cf02e2503f7de59a52d691df1c08b6df7717c65d2da4c3b04d8bbb68a8",
+    "run23.py": "a31c069cd0984c5c40a84c16a26d2491e14eb489fdfc1025fc3bb8c01eed6a8f",
+    "simulation.py": "0fa527a6d135a620effe251469f08be8b93b7941defaad12bf89dae1bb0fb77d",
+    "validation.py": "0188e0d125c02e7e15b17891c7917b9afafa2d5f08d9abc211c0680d23fe2594",
+    "visualization.py": "8bc610738e63397d753a17a83f9abcbafe4ddd699f27e4f21cbc8cc707b47aa9"
+  },
+  "mode": "full",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "plan": {
+    "calibration_paths_per_pair": 512,
+    "calibration_seeds": [
+      2001,
+      2002
+    ],
+    "channel_id_hex": [
+      "305F",
+      "8E46",
+      "2AA6",
+      "24F9",
+      "B6D4",
+      "7C62",
+      "36D2",
+      "24C5"
+    ],
+    "counter_stride": 2048,
+    "design": "Paper01-Stage23-v1",
+    "epsilon": 0.0001,
+    "events": 6000,
+    "horizon": 50,
+    "input_sha256": {
+      "configs/pilot.json": "0f99419049a065a9e059c0917831acbf50217cd34c634a8ecc8cdd6bd0d17a3d",
+      "data/fixtures/bridges_primary.npz": "d247110ffd61bbee0f81f01cc394d8971fb11eaa74061af31f304373b8a9eb5d",
+      "data/fixtures/paper01_gfsk_ack_per.csv": "d4715a451ab01ef3f924044e496ac7cc8ee110db74ef760a5eeb5f4b08fb6fe0",
+      "data/fixtures/paper01_gfsk_per.csv": "6e5f7b6f1c542091ff1373a3c1023b24ff4ff5b574dd2e156a711fa71609b46e",
+      "results/reference/tables/21A_sessions.csv": "9a1ae2c9235c92632625aba1e6cbd764fb6dfae55ab620e569ddc955fab04dfe"
+    },
+    "lag": 5,
+    "occupancy_each": 0.1,
+    "phase_offset_quarter_turns": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "policies": [
+      "B0",
+      "B2-A",
+      "B5-R"
+    ],
+    "primary": "B5-R minus B2-A conditional expected misses per million, uid>0 AND phase>0, tau=2000 us, equal cell average within each of 32 j blocks",
+    "restore_margin_fraction": 0.8,
+    "reviewed_ancestor": "e50c036de1d36d10fa1fbd8730b45833dc0fbc15",
+    "s0_schedule_hashes": {
+      "B0": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5",
+      "B2-A": "1faf67aa3cb900d94ed703ffe3b9ed66ec7d37e2dfd6eaa1e17d0b1511533c5d",
+      "B5-R": "a9fd4c293c781c5a2462155269b472ca4c3b04e9f79c09e9b440ba3dcb75958b"
+    },
+    "scenario": "S0",
+    "schedule_source": "Stage 21A results/schedule.npz active[:,0,policy_index,:] C-order uint8",
+    "schedule_source_sha256": "074ced070f163cca92831b81e5fb0207931bd502516ac9ad4585e7a741bce556",
+    "secondary": "Same contrast at 250 and 8000 us, paired long minus short contrast, all cells and anchor geometry with fresh streams, costs, cell heterogeneity and model coverage",
+    "seed_anchor": 20261218,
+    "seed_full": 23012027,
+    "seed_scheme": "afh.interference.session_rng. PCG64 SeedSequence([master,j,stream_index,21])",
+    "seed_smoke": 23012026,
+    "sessions": 32,
+    "tau_collocated_us": 2000,
+    "tau_external_us": [
+      250,
+      2000,
+      8000
+    ],
+    "test_aa_hex": [
+      "8E89BED6",
+      "A3B22DF4",
+      "A3B28914",
+      "A3B2874B",
+      "A3B21566",
+      "9B87E7E5",
+      "A3B29560",
+      "A3B28777"
+    ]
+  },
+  "python": "3.12.10",
+  "scipy": "1.17.0",
+  "seed": 23012027,
+  "sessions_per_case": 32
+}

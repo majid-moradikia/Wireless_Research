@@ -81,4 +81,10 @@ Seeds are literal integers. For the replay streams below, the list is the ordere
 
 ## 4. Review boundary
 
-The completed campaign ends at Stage 22. Stage 21B sensing remains deferred. No broader map search, additional interference sweep, joint scheduling, learning-based controller, device measurements or manuscript study has been added. Reference rendering and quick demonstrations are reproducibility aids. They add no experimental observations. See [limitations](LIMITATIONS.md) before comparing policies.
+The frozen v1.0.0 campaign ends at Stage 22. Stage 21B sensing remains deferred. Reference rendering and quick demonstrations add no experimental observations. See [limitations](LIMITATIONS.md) before comparing policies.
+
+## 5. Stage 23 · Stationary robustness
+
+This exploratory extension crosses eight hopping identifiers, four two-path phases and three external correlation times in S0. It reuses the 38-map bank, known statistics, recovery rules and activation timing. The primary comparison is B5-R minus B2-A at 2 ms for the 21 combinations with both inputs new. The replication unit is history `j`. Each of the 32 histories couples all settings and policies. B0 provides context.
+
+The historical anchor (20261218) and two-setting software check (23012026) remain separate from evaluation (23012027). Each seed starts PCG64 streams indexed by `[master, j, stream, 21]`. The calibration seeds remain 2001 and 2002. [Protocol and reasoning](STAGE23.md) · [Estimates and scope](STAGE23_RESULTS.md) · [Independent checks](STAGE23_VALIDATION.md).

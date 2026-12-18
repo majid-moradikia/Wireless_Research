@@ -1,5 +1,13 @@
 # Provisional figure and table index
 
+## Stage 23 · Robustness extension
+
+[23_robustness](../results/stage23/23_robustness.png) · [Vector SVG](../results/stage23/23_robustness.svg) · [Notebook 07, section 2](../notebooks/07_Robustness.ipynb) · [Interpretation](STAGE23_RESULTS.md)
+
+Both panels subtract B2-A from B5-R. Panel (a) measures expected misses per million offered payloads. Panel (b) measures the change in time with one channel excluded, in percentage points. At each external correlation time, 21 gray dots show [identifier–phase means](../results/stage23/23_cells.csv). The blue diamond and pointwise 95% interval use the 32 [paired history means](../results/stage23/23_blocks.csv) after averaging over those combinations. [plot23.draw](../scripts/stage23/plot23.py) reads both tables. [Protocol](../scripts/stage23/protocol23.json) · [Ten tables and their hashes](../results/stage23/completed.json).
+
+## Frozen v1.0.0 exhibits
+
 Use the IDs below when drafting. Each link opens a 300 dpi preview or the underlying numerical series. The [export directory](../results/reference/figures/) also contains matching SVG and PDF files. The [machine-readable crosswalk](../results/reference/figures/figure_index.csv) gives stage, population, source CSV, SHA-256, units, configuration, mode and rendering function. [Source map](../results/reference/manifests/source_map.csv) identifies every original table and configuration digest.
 
 All rows use [reference.json](../configs/reference.json) and [studies.json](../configs/studies.json) for this edition. In [notebook 06](../notebooks/06_Publication_Results.ipynb), the code cell ID is **plot-** followed by the figure ID. Its table and plot use [series, panel and export](../src/afh/visualization.py). Full mode changes the source folder and records its own mode in the new manifest. Quick mode is for demonstrations only.

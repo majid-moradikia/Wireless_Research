@@ -7,5 +7,6 @@
 - [Start with the executed overview](Paper_01_AFH/notebooks/00_Research_Overview.ipynb)
 - [Browse the publication exhibits](Paper_01_AFH/docs/FIGURE_TABLE_INDEX.md)
 - [Inspect the validation report](Paper_01_AFH/docs/VALIDATION_REPORT.md)
+- [Explore Stage 23 robustness across hopping identifiers, fading phases and Wi-Fi persistence](Paper_01_AFH/docs/STAGE23_RESULTS.md) · [Notebook 07](Paper_01_AFH/notebooks/07_Robustness.ipynb)
 
 Each paper owns its environment, data provenance, code, tests and outputs. Add a future study in a new sibling directory with its own guide and explicit Git allowlist, then link it here. Keep raw archives, access credentials and private research notes outside Git. Third-party assets retain their [own terms](Paper_01_AFH/docs/ATTRIBUTION.md).

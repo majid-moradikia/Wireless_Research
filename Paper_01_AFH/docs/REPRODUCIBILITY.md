@@ -1,5 +1,7 @@
 # Reproduce Paper 01
 
+**Stage 23 has a separate runner.** The five-stage commands here reproduce v1.0.0. For the robustness extension, install the same environment, then follow [Stage 23 execution](STAGE23.md#reproduction) and the [verified command sequence](STAGE23_VALIDATION.md). Its radio simulations use committed fixtures only. Notebook [07](../notebooks/07_Robustness.ipynb) defaults to [the saved Stage 23 tables](../results/stage23/). Leave `PAPER01_STAGE23_DIR` unset to review them. Stage 23 adds five tests to the original 38. Keep generated runs and logs out of commits.
+
 Start in the paper directory. Use a fresh path for each invocation and keep the five original ZIPs outside Git. For an exported review ZIP, extract it first. No credentials or Internet access are needed after obtaining the authorized inputs and installing dependencies.
 
 ## 1. Environment
