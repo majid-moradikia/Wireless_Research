@@ -1,0 +1,278 @@
+{
+  "code": {
+    "check26.py": "5a3fb0fcdc5553bb3d55d9d50c2848125be769dfcf7a17a3c737588261021e49",
+    "independent26.py": "14731db9f35eb1a900561eb5910883bd8c5d54f037fb7393780e5e19895d296a",
+    "plot26.py": "c2ca4803d01ab35292ec00e0bf51864beb99034c984ecc6c4f12ad790df15370",
+    "protocol.json": "af7b0b2e4472950d876cc93b7561c387cd54aebdd245366ebcfaa7caf45a5d22",
+    "report26.py": "c12be28a20962dc484cffc3076f91a4276005513c38af2b1f9ce1398177fd2a7",
+    "run26.py": "00859f3621cca48552f255c2eb5bd9ef4f3a82e8688ca56b064b6418fec926fd",
+    "study26.py": "ef2a1d1d70328ee7cf9d8740602e7d3fd91dbf5ac32941610ef22855ccea201c",
+    "test26.py": "87907fbbb4594d014f87d77d506c082af56e100652ef98c7e97adebb67326a85"
+  },
+  "histories": 32,
+  "inputs": {
+    "configs/pilot.json": "0f99419049a065a9e059c0917831acbf50217cd34c634a8ecc8cdd6bd0d17a3d",
+    "data/fixtures/bridges_primary.npz": "d247110ffd61bbee0f81f01cc394d8971fb11eaa74061af31f304373b8a9eb5d",
+    "data/fixtures/paper01_gfsk_ack_per.csv": "d4715a451ab01ef3f924044e496ac7cc8ee110db74ef760a5eeb5f4b08fb6fe0",
+    "data/fixtures/paper01_gfsk_per.csv": "6e5f7b6f1c542091ff1373a3c1023b24ff4ff5b574dd2e156a711fa71609b46e",
+    "docs/STAGE23.md": "d5a35c0916ae33d1c10c3d361055e5475b5394112df69a210cbd369b7436fa6b",
+    "docs/STAGE23_RESULTS.md": "9986d491e43d77b0fdc333e45e5e520a147280d2e94a7511312ed25b1fa5c929",
+    "docs/STAGE23_VALIDATION.md": "728c46429e51aca6b82586a422c1ea630ea28e05af03e264c3def4bf302204a3",
+    "docs/STAGES24_25.md": "e06e5351ccde356d2fa4706d095adec29da2bdf00a15a092a310c80bf9597aed",
+    "docs/STAGES24_25_RESULTS.md": "085e7aa9501a881febf6abd9693e214a13ec66949feaecfc529e3296c1b54131",
+    "docs/STAGES24_25_SHA256SUMS.txt": "6c9c584952a68b3cf85038049b980e189042ac9e8b801a18ecf3d4d243966f4f",
+    "docs/STAGES24_25_VALIDATION.md": "438e7527271f59ee0557b84b7180db31c3a9c89854958115735776d29ad6d452",
+    "notebooks/07_Robustness.ipynb": "c12d807c169a5dd228cd78ec5e88bc0fcc201d6dddeeef96e5757266972da0ff",
+    "notebooks/08_Threshold_and_Mismatch.ipynb": "3638b24c288c2d4b3e6312a7158f38542c13801d9ca30e43fe0826368371aaa4",
+    "results/reference/tables/21A_sessions.csv": "9a1ae2c9235c92632625aba1e6cbd764fb6dfae55ab620e569ddc955fab04dfe",
+    "results/stage23/23_blocks.csv": "3095638d9994b6c80febfffd3df7fe8298b39248c91f825b69bb8ce2137a5bb6",
+    "results/stage23/23_cells.csv": "cd52201e7d6bad677797b1a0ea69adb253cb5ce770b0e39763759de025db18cc",
+    "results/stage23/23_coverage.csv": "dffcc808f226733aff419f328c78fe958c148da12360d989fff6716ee5ae7f58",
+    "results/stage23/23_interaction.csv": "e392aa1dcef8b0649c4a026aeaf205772cf4396781c1e78c240948fcc0fcf6f8",
+    "results/stage23/23_interaction_blocks.csv": "eca20e64d09e5971727777e45ee071299aa03a3673b2ffdf44450f16ce484072",
+    "results/stage23/23_mechanism.csv": "a4a3ef3ad58cc652f3f780027609fa42db0bc839d126a35105144b2850161c9a",
+    "results/stage23/23_radio.csv": "6da18edb58920439deb8fa7e5597f5fd8a83166d747953df7f4c191d327e4bf1",
+    "results/stage23/23_robustness.png": "e55598aaab6f2007223d68b3b0f6d058eb7c74e863e8d2254bf0641da501a969",
+    "results/stage23/23_robustness.svg": "db1f5391d68ad2a5e07c23e9bbc2440b34cf896b5a6179f7ff5aa78b8dd6b1cd",
+    "results/stage23/23_sessions.csv": "d83a47879b4be098ae0da299a130d4f921749459d84fc348fce5ea742cf7770a",
+    "results/stage23/23_summary.csv": "ea0ec9add85ec9a93e3267dbd01d0a4c01c909d76730fc516b07fb96b08b5b8d",
+    "results/stage23/23_traffic.csv": "8ceaba59fa5f18308cac5bbfaa1f2dc5be25acc4b6c56e65daf35b0b5238e896",
+    "results/stage23/SHA256SUMS.txt": "cd96bb0d72ec6965530f9f6cbdaa0cfb9bbfe4c29548ba11d5b4b7c8f9bea584",
+    "results/stage23/completed.json": "f85b1915c37acc55705ade7eddbd445a40074b9f55344a10e095a5413c0675f9",
+    "results/stage23/plan_lock.json": "2a7607460442378e2f0552c7fac2504cf1cb71602bf366488b64231c1b613d9b",
+    "results/stage23/schedule_lock.json": "c1e99707e73773014d0ea34de602814f4635c5b54e1a6bab2f45e16637839a9b",
+    "results/stage24_25/24_threshold.pdf": "2c732b39c89224d64ba972e59a70d2934566cd8f623e7336a8f75f6424390368",
+    "results/stage24_25/24_threshold.png": "ffc1120820433799d0dc9849b127ade943c1a94603064bdfadf1d226bdda9c6e",
+    "results/stage24_25/25_mismatch.pdf": "3872293c3ec8aca8fcf5cc15b325a790996d41a1b93d8878289d5a7ce6ba68b6",
+    "results/stage24_25/25_mismatch.png": "6d3cdd36db10ded4ea235be451e8d3c0663a11acbd1756fe5de13a18c4fc0f7e",
+    "results/stage24_25/anchor.json": "4830fbf8a17d899ef593794608f7418464846ea9a5b1a4f7aaffc7f5bcc3cb5f",
+    "results/stage24_25/blocks.csv": "476b269c45f826f4a6423fab7efeb3a6493d9ea9f5ac0dc5bced77fccaa437bc",
+    "results/stage24_25/calibration.csv": "bc32113ba0f481f956f3b42f298eb7c6ab847acc16e3f51e067890389b53f90a",
+    "results/stage24_25/cells.csv": "ff05acf885310cfd3638474c6daded2376a8ca635864fe6f1c5dee59d2e5543b",
+    "results/stage24_25/completed.json": "c5ad5b0f635262f34e2528331ece961fd52cd3bfe4826512c5f2562b8af234af",
+    "results/stage24_25/curve.csv": "35d9b9bb4a58409f9205fbc0e0374a0e98fcf96bc3fbe0070b6d638244e15e8f",
+    "results/stage24_25/factor.json": "32d574c3fee3d603338fe137f613df28bfd5e408bb5edfdd74b12cf38ae25281",
+    "results/stage24_25/paired.csv": "1a65a37d8237e754e58806e01e6abf2807493ba96669e75a2c09ad487c98b962",
+    "results/stage24_25/plan.json": "67e9fbfe491061b8c0eb3fe57fdba92201753a5fc9eec6dba5f7ef60983df00c",
+    "results/stage24_25/sessions.csv": "dacf306e42fd7e225183aeaa08250a8d6cbda0adc24162ff3864c6b4b4f4f7e1",
+    "results/stage24_25/summary.csv": "77c3ef03eefc4a49f917f7171e7b2d95f4e529aea0fcc98e918fbd3d9f6be9d9",
+    "results/stage24_25/traffic.csv": "eefaedc993d968e8dc823048f25198d27fbe760da2d67310b0aea0b83e51007c",
+    "scripts/check_stage24_25.py": "e3cba9e6b01ae6299f217c5cd7082d7491d2fbe705fc9683cdf904b902f96dcc",
+    "scripts/stage23/analysis23.py": "4079cf436467c73b9dc317159c09cd9de90a99b72701644429e0da6a9363cbd1",
+    "scripts/stage23/check23.py": "deed40de5dd3bb6ddaf8d7e519ca7c9bb69ef35f9c11859334598fd2026de68f",
+    "scripts/stage23/hops23.py": "a4c298e0a8fc4630554711a3b029016b96a69f40801f1bd6145929e7449aa57f",
+    "scripts/stage23/plot23.py": "6338a80d0c37a66fc39117080432ca292ec2898f4bc59533876e04a4bf98f668",
+    "scripts/stage23/protocol23.json": "26d8e3a8403b881560e0f706056b17ba0eefcfdfcfa1336b70c56f1b21cfb7f2",
+    "scripts/stage23/run23.py": "a31c069cd0984c5c40a84c16a26d2491e14eb489fdfc1025fc3bb8c01eed6a8f",
+    "scripts/stage24_25/erlang.py": "0e0d2c54ea4bbbaa6fee00753b900fe97cf0387cc7000899f0df501c4a11c5a0",
+    "scripts/stage24_25/evaluate.py": "88391069ef09f3d495ea997f252b3224172a6dc2716984805e6ac1b39d916a53",
+    "scripts/stage24_25/models.py": "058ce8716aa8650409a5147e0eb2281922aa25f303bbd81aa5ab80dbcf01d83e",
+    "scripts/stage24_25/policy.py": "2aa12eb2bb15fb09a731f5f964e0f0831ff90a003fba0e34320aad4a994a031e",
+    "scripts/stage24_25/protocol.json": "e32ceff1f990886a52709fc9a2e7fb56e5c8d43f304899996e3620e9a94c6d2f",
+    "scripts/stage24_25/report.py": "358d110656e9455ad3fa57015a81ea4208a12df6b4888051d1249d14238772ca",
+    "scripts/stage24_25/run.py": "f504f039c00622156ec71e1f399e1fadc53526cf9ffc0e1f750e92bee1799a9a",
+    "scripts/stage24_25/test_erlang.py": "4faf19a9735f837cc551704b05e2f89925ae6bba16763d82766a727daa8c7ccf",
+    "scripts/stage24_25/test_policy.py": "ef8af6c85cb0f7e4317d6cfddbcdf9003296068d2e7bb16a50f9e53e9c2063d2",
+    "scripts/stage24_25/test_traffic.py": "4f2fbc35353d7c1c8ce61c4d7510ef308033a2919f00ff2547fd6b5f8c5db7be",
+    "scripts/stage24_25/traffic.py": "57e347546ef91a0d97c8594f3293db6e77c4fe1e7ed56c8c3c21054d76d5eec5",
+    "src/afh/__init__.py": "8205c8368d568209ded24d81c355da89f39fd776716dbd83aea71516e523163b",
+    "src/afh/audio.py": "60c916ffad646af159b7c17f8f0f5262c5f6842409ff7c0671098d9b32fc27bb",
+    "src/afh/channel_selection.py": "1110040a37c9688fdfe916e50cb0f66f78ae7557afdb4ccb9272de56bd46441e",
+    "src/afh/context.py": "2b8ef225c780626cb2670c0ed43f216fce240d99168b971ddc2d5411a8be31d4",
+    "src/afh/controller.py": "c878fc36ffb49fb6c7630ea3f0cfcd78d8767a1dd363ad58efcef5a42182a6db",
+    "src/afh/interference.py": "6cbf73081a79eef400b245a3d1b1e52a48ea0f820d0d12b4af5439e9752a2c64",
+    "src/afh/metrics.py": "e552154594277b64f6563c1980081f94c46bbb36f8925a97e39f5777be6e722b",
+    "src/afh/optimization.py": "d9d594eebeff78a6cc6fa685b2e29dca70ec566322cbfb032882a3fc50c440ed",
+    "src/afh/parity.py": "38426dc46399ca978b3e8554a2dd59f3ad62b6f95e01a5f9c765e16031106355",
+    "src/afh/phy.py": "f5a98e99f3ecdc4831706fe1aca1ed289e58970523ed3d23be99f40a9b75b406",
+    "src/afh/reliability.py": "b00147cf02e2503f7de59a52d691df1c08b6df7717c65d2da4c3b04d8bbb68a8",
+    "src/afh/simulation.py": "0fa527a6d135a620effe251469f08be8b93b7941defaad12bf89dae1bb0fb77d",
+    "src/afh/validation.py": "0188e0d125c02e7e15b17891c7917b9afafa2d5f08d9abc211c0680d23fe2594",
+    "src/afh/visualization.py": "8bc610738e63397d753a17a83f9abcbafe4ddd699f27e4f21cbc8cc707b47aa9",
+    "tests/test_stage23.py": "490f363d4a4c89c2c5f916d885a101d2e828183ed8874cc43b6b85c5d3a79ab9"
+  },
+  "links": [
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      3,
+      2
+    ],
+    [
+      3,
+      3
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      4,
+      3
+    ],
+    [
+      5,
+      1
+    ],
+    [
+      5,
+      2
+    ],
+    [
+      5,
+      3
+    ],
+    [
+      6,
+      1
+    ],
+    [
+      6,
+      2
+    ],
+    [
+      6,
+      3
+    ],
+    [
+      7,
+      1
+    ],
+    [
+      7,
+      2
+    ],
+    [
+      7,
+      3
+    ]
+  ],
+  "mode": "full",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "protocol": {
+    "assumptions": "Each external persistence applies to both scoring models and the held physical path. No mismatch.",
+    "base": "eccad4e37e3e34a591662585f13245f5659c53ca",
+    "calibration_cids": [
+      "5392",
+      "3073",
+      "77CB",
+      "3A46",
+      "F1A5",
+      "F756",
+      "95E9"
+    ],
+    "calibration_offset": 1024,
+    "channel_count": 37,
+    "collocated_busy": 0.1,
+    "collocated_tau_us": 2000,
+    "complete_windows": 119,
+    "counter_stride": 2048,
+    "design": "Paper01-Stage26-v1",
+    "epsilon": 0.0001,
+    "events": 6000,
+    "external_busy": 0.1,
+    "external_tau_us": [
+      250,
+      2000,
+      8000
+    ],
+    "fraction_tolerance": 0.01,
+    "grid_hundredths": [
+      1,
+      100
+    ],
+    "held_cids": [
+      "8E46",
+      "2AA6",
+      "24F9",
+      "B6D4",
+      "7C62",
+      "36D2",
+      "24C5"
+    ],
+    "held_uid": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "histories": 32,
+    "horizon": 50,
+    "inference": "Average 21 links within j, then take a two-sided Student interval over 32 histories (95%, df=31). Pointwise intervals. Holm across the two new B2-M contrasts. Other comparisons and paired 8000 minus 250 us are descriptive.",
+    "iso_interval_us": 10000,
+    "lag": 5,
+    "manuscript_revision": "0378e617b8e7fed6ce7990e8a14bb90182c5481c",
+    "maps": 38,
+    "match": "By tau, minimize absolute mean K36 fraction gap to B5-R, then absolute changes/min gap (both rounded to 12 decimals), then prefer larger lambda. No delivery observations. B2-A and B5-R stay at factor 1.",
+    "nominal": {
+      "factor": 0.4,
+      "source": "stage24_archive",
+      "target_fraction": 0.5053348214285713,
+      "tau_us": 2000
+    },
+    "nse": 4,
+    "phase_origin_rad": 0.8,
+    "phase_quarter_turns": [
+      1,
+      2,
+      3
+    ],
+    "policies": [
+      "B2-A",
+      "B2-M",
+      "B5-R"
+    ],
+    "primary": "B5-R minus B2-M at 8000 us, conditional receiver deadline misses per million",
+    "restore_checks": 2,
+    "restore_fraction": 0.8,
+    "rng": "afh.interference.session_rng PCG64 SeedSequence([master,j,stream_index,21])",
+    "scenario": "S0",
+    "secondary": "B5-R minus B2-M at 250 us, exploratory. The 2000 us anchor is existing evidence.",
+    "seed_full": 25012411,
+    "seed_smoke": 26012610,
+    "smoke": "uid=1, phase=1, j=0,1 and all three persistence settings, all paths fresh, no inference",
+    "stage23_manifest_sha256": "cd96bb0d72ec6965530f9f6cbdaa0cfb9bbfe4c29548ba11d5b4b7c8f9bea584",
+    "stage24_25_manifest_sha256": "6c9c584952a68b3cf85038049b980e189042ac9e8b801a18ecf3d4d243966f4f",
+    "subevent_spacing_us": 1000,
+    "transport_deadline_us": 4000
+  },
+  "python": "3.12.10",
+  "scipy": "1.17.0",
+  "seed": 25012411,
+  "smoke_manifest": "598fb68fb50b119670d431ac0df5f9c7a41b629771bb9f6918d355f039440a0b",
+  "workers": 1
+}

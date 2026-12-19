@@ -1,5 +1,7 @@
 # Reproduce Paper 01
 
+**Stage 26.** Use the same pinned environment and run the [verification and simulation sequence](STAGE26_VALIDATION.md) in a fresh output folder. [Notebook 09](../notebooks/09_Matched_Persistence.ipynb) rebuilds the figure from [saved results](../results/stage26/) without a simulation. The [study manifest](STAGE26_SHA256SUMS.txt) uses paths relative to `Paper_01_AFH`. The [protocol](STAGE26.md) explains why the 2 ms rows come from the Stage 24 archive.
+
 **Stages 24 and 25 share one runner.** Use the same Python environment, then follow the [study guide](STAGES24_25.md) and [Windows verification sequence](STAGES24_25_VALIDATION.md). Use fresh output directories for smoke and full runs. [Notebook 08](../notebooks/08_Threshold_and_Mismatch.ipynb) reads the [saved package](../results/stage24_25/) with `PAPER01_STAGE2425_DIR` unset. The [study hashes](STAGES24_25_SHA256SUMS.txt) use paths from the paper directory. No external comparison run is needed to reproduce the study.
 
 **Stage 23 has a separate runner.** The five-stage commands here reproduce v1.0.0. For the robustness extension, install the same environment, then follow [Stage 23 execution](STAGE23.md#reproduction) and the [verified command sequence](STAGE23_VALIDATION.md). Its radio simulations use committed fixtures only. Notebook [07](../notebooks/07_Robustness.ipynb) defaults to [the saved Stage 23 tables](../results/stage23/). Leave `PAPER01_STAGE23_DIR` unset to review them. Stage 23 adds five tests to the original 38. Keep generated runs and logs out of commits.
