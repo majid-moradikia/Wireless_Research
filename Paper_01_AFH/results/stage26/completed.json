@@ -1,0 +1,34 @@
+{
+  "code": {
+    "check26.py": "5a3fb0fcdc5553bb3d55d9d50c2848125be769dfcf7a17a3c737588261021e49",
+    "independent26.py": "14731db9f35eb1a900561eb5910883bd8c5d54f037fb7393780e5e19895d296a",
+    "plot26.py": "c2ca4803d01ab35292ec00e0bf51864beb99034c984ecc6c4f12ad790df15370",
+    "protocol.json": "af7b0b2e4472950d876cc93b7561c387cd54aebdd245366ebcfaa7caf45a5d22",
+    "report26.py": "c12be28a20962dc484cffc3076f91a4276005513c38af2b1f9ce1398177fd2a7",
+    "run26.py": "00859f3621cca48552f255c2eb5bd9ef4f3a82e8688ca56b064b6418fec926fd",
+    "study26.py": "ef2a1d1d70328ee7cf9d8740602e7d3fd91dbf5ac32941610ef22855ccea201c",
+    "test26.py": "87907fbbb4594d014f87d77d506c082af56e100652ef98c7e97adebb67326a85"
+  },
+  "files": {
+    "26_matched_persistence.pdf": "af8a087e746bb5248e765733b28082378653e53d836f67e6aa1f1ed258f59cb8",
+    "26_matched_persistence.png": "317db430755abe614e0e671ec3d409cd659888aa11ad10d202479ae1dba1a9a5",
+    "blocks.csv": "d396b2e0bf0bf2700f4b931b1ca92d066f5db71928ec935ca1b6d2339e48be20",
+    "calibration.csv": "0f1576d240624738645adc3c394b93026a7922aca29a1c90a63d29e5ea5e513a",
+    "frozen_factors.json": "e5b690f9d17c055de055c14f23e8ffbddc78ab2981b5e76da3aaf5be5c899417",
+    "interaction.csv": "5446f9cfadff0306f2f6ac61ded8e2aa36549b28c74a31ee83f4189ef2a0c6b0",
+    "interaction_blocks.csv": "ac0299f55522c859a62e3f35cd10827ea83fa073fdfb130700dc086f1bbf13bf",
+    "matched_balance.csv": "56fa0d4e4118a405fc4d4964ae32585be306cf060222df6303bc157348b08f99",
+    "paired.csv": "4bfe1653b1ade054ae974ec82e0310b0f07ca6b40d70551d564c30f704be5594",
+    "per_link.csv": "9482f815afbaa531050709290f0c3d1be9c5a28631c8a9ac52c1dbe222b02a75",
+    "plan.json": "f4612afbe7ad760e84359555123b1d7d13279c5d51524678d6eadc8ad95aa703",
+    "replay_lock.json": "93be63661ea4d450ab03e768415a48a7b19a06e2fcaa5e4b5b6f63bbdce1da84",
+    "schedule_lock.json": "da1df6c97c68d3316d2e73e741fc448feebf0b40029442141812ac23f51f95d8",
+    "sessions.csv": "9f91dbfbf7c5a77981d314f96e1a5b08d38228b18826cd44b8178ad4369cb52a",
+    "summary.csv": "4693fabf4c495923a5c7c71a679e348d7860c912bbd615970d743939aff0d6aa",
+    "traffic.csv": "9525b73a4b893361ea7ecdfc0936cbc9890d3dc73408eed15ca5b3f668cd1300",
+    "validation.json": "4eac5f9a12070d0073a0bc6b14cf71219f950da8c487c82ec8beceb31912adf2"
+  },
+  "mode": "full",
+  "rows": 6048,
+  "seconds": 261.828
+}

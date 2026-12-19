@@ -1,0 +1,23 @@
+{
+  "calibration_sha256": "0f1576d240624738645adc3c394b93026a7922aca29a1c90a63d29e5ea5e513a",
+  "settings": {
+    "2000": {
+      "factor": 0.4,
+      "n_links": 21,
+      "target_changes": 52.188988095238095,
+      "target_fraction": 0.5053348214285713
+    },
+    "250": {
+      "factor": 1.0,
+      "n_links": 21,
+      "target_changes": 52.032738095238095,
+      "target_fraction": 0.4998177083333332
+    },
+    "8000": {
+      "factor": 0.29,
+      "n_links": 21,
+      "target_changes": 52.70386904761905,
+      "target_fraction": 0.5118737599206349
+    }
+  }
+}

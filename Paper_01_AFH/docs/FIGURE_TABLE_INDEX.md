@@ -1,5 +1,11 @@
 # Provisional figure and table index
 
+## Stage 26 · Matched persistence
+
+[Three-panel figure](../results/stage26/26_matched_persistence.png) · [Vector PDF](../results/stage26/26_matched_persistence.pdf) · [Notebook 09](../notebooks/09_Matched_Persistence.ipynb) · [Interpretation](STAGE26_RESULTS.md)
+
+The [plotter](../scripts/stage26/plot26.py) reads the [absolute rates](../results/stage26/summary.csv), [paired contrasts](../results/stage26/paired.csv) and [balance check](../results/stage26/matched_balance.csv). Negative risk differences favor B5-R. Bars show pointwise 95% intervals over 32 histories. The table gives exclusion time, calibrated factors and actual map changes per minute. The existing 2 ms data appear once.
+
 ## Stages 24 and 25 · Reviewer comparisons
 
 | Exhibit | Inputs and interpretation |

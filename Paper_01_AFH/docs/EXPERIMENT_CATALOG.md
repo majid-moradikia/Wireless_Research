@@ -94,3 +94,7 @@ The historical anchor (20261218) and two-setting software check (23012026) remai
 The [shared design](../scripts/stage24_25/protocol.json) calibrates two factors on seven separate hopping identifiers, three phases and offset starting counters. B2-M matches the fraction of time with one channel excluded. B2-U targets map changes per minute and appears only in the nominal comparison. The common target remains 100 expected misses per million.
 
 The [runner](../scripts/stage24_25/run.py) separates smoke seed 25012410 from full seed 25012411. The primary nominal estimate averages 21 B5-R minus B2-M differences within each of 32 histories before inference. Nine additional B5-R versus B2-M tests share one Holm adjustment. [Protocol guide](STAGES24_25.md) · [Findings](STAGES24_25_RESULTS.md) · [Audit](STAGES24_25_VALIDATION.md).
+
+## 7. Stage 26 · Matching across persistence levels
+
+The [protocol](../scripts/stage26/protocol.json) specifies one exclusion-time calibration per external correlation time. The 8 ms contrast is primary. The 0.25 ms contrast is exploratory. The 2 ms point comes from Stage 24. Seed 25012411 pairs histories across settings and policies. Seed 26012610 is reserved for smoke checks. [Notebook 09](../notebooks/09_Matched_Persistence.ipynb) · [Study design](STAGE26.md) · [Results](STAGE26_RESULTS.md) · [Verification](STAGE26_VALIDATION.md).

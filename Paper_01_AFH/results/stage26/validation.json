@@ -1,0 +1,16 @@
+{
+  "archived": 2016,
+  "assessment_changes": 309922,
+  "complete_windows_per_session": 119,
+  "frames": 36288000,
+  "fresh": 4032,
+  "histories": 32,
+  "mode": "full",
+  "paths": 96,
+  "report_tables": 7,
+  "rows": 6048,
+  "stage23_digests": 126,
+  "stage24_cost_rows": 100,
+  "status": "PASS",
+  "trace_hashes": 6048
+}
