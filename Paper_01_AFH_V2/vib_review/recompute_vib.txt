@@ -1,0 +1,72 @@
+Directional effects in H50 B0 original bridge model:
+quiet miss 26.710594427816773 unconfirmed 31.043566137877377 delivered-unconfirmed 4.332971710060603 duplicate 4.6035464235450005
+external_only miss 67.04601584007077 unconfirmed 80.96475546916834 delivered-unconfirmed 13.918739629097576 duplicate 7.709681680069
+local_only miss 26.710594427816776 unconfirmed 434.2972833585 delivered-unconfirmed 407.58668893068324 duplicate 41.8151979697682
+combined miss 67.04601584007077 unconfirmed 775.1692696412 delivered-unconfirmed 708.1232538011293 duplicate 47.8228655460814
+Policy means: risk ppm | sampled count | expected DATA & duplicates per payload | enabled K | updates/minute | fallbacks
+                            risk  miss       data          dup          K  changes  fallback   n
+profile policy                                                                                  
+S0      B0        7.28671195e-05    15 1.19029757 0.0489406691         37        0         0  32
+        B1-A      2.84780372e-05     7 1.18581554 0.0485559112 36.8280208  17.8125        77  32
+        B2-A      1.84776667e-05     6 1.18636659   0.04826999 36.8082813   20.375         0  32
+        B3-Direct 9.62962868e-06     3 1.18713457 0.0483926318 36.8560937  30.3125         6  32
+        B5-R       9.0585248e-06     2 1.18582771 0.0481326544     36.745  28.4375         6  32
+        B5-T      1.05926436e-05     2 1.18183563 0.0482301234 36.7442188 28.28125         6  32
+S1      B0         5.1954859e-05    11 1.15237425 0.0234357641         37        0         0  32
+        B1-A      1.79002728e-05     5 1.14914495  0.023248907 36.8769271  13.1875        50  32
+        B2-A      1.28970089e-05     4 1.14941937 0.0230284242 36.8613021    15.25         0  32
+        B3-Direct 6.46219998e-06     2 1.15012783 0.0230867524  36.901849   21.125         4  32
+        B5-R      6.28374837e-06     2 1.14908202 0.0229110612    36.8225 20.15625         4  32
+        B5-T      6.87690205e-06     2 1.14625437 0.0229886287 36.8232813  20.0625         4  32
+S2      B0        4.39010133e-05     6 1.14847309 0.0231987087         37        0         0  32
+        B1-A      1.22553637e-05     2 1.14551691 0.0230545807 36.8845573 12.65625        43  32
+        B2-A      8.03130457e-06     2  1.1457506  0.022890535 36.8733594 14.15625         0  32
+        B3-Direct 5.37660307e-06     1 1.14656434 0.0229707629 36.9130469     19.5         3  32
+        B5-R      5.29718597e-06     1 1.14553509 0.0228325207 36.8361198    18.75         3  32
+        B5-T      5.94336418e-06     1 1.14286702 0.0228066381 36.8361198 18.53125         3  32
+Paired within-profile differences (B5-R minus comparator) with 95% t intervals 31 df:
+profile comparator  metric       mean        lo          hi           p
+     S0       B2-A    risk   -9.41914  -15.8266    -3.01169  0.00531369
+     S0       B2-A changes     8.0625    6.4555      9.6695   1.846e-11
+     S0  B3-Direct    risk  -0.571104  -1.27603     0.13382     0.10856
+     S0  B3-Direct changes     -1.875  -2.40701    -1.34299 4.41282e-08
+     S0       B5-T    risk   -1.53412    -2.683   -0.385239   0.0105159
+     S1       B2-A    risk   -6.61326  -12.7582   -0.468355   0.0357818
+     S1       B2-A changes    4.90625   3.57174     6.24076  1.8945e-08
+     S1  B3-Direct    risk  -0.178452 -0.434806   0.0779031    0.165665
+     S1  B3-Direct changes   -0.96875  -1.39322    -0.54428 5.76473e-05
+     S1       B5-T    risk  -0.593154  -1.17983 -0.00647401   0.0476732
+     S2       B2-A    risk   -2.73412  -5.68232     0.21408   0.0679445
+     S2       B2-A changes    4.59375   3.59535     5.59215 1.43026e-10
+     S2  B3-Direct    risk -0.0794171 -0.185714   0.0268801    0.137704
+     S2  B3-Direct changes      -0.75  -1.10468   -0.395324 0.000152085
+     S2       B5-T    risk  -0.646178  -1.32744   0.0350862   0.0622266
+Holm across 3 B5-R/B2-A risk: [('S0', np.float64(0.01594108249702546)), ('S1', np.float64(0.07156367638213353)), ('S2', np.float64(0.07156367638213353))]
+Complete window regime changes and exact scenario-rescore flip counts for B5-R
+profile  n_epochs  n_stale_flip  mean_stale_frames  unique_channels_mean
+     S0      3808             0           0.000000             29.495273
+     S1      3808             7           5.504202             29.157826
+     S2      3808            46          25.915966             29.135504
+         transition_epochs  fallback_count
+profile                                   
+S0                       0               6
+S1                     640               4
+S2                    3808               3
+Miss run table longest by policy:
+policy
+B0           1
+B1-A         1
+B2-A         1
+B3-Direct    1
+B5-R         1
+B5-T         1
+Name: length, dtype: int64
+B5-T minus B5-R S0 risk ppm 1.5341188230884528 DATA per thousand -3.9920815256064834
+B5-T minus B5-R S1 risk ppm 0.5931536827000634 DATA per thousand -2.8276458179692376
+B5-T minus B5-R S2 risk ppm 0.6461782101111538 DATA per thousand -2.668070372873199
+Completed restoration count and median delay from first qualifying check, ms:
+           size  median
+policy                 
+B3-Direct   996    50.0
+B5-R        902   550.0
+Right-censored B5-R exclusion periods: 19

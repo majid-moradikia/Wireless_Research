@@ -1,0 +1,42 @@
+\subsection{Continuous AFH on the Nominal Link}
+
+\emph{Delivery and confirmation.} Before comparing adaptive policies, we isolate the two interference sources using the full map and the original joint DATA/response calibration (Table~\ref{tab:source}). External Wi-Fi increases the earbud's expected misses from 26.71 to 67.05 per million. Collocated Wi-Fi affects the phone's response reception but not the earbud's DATA reception in our model. For a fixed schedule, a decoded response can stop transmissions only after the DATA has been delivered, so response impairment cannot change the probability of first delivery. With both sources, 775.17 payloads per million remain unconfirmed at expiry, of which 67.05 are missed and 708.12 have already reached the earbud. Accordingly, adding collocated Wi-Fi to external interference increases duplicate transmissions from 7.71 to 47.82 per thousand offered payloads without altering delivery risk. A duplicate may occur even if confirmation eventually succeeds.
+
+\begin{table}[!t]
+\centering
+\caption{Effect of each Wi-Fi source with all channels enabled}\label{tab:source}
+\footnotesize
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+& \multicolumn{2}{c}{Per million payloads} & Per thousand\\
+\cmidrule(lr){2-3}\cmidrule(l){4-4}
+Wi-Fi activity & Missed & Unconfirmed & Duplicates\\
+\midrule
+Neither source & 26.71 & 31.04 & 4.60\\
+External only & 67.05 & 80.96 & 7.71\\
+Collocated only & 26.71 & 434.30 & 41.82\\
+Both sources & 67.05 & 775.17 & 47.82\\
+\bottomrule
+\end{tabular*}
+\par\smallskip\raggedright
+Original joint-kernel model forecasts (512 accepted bridges per endpoint pair) averaged over 65,536 starting counters ($H=50$). Unconfirmed payloads include missed and received-but-unconfirmed payloads.
+\end{table}
+
+\emph{Feedback sensitivity.} We reproduce the original joint calibration and verify~\eqref{eq:duplicate_tail_block} against independent count-augmented state enumeration. At the fixed full-map horizon starting at counter 1000, idealized error-free response decoding, external-only and combined interference, and an illustrative combined-interference stress (6-dB additional collocated leakage and full-activity desensitization increased from 3 to 6~dB) give 0, 7.774, 51.098, and 60.216 expected duplicates per thousand payloads, respectively; DATA risk remains 0.09863 misses per million. Under combined interference, varying $\alpha$ from 0 to 0.5 to 1 leaves the probability of at least one duplicate at 4.206\%, but reduces the probability of at least two from 0.852\% to 0.739\% to 0.626\%. The recognition probabilities are model parameters, not standardized Bluetooth control settings. These diagnostics use fixed maps and the sampled joint kernel, not new adaptive sessions.
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=\textwidth]{figures/Fig_VIB_Adaptive.pdf}
+\caption{Continuous AFH on the nominal link: (a) mean conditional expected deadline misses per million offered payloads for four of the six policies, (b) B5-R minus B2-A paired mean differences over 32 histories, with horizontal error bars showing pointwise 95\% confidence intervals and a dashed zero line, and (c) mean map changes per minute. Negative differences favor B5-R. Filled and hollow markers denote contrasts that are significant ($p_{\mathrm{adj}}<0.05$) and not significant, respectively, after Holm adjustment over the three profiles. All results use the original bridge-based schedules.}
+\label{fig:viAdapt}
+\end{figure*}
+
+\emph{Adaptive delivery.} The original bridge-based controller schedules are evaluated for six policies on 32 paired 60-s histories per interference profile, each starting from the full map. S0 enables both sources throughout, whereas S1 and S2 use regime-cycle periods of 12 and 2~s, respectively. Relative to B0, B5-R reduces expected misses by about 88\%: from 72.87, 51.95, and 43.90 to 9.06, 6.28, and 5.30 per million in S0--S2 [Fig.~\ref{fig:viAdapt}(a)]. Sampled misses decrease from 15, 11, and 6 to 2, 2, and 1, respectively, out of 192,000 offered payloads per profile and policy.
+
+Compared with B2-A, the paired mean differences (B5-R minus B2-A) are $-9.42$, $-6.61$, and $-2.73$ per million [Fig.~\ref{fig:viAdapt}(b)]. The S2 interval includes zero and only S0 remains significant after Holm adjustment over the three profiles ($p_{\mathrm{adj}}=0.016$). These common-threshold comparisons combine changes in risk estimation and active-map occupancy; Section~\ref{sec:matched} addresses comparable exclusion time.
+
+\emph{Map operation.} Guarded restoration reduces the mean map-change rate from 30.31, 21.13, and 19.50 to 28.44, 20.16, and 18.75 changes/min in S0--S2 relative to B3-Direct [Fig.~\ref{fig:viAdapt}(c)]. Its median completed restoration delay from the first qualifying check increases from 50 to 550~ms (996 and 902 completed restorations, respectively). Nineteen B5-R exclusion periods are right-censored at session end. The guard's paired risk intervals relative to B3-Direct include zero; B5-R still changes maps more frequently than B2-A. Although B5-R enables 36.745--36.836 channels on average, only about 29 distinct channels carry DATA per complete 500-ms window, owing to repeated hops and early termination after confirmation.
+
+Of 3,808 complete windows per profile, the regime changes within 0, 640, and 3,808. Retrospective model rescoring of the same selected maps using actual per-event gate labels changes their forecast feasibility classification in 0, 7, and 46 windows. No transition occurs during the 50-ms activation delay in these profiles. B5-R uses the minimum-risk fallback for 6, 4, and 3 complete windows, respectively. The profiles differ in both regime duration and source exposure.
+
+\emph{Transmission-cost objectives.} Across all 32 available paired primary static replay starts at fixed cardinality 36 (each with 128 held histories), B4-D and B4-T reduce mean duplicates by 6.14 and 2.48 and mean DATA attempts by 5.06 and 35.44 per thousand offered payloads, respectively, relative to B3. Their mean risks increase by 10.97 and 9.81 misses per million, and B4-D increases DATA attempts at 14 of 32 starts, whereas B4-T reduces DATA attempts at 31 of 32. In adaptive S0, B5-T saves 3.99 DATA attempts per thousand payloads relative to B5-R, while increasing mean risk from 9.06 to 10.59 per million. Minimizing duplicate transmissions alone therefore need not minimize total DATA transmissions; these counts do not measure energy consumption.

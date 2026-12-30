@@ -1,19 +1,21 @@
 # Paper 01 — Bluetooth AFH, Version 2 revision checkpoint
 
-This is a separate V2 research and manuscript revision checkpoint on the dedicated `paper01-v2` Git branch. It does not replace the original `Paper_01_AFH/` project, its published simulation code or archived results, and is not a new full-paper release. The approved Section VI-A LaTeX replacement, figures, mathematical validation code, and reproducibility evidence are organized here for continued review.
+This is a separate V2 research and manuscript revision checkpoint on the dedicated `paper01-v2` Git branch. It does not replace the original `Paper_01_AFH/` project, its published simulation code or archived results, and is not a new full-paper release. The approved Sections VI-A and VI-B LaTeX replacements, figures, mathematical validation code, and reproducibility evidence are organized here for continued review.
 
 **Original frozen source:** [Paper_01_AFH at commit 03428ec9750bfe805c88d6cbbe6786ff06918fc7](https://github.com/majid-moradikia/Wireless_Research/tree/03428ec9750bfe805c88d6cbbe6786ff06918fc7/Paper_01_AFH). The branch point is main commit `98f59edc59f8082eecccb4f7e746720cd06222a6`, the merge of that frozen source, with identical Git tree `40b2c2405c709dd1cf56464fed30e079f967dae1`. No changes are intended to the original project or main branch.
 
 ## Approved manuscript material
 
 - [Section VI-A LaTeX replacement as reviewed](via_revision/Section_VIA_Revised.tex)
-- [Section VI-A as integrated in Overleaf V2](via_revision/Section_VIA_Overleaf_Integrated.tex): same numerical results and wording, with the redundant "selected" removed, Overleaf figure paths, and legacy figure-label aliases. Only this approved subsection is included; the integration was verified in the complete 21-page V2 manuscript with zero LaTeX errors or warnings.
+- [Section VI-A as integrated in Overleaf V2](via_revision/Section_VIA_Overleaf_Integrated.tex): same numerical results and wording, with the redundant "selected" removed, Overleaf figure paths, and legacy figure-label aliases. The VI-A integration was verified in the complete 21-page V2 manuscript with zero LaTeX errors or warnings.
 - [Risk-estimation figure (vector PDF)](via_revision/Fig_VIA_Estimation.pdf) · [PNG](via_revision/Fig_VIA_Estimation.png)
 - [Remapping figure (vector PDF)](via_revision/Fig_VIA_Remap.pdf) · [PNG](via_revision/Fig_VIA_Remap.png)
 - [Section VI-A standalone two-column review PDF](via_revision/Section_VIA_Review.pdf) and its LaTeX wrapper
+- [Section VI-B approved LaTeX replacement](vib_review/Section_VIB_Candidate.tex)
+- [Nominal continuous-AFH figure (vector PDF)](vib_review/Fig_VIB_Adaptive.pdf) · [PNG](vib_review/Fig_VIB_Adaptive.png)
 - [System topology (vector PDF)](topology_revision/Bluetooth_WiFi_Interference_System_Model.pdf) and [revised transport figure (vector PDF)](fig_compact/Bluetooth_CIS_Transport_Figure.pdf)
 
-These are the approved revision assets, not an assertion that the entire previously reviewed paper or any later section has been integrated. The prior system diagrams are supplied in their approved vector form; only the system-topology Python generator was available in this workspace. The integrated subsection expects the figures under Overleaf's `figures/` directory; the Git checkpoint PDF assets reside under `via_revision/`. The full manuscript is not being copied here so unapproved later sections remain untouched. Overleaf is separately managed.
+These are the approved revision assets, not an assertion that the entire previously reviewed paper or any later section has been integrated. The prior system diagrams are supplied in their approved vector form; only the system-topology Python generator was available in this workspace. The approved subsections expect their figures under Overleaf's `figures/` directory; the Git checkpoint PDF assets reside under `via_revision/` and `vib_review/`. The full manuscript is not being copied here so unapproved later sections remain untouched. Overleaf is separately managed.
 
 ## Numerical evidence and reproduction
 
@@ -30,6 +32,7 @@ This material preserves the analytical review checkpoints and their detailed per
 | VI-A phase census | [Static phase audit](analytic_kernel_inputs/static_phase_audit/README.md) |
 | VI-A fixed-map held replay | [Locked 147-pair deterministic rescore](clarity_review_results/README.md) |
 | VI-A original evidence | [Archived CSV extracts and verification](analytic_kernel_inputs/vi_a_original_evidence/README.md) |
+| VI-B continuous AFH | [Archived dynamic sessions, paired comparisons and plotting audit](vib_review/README.md) |
 
 Run commands from this V2 directory. Python 3, NumPy, SciPy, pandas and matplotlib are required; see each README for parameters, inputs, run cost, and numerical caveats. The original pinned calibration fixture snapshots and small source extracts are kept local so code can be reproduced from this directory. The README statements describing earlier private/read-only checkpoints accurately reflect their status at their creation; the checkpoint is now intentionally versioned here. Original reference snapshots file names and SHA256 values are retained for traceability.
 
@@ -46,6 +49,15 @@ pdflatex Section_VIA_Review.tex
 ```
 
 The plotting scripts consume the stored deterministic fixed-pair rescore, horizon-uncertainty table, archived channel-hop sequence and held replay. Review PDF is included; a complete paper build is not part of this checkpoint.
+
+To reproduce the approved VI-B results and figure from the V2 directory:
+
+```bash
+python vib_review/recompute_vib.py
+python vib_review/make_vib_adaptive.py
+```
+
+The VI-B inputs reuse original pinned Git blob objects; this is a reaggregation of the archived bridge-based controller and held-replay results, not a rerun with the deterministic DATA kernel or a new experiment. Fixed-map response-sensitivity evidence comes from the joint ACK analysis checkpoint. The verified manuscript source preserves the distinction between conditional expected risk and sampled deadline-miss counts; the paired contrasts are over matched histories, with Holm adjustment across the three profiles.
 
 ### Storage and reproducibility exclusions
 
