@@ -1,0 +1,35 @@
+Primary held verdicts: {'pass': 143, 'ambiguous': 3, 'fail': 1}
+Original IID / Markov MAE (ppm): [np.float64(6.535179239396428), np.float64(2.5154649533237796)] reduction %: 61.508860565603996
+Worked example row 0 : {'counter': 57372, 'bank_row': 0, 's0': 6, 's1': 29, 's2': 5, 's3': 29, 'independent_ppm': 1693.3490537071386, 'markov_ppm': 6699.933668258935}
+Original full-window estimate / held risk [CI] ppm: [ 33.9089589  134.07179896 128.16626019  32.56776432 223.76475607]
+Worked example row 36 : {'counter': 57372, 'bank_row': 36, 's0': 6, 's1': 28, 's2': 5, 's3': 28, 'independent_ppm': 0.1054414256673138, 'markov_ppm': 0.4171913382601608}
+Original full-window estimate / held risk [CI] ppm: [0.01419325 0.02446788 0.02533966 0.01621409 0.03446524]
+Channel marginal DATA PERs: [{'channel': 1, 'marginal_qd': 0.9997389332633289}, {'channel': 5, 'marginal_qd': 0.1125621501434613}, {'channel': 6, 'marginal_qd': 0.1166357823147393}, {'channel': 28, 'marginal_qd': 0.0028339588586335}, {'channel': 29, 'marginal_qd': 0.3591378275162285}]
+primary natural : same maps 31 positive deltas 1 CI entirely positive 1 mean B2−B3 ppm 4.0044037665281245
+primary fixed36 : same maps 28 positive deltas 4 CI entirely positive 2 mean B2−B3 ppm 0.14381799780371918
+diagnostic natural : same maps 0 positive deltas 24 CI entirely positive 24 mean B2−B3 ppm 161.37015123995548
+diagnostic fixed36 : same maps 21 positive deltas 3 CI entirely positive 2 mean B2−B3 ppm 3.575045192892111
+Diagnostic counts: [{'stratum': 'low', 'n_candidates': 126, 'selected': 8}, {'stratum': 'middle', 'n_candidates': 1314, 'selected': 8}, {'stratum': 'high', 'n_candidates': 1378, 'selected': 8}]
+primary verdict totals: {'B0': {'n_pass': 29, 'n_fail': 1, 'n_ambiguous': 2, 'n_unavailable': 0}, 'B1': {'n_pass': 30, 'n_fail': 0, 'n_ambiguous': 1, 'n_unavailable': 1}, 'B2': {'n_pass': 31, 'n_fail': 0, 'n_ambiguous': 1, 'n_unavailable': 0}, 'B3': {'n_pass': 32, 'n_fail': 0, 'n_ambiguous': 0, 'n_unavailable': 0}, 'B4-D': {'n_pass': 32, 'n_fail': 0, 'n_ambiguous': 0, 'n_unavailable': 0}, 'B4-T': {'n_pass': 32, 'n_fail': 0, 'n_ambiguous': 0, 'n_unavailable': 0}}
+diagnostic verdict totals: {'B0': {'n_pass': 0, 'n_fail': 9, 'n_ambiguous': 15, 'n_unavailable': 0}, 'B1': {'n_pass': 0, 'n_fail': 9, 'n_ambiguous': 15, 'n_unavailable': 0}, 'B2': {'n_pass': 0, 'n_fail': 8, 'n_ambiguous': 16, 'n_unavailable': 0}, 'B3': {'n_pass': 24, 'n_fail': 0, 'n_ambiguous': 0, 'n_unavailable': 0}, 'B4-D': {'n_pass': 23, 'n_fail': 0, 'n_ambiguous': 1, 'n_unavailable': 0}, 'B4-T': {'n_pass': 23, 'n_fail': 0, 'n_ambiguous': 1, 'n_unavailable': 0}}
+Coverage original: policy   H  n_start  n_ref_pass  ref_coverage  n_none
+    B0  10    65536       61030      0.931244       0
+    B1  10    65536       63300      0.965881     920
+    B2  10    65536       64375      0.982285      26
+    B3  10    65536       65503      0.999496      33
+    B4  10    65536       65503      0.999496      33
+    B0  50    65536       56288      0.858887       0
+    B1  50    65536       60974      0.930389    1216
+    B2  50    65536       62640      0.955811       0
+    B3  50    65536       65458      0.998810      78
+    B4  50    65536       65458      0.998810      78
+    B0 100    65536       54745      0.835342       0
+    B1 100    65536       60931      0.929733    1593
+    B2 100    65536       63052      0.962097       0
+    B3 100    65536       65536      1.000000       0
+    B4 100    65536       65536      1.000000       0
+    B0 200    65536       52297      0.797989       0
+    B1 200    65536       61518      0.938690    1621
+    B2 200    65536       63476      0.968567       0
+    B3 200    65536       65536      1.000000       0
+    B4 200    65536       65536      1.000000       0

@@ -1,0 +1,8 @@
+scope,policy,comparable,changed_and_comparable,mean_exact_risk_delta_ppm,median_exact_risk_delta_ppm,max_exact_risk_delta_ppm,min_exact_risk_delta_ppm,positive_1e_minus_9_ppm,absolute_delta_above_1e_minus_6_ppm
+natural,B0,56209,0,0.0,0.0,0.0,0.0,0,0
+natural,B1,60895,0,0.0,0.0,0.0,0.0,0,0
+natural,B2,62561,25,5.922888311018034e-06,0.0,0.017307640056906878,-0.003381172596017047,22,25
+natural,B3,65377,32,1.1794212422182379e-05,0.0,0.06849234313086418,0.0,32,32
+fixed36,B1,58952,0,0.0,0.0,0.0,0.0,0,0
+fixed36,B2,65341,218,0.0010810708899913475,0.0,7.053536986228681,-1.2548275211971098,142,218
+fixed36,B3,65434,143,2.7713430488609404e-05,0.0,0.06849234313086418,0.0,143,141

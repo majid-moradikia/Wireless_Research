@@ -1,0 +1,30 @@
+Finite scenario CTMC-parameter uncertainty, external DATA only; ppm = expected misses per million payloads.
+Core p=(0.05, 0.1, 0.15), tau=(1.0, 2.0, 4.0) ms (9 scenarios); extended includes tau=8 ms (12).
+Known synthetic PHY; stationary start for each p; fixed 50-event horizon; AA 0x8e89bed6; 37+1 exclusion maps.
+Diagnostic selection: maximum feasible cardinality then minimum nominal/worst-case DATA risk; no ACK or duplicate objective.
+Nominal exact F parity with previously validated table: max abs diff=1.22e-15.
+
+Start=1000; zero exclusion nominal 0.0983166367 ppm, nominal chosen exclusion=-1 (−1 means all37), risk=0.0983166367 ppm.
+  core_9: all37 worst=0.192214606 ppm at (0.15, 4.0); nominal choice worst=0.192214606; robust choice exclusion=-1, nominal=0.0983166367, worst=0.192214606 at (0.15, 4.0); robust feasible candidates=38/38.
+    best worst-case K36 exclusion=2, nominal=0.0734489506, worst=0.141280246 ppm at (0.15, 4.0).
+  extended_12: all37 worst=0.219657886 ppm at (0.15, 8.0); nominal choice worst=0.219657886; robust choice exclusion=-1, nominal=0.0983166367, worst=0.219657886 at (0.15, 8.0); robust feasible candidates=38/38.
+    best worst-case K36 exclusion=2, nominal=0.0734489506, worst=0.159910396 ppm at (0.15, 8.0).
+  all37 scenario risks: p0.05/tau1=0.0320133; p0.05/tau2=0.0477343; p0.05/tau4=0.0630601; p0.05/tau8=0.0736736; p0.1/tau1=0.0716668; p0.1/tau2=0.0983166; p0.1/tau4=0.126174; p0.1/tau8=0.145913; p0.15/tau1=0.120939; p0.15/tau2=0.154396; p0.15/tau4=0.192215; p0.15/tau8=0.219658 ppm.
+
+Start=15567; zero exclusion nominal 99.94504948 ppm, nominal chosen exclusion=-1 (−1 means all37), risk=99.94504948 ppm.
+  core_9: all37 worst=167.297093 ppm at (0.15, 1.0); nominal choice worst=167.297093; robust choice exclusion=14, nominal=0.409687766, worst=0.826199024 at (0.15, 4.0); robust feasible candidates=17/38.
+    best worst-case K36 exclusion=14, nominal=0.409687766, worst=0.826199024 ppm at (0.15, 4.0).
+  extended_12: all37 worst=167.297093 ppm at (0.15, 1.0); nominal choice worst=167.297093; robust choice exclusion=14, nominal=0.409687766, worst=0.950392546 at (0.15, 8.0); robust feasible candidates=8/38.
+    best worst-case K36 exclusion=14, nominal=0.409687766, worst=0.950392546 ppm at (0.15, 8.0).
+  all37 scenario risks: p0.05/tau1=57.4562; p0.05/tau2=50.4172; p0.05/tau4=46.6719; p0.05/tau8=44.743; p0.1/tau1=113.199; p0.1/tau2=99.945; p0.1/tau4=92.8725; p0.1/tau8=89.2238; p0.15/tau1=167.297; p0.15/tau2=148.642; p0.15/tau4=138.656; p0.15/tau8=133.496 ppm.
+
+Start=57344; zero exclusion nominal 133.6445621 ppm, nominal chosen exclusion=1 (−1 means all37), risk=0.02452401308 ppm.
+  core_9: all37 worst=280.130172 ppm at (0.15, 4.0); nominal choice worst=0.0434821372; robust choice exclusion=1, nominal=0.0245240131, worst=0.0434821372 at (0.15, 4.0); robust feasible candidates=15/38.
+    best worst-case K36 exclusion=1, nominal=0.0245240131, worst=0.0434821372 ppm at (0.15, 4.0).
+  extended_12: all37 worst=327.250942 ppm at (0.15, 8.0); nominal choice worst=0.047580644; robust choice exclusion=1, nominal=0.0245240131, worst=0.047580644 at (0.15, 8.0); robust feasible candidates=15/38.
+    best worst-case K36 exclusion=1, nominal=0.0245240131, worst=0.047580644 ppm at (0.15, 8.0).
+  all37 scenario risks: p0.05/tau1=34.32; p0.05/tau2=62.011; p0.05/tau4=88.359; p0.05/tau8=106.509; p0.1/tau1=85.8327; p0.1/tau2=133.645; p0.1/tau4=181.781; p0.1/tau8=215.605; p0.15/tau1=153.13; p0.15/tau2=214.433; p0.15/tau4=280.13; p0.15/tau8=327.251 ppm.
+
+All37 diagnostic full 65,536 phase scan (50-event circular horizons):
+  core_9: nominal feasible 56209/65536; all-scenario feasible 53204/65536; 3005 nominal-feasible starts violate at least one listed scenario; max worst 5390.0476 ppm.
+  extended_12: nominal feasible 56209/65536; all-scenario feasible 52253/65536; 3956 nominal-feasible starts violate at least one listed scenario; max worst 5414.90813 ppm.

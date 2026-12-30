@@ -1,0 +1,2 @@
+scenario,H,n_map_windows,independent_pass,Markov_pass,false_pass,false_reject,B2_false_pass,B2_unavailable_but_Markov_exists,B2_full_pass_Markov_fail,B3_B4_diff_natural,B3_B4_diff_fixed36
+external_only,50,2490368,2259316,2158959,100357,0,2896,0,2792,5231,48894

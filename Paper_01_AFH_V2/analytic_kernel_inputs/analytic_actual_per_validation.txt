@@ -1,0 +1,13 @@
+tau_ms=0.25; 37 channels, 500000 paths/start, max abs MC diff=0.0005902507, max standardized diff=1.658, max reported quadrature error=2.46e-14
+entries with >3 estimated SE: 0 of 148
+tau_ms=2; 37 channels, 500000 paths/start, max abs MC diff=0.001628078, max standardized diff=2.502, max reported quadrature error=6.65e-15
+entries with >3 estimated SE: 0 of 148
+nominal archived 512-bridge marginal comparison: max abs 0.0014307776664967964 mean abs 0.00018091927427181244 channel max 5
+k=4 exact / archived 0.11450556217444069 0.1131754791551043
+k=4 F
+ [[0.00546044 0.01586044]
+ [0.30836396 0.64480371]]
+k=11 exact / archived 6.249218847644044e-05 6.249218847644044e-05
+zero-coupled constant kernel max abs 1.1102230246251565e-16
+tau_ms=8; 37 channels, 500000 paths/start, max abs MC diff=0.000263623, max standardized diff=1.743, max reported quadrature error=1.84e-15
+entries with >3 estimated SE: 0 of 148

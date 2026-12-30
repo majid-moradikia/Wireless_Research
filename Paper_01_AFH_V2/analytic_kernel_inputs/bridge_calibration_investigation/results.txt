@@ -1,0 +1,44 @@
+Finite bridge calibration investigation: nominal external DATA only
+Seed=2001; N per endpoint group=(512, 2048, 8192); family confidence level=95%.
+Actual exact-kernel errors versus original bridge estimates; risk units are expected misses per million payloads.
+Simultaneous 95% confidence across all 3 N values, all 37 channels, and 4 endpoints; no channel-independence assumption.
+Intervals intersect support-scaled empirical Bernstein with trimmed occupation DKW (half alpha budget each).
+512-bridge archived stationary marginal max deviation=2.22e-15
+N=512: max |Fhat-F|=0.0028197941; max marginal error=0.0014307777; all 148 F cells covered; max F CI width 0.06736203.
+  all37: exact=0.0983166367 ppm; estimate=0.09863268; signed error=+0.0003160433; joint 95% CI=[0.08491212, 0.1254927]; covered=50/50.
+  B1_K36_published: exact=0.0819638981 ppm; estimate=0.0820200193; signed error=+5.612122e-05; joint 95% CI=[0.07065836, 0.1075653]; covered=50/50.
+  B2_B3_K36_published: exact=0.0734489506 ppm; estimate=0.0734503727; signed error=+1.422061e-06; joint 95% CI=[0.06320848, 0.09560299]; covered=50/50.
+  B4_K36_published: exact=0.0807272288 ppm; estimate=0.0808328007; signed error=+0.0001055719; joint 95% CI=[0.06959628, 0.106468]; covered=50/50.
+  Paired all37 - B1_K36_published: cancel 8/50 sequences; exact difference=+0.01635274 ppm; joint CI=[-0.002449985, +0.03463106].
+  Paired all37 - B2_B3_K36_published: cancel 7/50 sequences; exact difference=+0.02486769 ppm; joint CI=[+0.00951237, +0.04208094].
+  Paired all37 - B4_K36_published: cancel 8/50 sequences; exact difference=+0.01758941 ppm; joint CI=[-0.001352629, +0.03569314].
+  Paired B1_K36_published - B2_B3_K36_published: cancel 43/50 sequences; exact difference=+0.008514947 ppm; joint CI=[+0.00719199, +0.01222024].
+  Paired B1_K36_published - B4_K36_published: cancel 41/50 sequences; exact difference=+0.001236669 ppm; joint CI=[-0.00802357, +0.01018301].
+  Paired B2_B3_K36_published - B4_K36_published: cancel 37/50 sequences; exact difference=-0.007278278 ppm; joint CI=[-0.01913642, +0.001883619].
+
+N=2048: max |Fhat-F|=0.0021376238; max marginal error=0.00018125701; all 148 F cells covered; max F CI width 0.02898696.
+  all37: exact=0.0983166367 ppm; estimate=0.0988436908; signed error=+0.0005270541; joint 95% CI=[0.09257777, 0.1076649]; covered=50/50.
+  B1_K36_published: exact=0.0819638981 ppm; estimate=0.0823563465; signed error=+0.0003924484; joint 95% CI=[0.07688327, 0.09086169]; covered=50/50.
+  B2_B3_K36_published: exact=0.0734489506 ppm; estimate=0.0738332492; signed error=+0.0003842986; joint 95% CI=[0.06894963, 0.08124069]; covered=50/50.
+  B4_K36_published: exact=0.0807272288 ppm; estimate=0.0811065549; signed error=+0.0003793261; joint 95% CI=[0.07567434, 0.08961157]; covered=50/50.
+  Paired all37 - B1_K36_published: cancel 8/50 sequences; exact difference=+0.01635274 ppm; joint CI=[+0.009192277, +0.02330546].
+  Paired all37 - B2_B3_K36_published: cancel 7/50 sequences; exact difference=+0.02486769 ppm; joint CI=[+0.01881328, +0.03123909].
+  Paired all37 - B4_K36_published: cancel 8/50 sequences; exact difference=+0.01758941 ppm; joint CI=[+0.0104424, +0.02451438].
+  Paired B1_K36_published - B2_B3_K36_published: cancel 43/50 sequences; exact difference=+0.008514947 ppm; joint CI=[+0.007834157, +0.009720483].
+  Paired B1_K36_published - B4_K36_published: cancel 41/50 sequences; exact difference=+0.001236669 ppm; joint CI=[-0.002276324, +0.004735372].
+  Paired B2_B3_K36_published - B4_K36_published: cancel 37/50 sequences; exact difference=-0.007278278 ppm; joint CI=[-0.01160548, -0.003490108].
+
+N=8192: max |Fhat-F|=0.0008451637; max marginal error=0.00043996345; all 148 F cells covered; max F CI width 0.01342437.
+  all37: exact=0.0983166367 ppm; estimate=0.0982376936; signed error=-7.894307e-05; joint 95% CI=[0.09476095, 0.1016416]; covered=50/50.
+  B1_K36_published: exact=0.0819638981 ppm; estimate=0.0818885245; signed error=-7.537355e-05; joint 95% CI=[0.07867479, 0.08513343]; covered=50/50.
+  B2_B3_K36_published: exact=0.0734489506 ppm; estimate=0.0733769312; signed error=-7.201942e-05; joint 95% CI=[0.07059499, 0.076206]; covered=50/50.
+  B4_K36_published: exact=0.0807272288 ppm; estimate=0.0806500128; signed error=-7.721603e-05; joint 95% CI=[0.07740857, 0.08389226]; covered=50/50.
+  Paired all37 - B1_K36_published: cancel 8/50 sequences; exact difference=+0.01635274 ppm; joint CI=[+0.01295151, +0.01964286].
+  Paired all37 - B2_B3_K36_published: cancel 7/50 sequences; exact difference=+0.02486769 ppm; joint CI=[+0.02187894, +0.02772266].
+  Paired all37 - B4_K36_published: cancel 8/50 sequences; exact difference=+0.01758941 ppm; joint CI=[+0.01419268, +0.02090908].
+  Paired B1_K36_published - B2_B3_K36_published: cancel 43/50 sequences; exact difference=+0.008514947 ppm; joint CI=[+0.008028922, +0.008978304].
+  Paired B1_K36_published - B4_K36_published: cancel 41/50 sequences; exact difference=+0.001236669 ppm; joint CI=[-0.0004150007, +0.002922387].
+  Paired B2_B3_K36_published - B4_K36_published: cancel 37/50 sequences; exact difference=-0.007278278 ppm; joint CI=[-0.009215687, -0.005284152].
+
+Checked 444 kernel-cell estimates and 600 event risk estimates; all observed exact values within joint intervals.
+Coverage is conditional on the fixed synthetic PHY, CTMC model, exact P, and iid conditional path draws; it does NOT cover model/PHY/traffic-estimation error.

@@ -1,0 +1,13 @@
+start,scenario_set,policy,excluded_channel,channels,nominal_ppm,worst_ppm,worst_p,worst_tau_ms,nominal_feasible,all_scenarios_feasible,objective_feasible,nominal_feasible_candidates,all_scenarios_feasible_candidates
+1000,core_9,nominal,-1,37,0.09831663669703741,0.19221460647198602,0.15,4.0,True,True,True,38,38
+1000,core_9,finite_robust,-1,37,0.09831663669703741,0.19221460647198602,0.15,4.0,True,True,True,38,38
+1000,extended_12,nominal,-1,37,0.09831663669703741,0.21965788619827284,0.15,8.0,True,True,True,38,38
+1000,extended_12,finite_robust,-1,37,0.09831663669703741,0.21965788619827284,0.15,8.0,True,True,True,38,38
+15567,core_9,nominal,-1,37,99.94504948425725,167.2970934401235,0.15,1.0,True,False,True,29,17
+15567,core_9,finite_robust,14,36,0.4096877659124266,0.8261990240544598,0.15,4.0,True,True,True,29,17
+15567,extended_12,nominal,-1,37,99.94504948425725,167.2970934401235,0.15,1.0,True,False,True,29,8
+15567,extended_12,finite_robust,14,36,0.4096877659124266,0.9503925459293914,0.15,8.0,True,True,True,29,8
+57344,core_9,nominal,1,36,0.024524013075357596,0.043482137246524166,0.15,4.0,True,True,True,15,15
+57344,core_9,finite_robust,1,36,0.024524013075357596,0.043482137246524166,0.15,4.0,True,True,True,15,15
+57344,extended_12,nominal,1,36,0.024524013075357596,0.04758064395547921,0.15,8.0,True,True,True,15,15
+57344,extended_12,finite_robust,1,36,0.024524013075357596,0.04758064395547921,0.15,8.0,True,True,True,15,15

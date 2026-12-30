@@ -1,0 +1,4 @@
+N,n_starts,exact_feasible,point_feasible,false_feasible,false_infeasible,cert_feasible,cert_infeasible,unresolved
+512,65536,56209,56288,80,1,54525,8519,2492
+2048,65536,56209,56202,0,7,55325,8716,1495
+8192,65536,56209,56227,18,0,55835,8732,969

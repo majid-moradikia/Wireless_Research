@@ -1,0 +1,39 @@
+Deterministic correlation investigation (expected deadline misses per million offered payloads)
+All inputs use exact external DATA F matrices; p=0.1; DATA=0.56 ms; subevent=1 ms; 4 opportunities.
+Pinned CSA #2: AA 0x8E89BED6; 50 events starting at 1000; maps fixed.
+Tau [ms] | map | exact ppm | IID ppm | gap ppm | upper gap ppm | exact/IID | bounds passed
+0.25 | all37 | 0.08943536803 | 0.08924616379 | 0.0001892042429 | 0.04576355868 | 1.00212 | 50/50
+0.25 | B3_K33_published | 0.004479165091 | 0.004472736965 | 6.428125664e-06 | 0.003727992734 | 1.001437 | 50/50
+0.25 | B4_K33_published | 0.06884093556 | 0.06880696039 | 3.397516962e-05 | 0.01996109016 | 1.000494 | 50/50
+2 | all37 | 0.0983166367 | 0.03728361265 | 0.06103302404 | 0.226499985 | 2.636993 | 50/50
+2 | B3_K33_published | 0.003833564224 | 0.001857852581 | 0.001975711643 | 0.03750272076 | 2.063438 | 50/50
+2 | B4_K33_published | 0.04368833947 | 0.03370033583 | 0.009988003634 | 0.1480407045 | 1.296377 | 50/50
+8 | all37 | 0.1459127118 | 0.03140037011 | 0.1145123417 | 0.267084744 | 4.646847 | 50/50
+8 | B3_K33_published | 0.005245657009 | 0.001565020806 | 0.003680636203 | 0.05144870065 | 3.351813 | 50/50
+8 | B4_K33_published | 0.04780263261 | 0.02926817293 | 0.01853445968 | 0.1905113211 | 1.633263 | 50/50
+
+Original and new same-multiset CSA #2 order examples (all37)
+Tau [ms] | pair | counter | hops | exact ppm | IID ppm | gap ppm | upper gap ppm
+0.25 | archived_same_lag | 22836 | 3 14 2 14 | 16199.36719 | 16156.58319 | 42.78399818 | 7336.107767
+0.25 | archived_same_lag | 41484 | 2 14 3 14 | 16199.36719 | 16156.58319 | 42.78399818 | 7965.762149
+    signed order contrast (second minus first): -3.46944695195e-12 ppm
+0.25 | new_different_lag | 17694 | 2 28 14 0 | 102.4902524 | 102.4856401 | 0.004612250342 | 46.8853073
+0.25 | new_different_lag | 52028 | 0 14 2 28 | 102.7374605 | 102.4856401 | 0.2518203362 | 46.53494442
+    signed order contrast (second minus first): 0.247208085834 ppm
+2 | archived_same_lag | 22836 | 3 14 2 14 | 15872.71834 | 4237.614639 | 11635.1037 | 23990.83942
+2 | archived_same_lag | 41484 | 2 14 3 14 | 15872.71834 | 4237.614639 | 11635.1037 | 24473.22704
+    signed order contrast (second minus first): -3.46944695195e-12 ppm
+    archived finite-bridge contrast: 40.23879122 ppm
+2 | new_different_lag | 17694 | 2 28 14 0 | 60.87314503 | 23.09807565 | 37.77506938 | 131.0006626
+2 | new_different_lag | 52028 | 0 14 2 28 | 85.37863604 | 23.09807565 | 62.28056039 | 130.7674886
+    signed order contrast (second minus first): 24.5054910098 ppm
+8 | archived_same_lag | 22836 | 3 14 2 14 | 24552.25078 | 3222.096443 | 21330.15434 | 25682.15034
+8 | archived_same_lag | 41484 | 2 14 3 14 | 24552.25078 | 3222.096443 | 21330.15434 | 25831.1816
+    signed order contrast (second minus first): 0 ppm
+8 | new_different_lag | 17694 | 2 28 14 0 | 116.5812317 | 17.11557938 | 99.46565232 | 136.49295
+8 | new_different_lag | 52028 | 0 14 2 28 | 129.8249294 | 17.11557938 | 112.7093501 | 136.4220129
+    signed order contrast (second minus first): 13.2436977403 ppm
+
+Full-phase audit: 65536 all37 CSA2 phases; 25694 multisets.
+Strongest distinct-channel order contrast: 24.50549101 ppm; min/max counters = (17694, 5550); selected representative counters = (17694, 52028).
+All event and example bounds, exact excursion reconstructions, and time-reversal checks passed.

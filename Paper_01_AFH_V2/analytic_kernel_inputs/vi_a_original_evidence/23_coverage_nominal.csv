@@ -1,0 +1,2 @@
+uid,cid,phase,tau_us,b2_pass,b2_none,b2_fixed36_pass,b3_pass,b3_none,b3_fixed36_pass,b3_only,b2_only,full_to_reduced,other_exclusion,b2_unavailable,reduced_to_full,b3_only_fixed36,b2_only_fixed36
+0,0x305F,0,2000,62640,0,65341,65458,78,65434,2818,0,2792,26,0,0,93,0

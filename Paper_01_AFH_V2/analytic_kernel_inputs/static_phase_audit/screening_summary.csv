@@ -1,0 +1,3 @@
+kernel,map_windows,independent_pass,Markov_pass,false_pass,false_reject,B2_false_pass,B2_unavailable_but_Markov_exists,B2_full_pass_Markov_fail,n_B2_B3_natural_different,full_map_Markov_pass,full_map_independent_pass,threshold_0,threshold_1,near_tie_0,near_tie_1
+bridge512,2490368,2259316,2158959,100357,0,2896,0,2792,3632,56288,59080,0,0,125,98
+exact,2490368,2258853,2158361,100492,0,2973,0,2869,3700,56209,59078,0,0,125,98

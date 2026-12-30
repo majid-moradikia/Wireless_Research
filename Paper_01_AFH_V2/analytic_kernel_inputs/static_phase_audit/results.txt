@@ -1,0 +1,31 @@
+Nominal static all-65,536 phase DATA audit, H50, original 38-map bank, p=.1 tau=2ms.
+2490368 map/event pairs, 132345 distinct ordered 4-hop sequences; bank order full then exclude36..0.
+B0 full always; B1 full or fixed marginal exclusion with IID screen; B2 IID risk; B3 Markov risk. No ACK objective/controller.
+
+bridge512: B1 excludes 1; full M/I passes 56288/59080; bank M/I passes 2158959/2259316, false pass=100357, false reject=0
+  natural B0: 37/36/none=65536/0/0, own/ref pass 56288/56288; false-pass 0, mean common M risk=67.04601584 ppm
+  natural B1: 37/36/none=59080/5240/1216, own/ref pass 64320/60974; false-pass 3346, mean common M risk=21.40440983 ppm
+  natural B2: 37/36/none=59080/6456/0, own/ref pass 65536/62640; false-pass 2896, mean common M risk=18.51243865 ppm
+  natural B3: 37/36/none=56288/9170/78, own/ref pass 65458/65458; false-pass 0, mean common M risk=10.76917847 ppm
+  fixed36 B1: 37/36/none=0/65536/0, own/ref pass 61691/58948; false-pass 2743, mean common M risk=48.00092856 ppm
+  fixed36 B2: 37/36/none=0/65536/0, own/ref pass 65536/65341; false-pass 195, mean common M risk=1.574447225 ppm
+  fixed36 B3: 37/36/none=0/65536/0, own/ref pass 65434/65434; false-pass 0, mean common M risk=1.279638834 ppm
+
+exact: B1 excludes 1; full M/I passes 56209/59078; bank M/I passes 2158361/2258853, false pass=100492, false reject=0
+  natural B0: 37/36/none=65536/0/0, own/ref pass 56209/56209; false-pass 0, mean common M risk=67.00822205 ppm
+  natural B1: 37/36/none=59078/5242/1216, own/ref pass 64320/60897; false-pass 3423, mean common M risk=21.35262473 ppm
+  natural B2: 37/36/none=59078/6458/0, own/ref pass 65536/62563; false-pass 2973, mean common M risk=18.47138921 ppm
+  natural B3: 37/36/none=56209/9249/78, own/ref pass 65458/65458; false-pass 0, mean common M risk=10.64166358 ppm
+  fixed36 B1: 37/36/none=0/65536/0, own/ref pass 61699/58952; false-pass 2747, mean common M risk=47.95246189 ppm
+  fixed36 B2: 37/36/none=0/65536/0, own/ref pass 65536/65341; false-pass 195, mean common M risk=1.567565017 ppm
+  fixed36 B3: 37/36/none=0/65536/0, own/ref pass 65434/65434; false-pass 0, mean common M risk=1.276734957 ppm
+
+Bridge archive counts match for all seven B0–B3 natural/fixed rows and seven bank screening fields.
+natural B0: bridge vs exact decisions differ 0 (0%); full→reduced 0, reduced→full 0, different K36 0; bridge-choice passes bridge/exact M=56288/56209.
+natural B1: bridge vs exact decisions differ 2 (0.0030518%); full→reduced 2, reduced→full 0, different K36 0; bridge-choice passes bridge/exact M=60974/60895.
+natural B2: bridge vs exact decisions differ 27 (0.041199%); full→reduced 2, reduced→full 0, different K36 25; bridge-choice passes bridge/exact M=62640/62561.
+natural B3: bridge vs exact decisions differ 113 (0.17242%); full→reduced 80, reduced→full 1, different K36 32; bridge-choice passes bridge/exact M=65458/65378.
+fixed36 B1: bridge vs exact decisions differ 0 (0%); full→reduced 0, reduced→full 0, different K36 0; bridge-choice passes bridge/exact M=58948/58952.
+fixed36 B2: bridge vs exact decisions differ 218 (0.33264%); full→reduced 0, reduced→full 0, different K36 218; bridge-choice passes bridge/exact M=65341/65341.
+fixed36 B3: bridge vs exact decisions differ 143 (0.2182%); full→reduced 0, reduced→full 0, different K36 143; bridge-choice passes bridge/exact M=65434/65434.
+Exact Markov full map pass=56209; exact B3 feasibility=65458; bridge B3 choice exact-pass=65378.

@@ -1,0 +1,272 @@
+{
+  "schema_version": "paper01-stage20-pilot-v1",
+  "scope": "Synthetic small static-map pilot only; parameters uncalibrated, no automatic full sweep.",
+  "units": {
+    "time": "microseconds",
+    "frequency": "MHz",
+    "power": "dBm unless watts stated",
+    "probability": "fraction"
+  },
+  "ble": {
+    "phy": "LE1M unencrypted one forward payload, abstracted response",
+    "channel_count": 37,
+    "iso_interval_us": 10000,
+    "transport_deadline_us": 4000,
+    "nse": 4,
+    "bn_forward": 1,
+    "bn_reverse": 0,
+    "ft": 1,
+    "subevent_spacing_us": 1000,
+    "data_bits": 560,
+    "ack_bits": 80,
+    "data_duration_us": 560,
+    "ifs_us": 150,
+    "ack_offset_us": 710,
+    "ack_duration_us": 80,
+    "mss_us": 150,
+    "response_recognition_alpha_given_invalid_data": 0.5,
+    "access_address_test_hex": "0x8E89BED6",
+    "counter_modulus": 65536,
+    "audio_reference": {
+      "codec": "LC3",
+      "sample_rate_hz": 16000,
+      "channels": 1,
+      "frame_duration_us": 10000,
+      "payload_bytes": 60,
+      "bitrate_bps": 48000
+    },
+    "audio_enabled": false
+  },
+  "link": {
+    "desired_data_ref_dbm": -83,
+    "desired_ack_ref_dbm": -83,
+    "second_path_relative_amplitude": 0.78,
+    "second_path_delay_ns": 70,
+    "second_path_phase_rad": 0.8,
+    "reference_frequency_mhz": 2440,
+    "thermal_temperature_kelvin": 290,
+    "rx_enbw_hz": 1000000,
+    "earbud_noise_figure_db": 8,
+    "phone_noise_figure_db": 8,
+    "spectral_coupling": "Reuse prior filter_coupling, normalized raised-cosine OFDM PSD and GFSK FIR; not calibrated.",
+    "wifi_psd_width_mhz": 20,
+    "wifi_psd_roll_mhz": 4,
+    "data_per_csv": "legacy/paper01/paper01_gfsk_per.csv",
+    "ack_per_csv": "legacy/paper01/paper01_gfsk_ack_per.csv",
+    "per_variant": "nominal",
+    "per_interpolation": "prior logit interpolation and constant endpoints; no extrapolated slope"
+  },
+  "traffic": {
+    "process": "exact stationary two-state CTMC exponential holds, independent external/local sources",
+    "external": {
+      "center_mhz": 2412,
+      "on_total_rx_power_earbud_dbm": -72,
+      "on_total_rx_power_phone_dbm": -72,
+      "busy_fraction": 0.1,
+      "correlation_time_us": 2000,
+      "mean_busy_duration_us_derived": 2222.222222222222,
+      "mean_idle_duration_us_derived": 20000
+    },
+    "collocated": {
+      "center_mhz": 2437,
+      "effective_peak_in_channel_leakage_phone_dbm": -90,
+      "leakage_normalization": "max coupling normalized to stated effective in-channel ON power, no extra TX/isolation",
+      "full_busy_desensitization_phone_db": 3,
+      "desensitization_model": "Average linear desired-power attenuation over actual ACK busy overlap.",
+      "busy_fraction": 0.1,
+      "correlation_time_us": 2000,
+      "mean_busy_duration_us_derived": 2222.222222222222,
+      "mean_idle_duration_us_derived": 20000
+    },
+    "same_external_interferer_state_both_receivers": true,
+    "separate_data_and_ack_overlap_windows": true,
+    "local_radiation_to_earbud_enabled": false
+  },
+  "physical_scenarios": [
+    {
+      "id": "quiet",
+      "external_enabled": false,
+      "collocated_enabled": false
+    },
+    {
+      "id": "external_only",
+      "external_enabled": true,
+      "collocated_enabled": false
+    },
+    {
+      "id": "local_only",
+      "external_enabled": false,
+      "collocated_enabled": true
+    },
+    {
+      "id": "combined",
+      "external_enabled": true,
+      "collocated_enabled": true
+    }
+  ],
+  "selection_design_sets": {
+    "primary": "Four singleton scenario design sets.",
+    "optional_robust_all_four": [
+      "quiet",
+      "external_only",
+      "local_only",
+      "combined"
+    ],
+    "optional_robust_enabled": false,
+    "stress_variant": {
+      "enabled": false,
+      "external_rx_power_offset_db": 3,
+      "local_peak_leakage_offset_db": 3,
+      "desired_data_and_ack_offset_db": -3,
+      "per_variant": "upper"
+    }
+  },
+  "kernel_calibration": {
+    "duration_per_interval_us": 1000,
+    "paths_per_enabled_source_per_positive_boundary_state_pair": 512,
+    "method": "Exact individual-source CTMC paths conditioned on 1 ms boundary states; pair independent source paths by index; exact endpoint transition weights; skip impossible pairs; distinct seeds.",
+    "seed_external": 2001,
+    "seed_collocated": 2002,
+    "stationary_prior": true,
+    "known_synthetic_parameters": true,
+    "notes": "No causal estimation claim. Preserve joint DATA and ACK overlap within each subevent, no held paths used in calibration.",
+    "sensitivity_seed_external": 2101,
+    "sensitivity_seed_collocated": 2102,
+    "sensitivity_scope": "Recompute kernel with independent conditional paths and rescore selected maps only; do not reselect or retune on the audit."
+  },
+  "finite_horizon": {
+    "primary_activation_counter": 1000,
+    "wraparound_test_activation_counter": 65520,
+    "horizon_events": 50,
+    "holding_duration_us": 500000,
+    "wraparound_test_scope": "selected-map audit only",
+    "all_counter_comparison_enabled": false
+  },
+  "optimizer": {
+    "epsilon_deadline_miss": 0.0001,
+    "candidate_channel_counts": [
+      37,
+      36,
+      35,
+      34,
+      33
+    ],
+    "exact_candidate_channel_counts": [
+      37,
+      36
+    ],
+    "optional_exact_k35_enabled": false,
+    "reduced_candidate_channel_counts": [
+      35,
+      34,
+      33
+    ],
+    "exclusion_shortlist_size": 12,
+    "shortlist_ranking": "descending max stationary marginal DATA PER over design set; ties descending marginal ACK PER then channel index; common shortlist across policies; preserve mandatory/current exclusions",
+    "policy_b0": "all37",
+    "policy_b1": "one marginal-PER map per K; optional max count using independent estimate",
+    "policy_b2": "independent-subevent risk-only",
+    "policy_b3": "Markov risk-only",
+    "policy_b4": "Markov max feasible K then min expected duplicate tx; tie lower risk then lexicographic enabled channels",
+    "policy_b5": "dynamic finite-horizon controller deferred",
+    "compare_fixed_k_winners_even_if_infeasible": true,
+    "no_feasible_return_status": "NO_FEASIBLE_CANDIDATE_FOUND",
+    "do_not_claim_global_infeasibility_for_reduced_search": true,
+    "candidate_bank_addition": "Include each B1 marginal-PER fixed-K map in the shared bank if absent; deduplicate and log actual bank size.",
+    "tie_break": "Full-precision score, then ascending sorted enabled-channel tuple; reliability feasibility evaluated at full precision."
+  },
+  "replay": {
+    "matched_horizon_repetitions": 128,
+    "matched_horizon_events_per_repetition": 50,
+    "matched_horizon_reset_counter": 1000,
+    "matched_replay_seed": 3001,
+    "static_chronological_sessions": 3,
+    "static_session_duration_us": 60000000,
+    "static_session_seeds": [
+      3101,
+      3102,
+      3103
+    ],
+    "static_counter_starts": [
+      1000,
+      21845,
+      65520
+    ],
+    "packet_outcome_seed": 4001,
+    "selection_locked_before_replay": true,
+    "use_same_realized_environment_and_packet_uniforms_per_paired_method": true,
+    "common_data_ack_uniforms_are_independent_streams": true,
+    "exact_conditional_risk_and_duplicate_means_primary": true,
+    "sampled_outcomes_diagnostic_only": true,
+    "replay_maps": "Dedup fixed-K/selected winners for matched-H replay; chronological replay only constrained winners plus all37. Detailed logs first 50 events of selected chronological sessions."
+  },
+  "runtime": {
+    "vectorize_hops_and_kernel_scoring": true,
+    "require_phase_runtime_and_candidate_counts": true,
+    "optional_exact_k35_requires_explicit_review": true,
+    "absolute_walltime_budget_minutes": 30,
+    "on_budget_exhaustion": "Save partial validated results with explicit incomplete phase list; never silently change model or candidate scope."
+  },
+  "deferred": {
+    "dynamic_horizon_sweep_us": [
+      100000,
+      500000,
+      1000000,
+      2000000
+    ],
+    "observation_window_sweep_us": [
+      500000,
+      1000000,
+      2000000,
+      5000000
+    ],
+    "external_centers_mhz": [
+      2412,
+      2437,
+      2462
+    ],
+    "occupancy_sweep": [
+      0.1,
+      0.3,
+      0.6
+    ],
+    "correlation_time_sweep_us": [
+      100,
+      1000,
+      4000,
+      10000
+    ],
+    "desired_link_offset_db": [
+      -6,
+      0,
+      6
+    ],
+    "external_power_offset_db": [
+      -6,
+      0,
+      6
+    ],
+    "local_peak_in_channel_dbm": [
+      -100,
+      -90,
+      -80
+    ],
+    "desensitization_db": [
+      0,
+      3,
+      6
+    ],
+    "additional_diagnostics": [
+      "alpha 0/1",
+      "same-utilization periodic/clustered activity",
+      "known-rate vs causal observation",
+      "bounded vs exact smaller K",
+      "all-counter scoring",
+      "adaptive recovery/dwell/hysteresis",
+      "separate NIST replays",
+      "real LC3 audio",
+      "30x 10s observation + 60s replay"
+    ],
+    "prohibition": "No full Cartesian sweep, hardware, calibration claim, radio transmission, or joint scheduling."
+  }
+}

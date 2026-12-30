@@ -1,0 +1,41 @@
+Continuous CTMC box dominance, external DATA only; ppm expected misses per million payloads.
+Box p=[0.05,0.15], tau=[1,4] ms. All37 and all 37 single exclusions, fixed 50-event horizons.
+Pathwise domination in each tau interval [a,b]: OFF->ON lambda*=p_hi/a, ON->OFF mu*=(1-p_hi)/b.
+Equivalent dominating p*=lambda/(lambda+mu), tau*=1/(lambda+mu) (may lie outside the box).
+Grid lower = maximum of original nine in-box scenarios; refined lower includes p_hi at partition edges.
+Certified feasible iff continuous upper <=100 ppm; certified infeasible iff lower >100 ppm; otherwise unresolved.
+
+1 tau cells
+  start 15567: certified feasible/infeasible/unresolved=1/21/16; choice exclude 14, bracket [0.826199024, 2.42278592] ppm, K max proven=True, same-K minimax proven=True.
+    exclude -1: original grid lower=167.297093, refined lower=167.297093, continuous upper=381.878993 ppm, max cell [1,4], p*=0.4137931,tau*=2.758621 ms.
+    exclude 14: original grid lower=0.826199024, refined lower=0.826199024, continuous upper=2.42278592 ppm, max cell [1,4], p*=0.4137931,tau*=2.758621 ms.
+  start 57344: certified feasible/infeasible/unresolved=15/23/0; choice exclude 1, bracket [0.0434821372, 0.124729087] ppm, K max proven=True, same-K minimax proven=False.
+    exclude -1: original grid lower=280.130172, refined lower=280.130172, continuous upper=820.984116 ppm, max cell [1,4], p*=0.4137931,tau*=2.758621 ms.
+    exclude 1: original grid lower=0.0434821372, refined lower=0.0434821372, continuous upper=0.124729087 ppm, max cell [1,4], p*=0.4137931,tau*=2.758621 ms.
+  start 1000: certified feasible/infeasible/unresolved=38/0/0; choice exclude -1, bracket [0.192214606, 0.554913424] ppm, K max proven=True, same-K minimax proven=True.
+    exclude -1: original grid lower=0.192214606, refined lower=0.192214606, continuous upper=0.554913424 ppm, max cell [1,4], p*=0.4137931,tau*=2.758621 ms.
+    exclude 2: original grid lower=0.141280246, refined lower=0.141280246, continuous upper=0.409636586 ppm, max cell [1,4], p*=0.4137931,tau*=2.758621 ms.
+
+4 tau cells
+  start 15567: certified feasible/infeasible/unresolved=8/21/9; choice exclude 14, bracket [0.826199024, 1.05890256] ppm, K max proven=True, same-K minimax proven=True.
+    exclude -1: original grid lower=167.297093, refined lower=167.297093, continuous upper=237.764854 ppm, max cell [1,1.75], p*=0.2359551,tau*=1.573034 ms.
+    exclude 14: original grid lower=0.826199024, refined lower=0.826199024, continuous upper=1.05890256 ppm, max cell [1,1.75], p*=0.2359551,tau*=1.573034 ms.
+  start 57344: certified feasible/infeasible/unresolved=15/23/0; choice exclude 1, bracket [0.0434821372, 0.061014813] ppm, K max proven=True, same-K minimax proven=False.
+    exclude -1: original grid lower=280.130172, refined lower=280.130172, continuous upper=343.542944 ppm, max cell [1,1.75], p*=0.2359551,tau*=1.573034 ms.
+    exclude 1: original grid lower=0.0434821372, refined lower=0.0434821372, continuous upper=0.061014813 ppm, max cell [1,1.75], p*=0.2359551,tau*=1.573034 ms.
+  start 1000: certified feasible/infeasible/unresolved=38/0/0; choice exclude -1, bracket [0.192214606, 0.246314864] ppm, K max proven=True, same-K minimax proven=True.
+    exclude -1: original grid lower=0.192214606, refined lower=0.192214606, continuous upper=0.246314864 ppm, max cell [1,1.75], p*=0.2359551,tau*=1.573034 ms.
+    exclude 2: original grid lower=0.141280246, refined lower=0.141280246, continuous upper=0.185443055 ppm, max cell [1,1.75], p*=0.2359551,tau*=1.573034 ms.
+
+16 tau cells
+  start 15567: certified feasible/infeasible/unresolved=16/21/1; choice exclude 14, bracket [0.826199024, 0.861454656] ppm, K max proven=True, same-K minimax proven=True.
+    exclude -1: original grid lower=167.297093, refined lower=167.297093, continuous upper=186.484307 ppm, max cell [1,1.1875], p*=0.1732523,tau*=1.155015 ms.
+    exclude 14: original grid lower=0.826199024, refined lower=0.826199024, continuous upper=0.861454656 ppm, max cell [3.8125,4], p*=0.1562246,tau*=3.970708 ms.
+  start 57344: certified feasible/infeasible/unresolved=15/23/0; choice exclude 1, bracket [0.0434821372, 0.045315139] ppm, K max proven=True, same-K minimax proven=False.
+    exclude -1: original grid lower=280.130172, refined lower=280.130172, continuous upper=292.07962 ppm, max cell [3.8125,4], p*=0.1562246,tau*=3.970708 ms.
+    exclude 1: original grid lower=0.0434821372, refined lower=0.0434821372, continuous upper=0.045315139 ppm, max cell [3.8125,4], p*=0.1562246,tau*=3.970708 ms.
+  start 1000: certified feasible/infeasible/unresolved=38/0/0; choice exclude -1, bracket [0.192214606, 0.200269709] ppm, K max proven=True, same-K minimax proven=True.
+    exclude -1: original grid lower=0.192214606, refined lower=0.192214606, continuous upper=0.200269709 ppm, max cell [3.8125,4], p*=0.1562246,tau*=3.970708 ms.
+    exclude 2: original grid lower=0.141280246, refined lower=0.141280246, continuous upper=0.14727193 ppm, max cell [3.8125,4], p*=0.1562246,tau*=3.970708 ms.
+
+All brackets contain their grid evaluations, and nested partitions tighten all 114 map/start brackets.

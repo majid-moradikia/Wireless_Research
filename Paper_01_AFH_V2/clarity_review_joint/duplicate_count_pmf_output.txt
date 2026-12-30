@@ -1,0 +1,8 @@
+edge [0.0] [1.0] 0.0 pmf [1.] mean 0.0 variance 0.0
+edge [0.0, 1.0, 1.0, 1.0] [1.0, 1.0, 1.0, 1.0] 0.0 pmf [0. 0. 0. 1.] mean 3.0 variance 0.0
+edge [0.0, 1.0, 1.0, 1.0] [1.0, 0.0, 0.0, 0.0] 1.0 pmf [0. 1. 0. 0.] mean 1.0 variance 0.0
+edge [0.0, 0.0, 0.0, 0.0] [0.0, 0.0, 0.0, 0.0] 1.0 pmf [1. 0. 0. 0.] mean 0.0 variance 0.0
+edge [1.0, 1.0, 1.0, 1.0] [1.0, 1.0, 1.0, 1.0] 0.0 pmf [1. 0. 0. 0.] mean 0.0 variance 0.0
+edge [0.0, 0.0, 0.0, 0.0] [1.0, 1.0, 1.0, 1.0] 1.0 pmf [0. 0. 0. 1.] mean 3.0 variance 0.0
+PASS random conditional paths 650 deterministic edges 6 mixed paths 100 max numerical error 3.552713678800501e-15
+Mixture variance 0.9912718854676735 mean conditional variance 0.7732610104542623 between-path variance 0.21801087501341138

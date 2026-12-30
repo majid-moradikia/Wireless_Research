@@ -1,0 +1,5 @@
+ILLUSTRATIVE UNCERTAINTY BOX, not estimated p=[0.09,0.11], tau=[1.8,2.2]
+start 57344 K 37 nominal 133.64456207983903 grid lower 156.79118138101688 certified upper 4 cells 163.88561555940913 single domination upper 189.6304379723506
+start 57344 K 36 nominal 0.024524013075357322 grid lower 0.027784726697484566 certified upper 4 cells 0.029001861338197443 single domination upper 0.03339526045309122
+start 15567 K 37 nominal 99.9450494842568 grid lower 111.41453800939988 certified upper 4 cells 115.96161766520395 single domination upper 129.25932819382174
+PASS

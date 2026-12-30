@@ -1,0 +1,138 @@
+\subsection{Risk Estimation and Channel-Map Feasibility}
+\label{sec:via-risk-feasibility}
+We consider the nominal configuration with both Wi-Fi sources active and a
+50-event prediction horizon ($H=50$, 500~ms). As defined in the system model,
+the local Wi-Fi source affects ACK reception, not DATA decoding.
+The reliability constraint is
+$\epsilon=10^{-4}$, equivalent to 100 expected deadline misses per million
+offered payloads (ppm). In the following, deterministic scores are obtained
+by numerical integration of the DATA failure-transition matrices; held
+replay denotes evaluation on independent synthetic interference histories,
+not observed hardware losses.
+
+\emph{Accuracy of risk estimation:}
+Across the 37 channels, the deterministic DATA kernels were checked against
+500,000 independently simulated CTMC paths per initial state for
+$\tau_X\in\{0.25,2,8\}$~ms at $p_X=0.1$. The maximum absolute entry
+discrepancies at these three persistence values were $5.90\times10^{-4}$, $1.63\times10^{-3}$, and
+$2.64\times10^{-4}$, respectively, with maximum standardized discrepancies of 1.66, 2.50, and 1.74
+empirical Monte Carlo standard errors. To assess deadline-risk prediction, we evaluate
+147 distinct fixed map--activation-counter pairs against their archived
+held-replay means, each based on 128 fresh interference histories.
+These means average conditional miss probabilities rather than realized
+packet-loss counts. Fig.~\ref{fig:via-estimation}(a)--(b) shows that
+accounting for temporal dependence lowers mean absolute prediction
+error from 6.52 to 2.51~ppm (61.5\%). This agrees with the original
+512-bridge results (6.54 and 2.52~ppm); deterministic integration changes
+neither estimator's threshold classifications on these 147 pairs.
+The effect of hop order is illustrated by the full-map events at
+counters 17,694 and 52,028, with channel sequences $(2,28,14,0)$ and
+$(0,14,2,28)$, respectively. The same channel multiset yields identical
+independent-error risks (23.10~ppm), whereas the ordered Markov risks
+are 60.87 and 85.38~ppm at the nominal persistence. The two Wi-Fi-exposed
+channels (0 and 2) are separated by three versus two subevent intervals.
+Thus the placement of vulnerable channels within the sequence matters.
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=\textwidth]{figures/Fig_VIA_Estimation.pdf}
+\caption{Nominal deadline-risk estimation for $H=50$. (a) Independent-error
+and (b) ordered Markov predictions computed with deterministic DATA kernels
+versus the same 147 archived held-replay means (128 histories per pair).
+Dashed lines denote equality. (c) Full-map risk at the
+post-selected near-threshold counter 15,567; points denote the finite-bridge estimates and
+bars denote model-conditional 95\% Hoeffding-based bounds simultaneous
+across the three sample sizes and DATA-kernel entries, propagated from the
+kernel, with $N$ accepted paths per endpoint stratum. The deterministic
+risk is 99.945~ppm and the limit is 100~ppm.}
+\label{fig:via-estimation}\label{fig:viValidation}
+\end{figure*}
+
+\emph{Feasibility across activation counters:}
+We enumerate all 65,536 circular starting counters and evaluate the
+original full-map and single-exclusion candidate family. Table~\ref{tab:via-feas}
+reports the fraction of starts at which each policy's selected map
+satisfies the common Markov criterion (unavailable maps count as
+infeasible). Each column uses its corresponding calibration for both policy selection
+and common Markov assessment; the deterministic column therefore
+reflects reselection, not merely rescoring of the original maps. With deterministic kernels, B3
+retains all 37 channels at 56,209 starts, excludes one at 9,249, and
+finds no feasible candidate at 78. Its coverage remains 99.88\%,
+although 113 selections differ from the bridge-based decisions: 80
+switch from the full map to a reduced map, one switches in the reverse
+direction, and 32 change the excluded channel. Scoring the original
+B3 selections without reselection gives 65,378/65,536 passing starts
+under the deterministic criterion. With both B2 and B3 forced to
+$K=36$, the corresponding mean Markov risks across all starts are
+1.568 and 1.277~ppm. These are model-based feasibility comparisons
+over overlapping horizons, not independent trials or observed
+delivery rates.
+
+\begin{table}[!t]
+\centering
+\caption{Feasibility over all 65,536 activation counters ($H=50$).}
+\label{tab:via-feas}
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{lrr}
+\hline
+Policy & 512-bridge & Deterministic \\
+\hline
+B0 & 56,288 (85.89\%) & 56,209 (85.77\%) \\
+B1 & 60,974 (93.04\%) & 60,897 (92.92\%) \\
+B2 & 62,640 (95.58\%) & 62,563 (95.46\%) \\
+B3 & 65,458 (99.88\%) & 65,458 (99.88\%) \\
+\hline
+\end{tabular}
+\end{table}
+
+\emph{Finite calibration and Wi-Fi uncertainty:}
+Fig.~\ref{fig:via-estimation}(c) illustrates why a point estimate alone
+is insufficient close to the constraint. At the deliberately selected counter 15,567, estimates from 512, 2,048
+and 8,192 bridges per endpoint stratum are 99.37, 100.10 and 99.57~ppm,
+respectively, but all three simultaneous confidence bands straddle
+100~ppm. This example is unresolved under the finite-bridge certificate. Parameter uncertainty is distinct
+from sampling uncertainty. For an illustrative external-Wi-Fi parameter
+box $p_X\in[0.05,0.15]$, $\tau_X\in[1,4]$~ms, 3,005 of the 56,209
+nominally feasible full-map starts fail at least one of nine in-box
+scenarios. At counter 15,567, the continuous-box worst-case risk lies
+between 167.30 and 186.48~ppm for the full map, but between 0.826 and
+0.862~ppm after excluding channel 14 (16 persistence intervals).
+The full map is therefore robustly infeasible and the 36-channel map
+is certified feasible within this illustrative box.
+
+\emph{Effect on delivery risk:}
+In the original held-replay experiment at 32 equally spaced starting
+counters, B0, B2 and B3 yield mean risks of 32.85, 21.55 and 17.55~ppm,
+respectively; B2 and B3 select the same map at 31 counters.
+Fig.~\ref{fig:via-remap} explains the remaining case, at activation
+counter 57,344. The deterministic independent-error prediction
+(34.54~ppm) favors retaining the full map, whereas the Markov
+prediction (133.64~ppm) exceeds the target. The Markov policy excludes
+channel 1, which is not itself visited in event 57,372, but this changes
+the CSA\#2 remapping of two visits from channel 29 (deep fade) to
+channel 28; their stationary DATA error probabilities are 35.91\% and
+0.28\%, respectively. The resulting deterministic 50-event risk is 0.0245~ppm.
+For the unchanged original map choices, held replay estimates
+128.17 and 0.0253~ppm, with a paired reduction of 128.14~ppm
+(95\% interval: [32.55,223.73]~ppm).
+The full-map replay interval itself straddles the target.
+Among 24 deliberately selected original B2/B3 disagreement starts
+(512 held histories per start), B3 satisfies the target according
+to all 24 replay intervals, whereas B2 fails at eight and is
+inconclusive at 16. These targeted cases support the mechanism,
+not its prevalence. When both policies are restricted to 36 channels,
+the 32-start held-replay means are 1.62 and 1.48~ppm, respectively.
+Taken together, the principal benefit is recognizing when the
+full map should be retained and when remapping is needed.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{figures/Fig_VIA_Remap.pdf}
+\caption{Channel-map effect at activation counter 57,344.
+(a) Example planned four-hop sequence at event 57,372 for the
+full map and the map excluding channel 1. (b) Deterministic
+independent-error and Markov scores and original held-replay means
+(pointwise 95\% intervals, 128 histories per map) over the
+whole 50-event horizon, not just the displayed event.}
+\label{fig:via-remap}\label{fig:channelmap}
+\end{figure}

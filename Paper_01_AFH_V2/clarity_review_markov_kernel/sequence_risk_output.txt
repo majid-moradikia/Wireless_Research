@@ -1,0 +1,4 @@
+tau=0.25 ms deterministic r=1.61085406e-05, MC=2.06071669e-05, se=3.426e-06, z=1.313, independent=6.20677916e-06, ratio=2.595
+tau=2 ms deterministic r=0.0157293619, MC=0.0158368851, se=0.0001515, z=0.710, independent=5.20346276e-05, ratio=302.3
+tau=8 ms deterministic r=0.0443706659, MC=0.0443171752, se=0.0002533, z=0.211, independent=6.65288715e-05, ratio=666.9
+PASS

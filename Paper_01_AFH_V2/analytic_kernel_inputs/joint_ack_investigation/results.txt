@@ -1,0 +1,67 @@
+Joint bridge-calibration ACK/decomposition investigation; exact sampled-kernel recursion.
+Original 512 conditional paths/group, external seed2001, local seed2002; joint RF=[00,01,10,11], stationary.
+Same external DATA potential path across every ACK/alpha scenario; stress local leakage +6dB, desense=6dB.
+R_D and R_end are ppm; DUP and first-missed-ACK mass are per offered payload unless labeled ppm.
+external_only archived per_data marginal max abs deviation 2.442e-15
+external_only archived per_ack marginal max abs deviation 1.443e-15
+archive parity external_only/all37: R_D diff=-1.07e-21, DUP diff=-1.47e-17
+archive parity external_only/K36_exclude1: R_D diff=-8.21e-22, DUP diff=-1.39e-17
+archive parity external_only/K36_exclude2: R_D diff=-7.94e-22, DUP diff=-1.21e-17
+archive parity external_only/K36_exclude36: R_D diff=-8.21e-22, DUP diff=9.54e-18
+combined_nominal archived per_data marginal max abs deviation 2.442e-15
+combined_nominal archived per_ack marginal max abs deviation 1.332e-15
+archive parity combined_nominal/all37: R_D diff=-1.07e-21, DUP diff=5.55e-17
+archive parity combined_nominal/K36_exclude1: R_D diff=-8.21e-22, DUP diff=7.63e-17
+archive parity combined_nominal/K36_exclude2: R_D diff=-7.94e-22, DUP diff=6.94e-17
+archive parity combined_nominal/K36_exclude36: R_D diff=-8.21e-22, DUP diff=0
+
+Representative all37 and exclude1 results:
+start1000 all37 ideal_ACK alpha=0.5 eta=0: R_D=0.09863268 ppm, R_end=0 ppm, DUP=0, first ACK miss=0, dDUP/dalpha=0, dDUP/deta=1.0619935
+start1000 all37 external_only alpha=0 eta=0: R_D=0.09863268 ppm, R_end=0.10879146 ppm, DUP=0.007945961, first ACK miss=0.0073732741, dDUP/dalpha=-0.00035009332, dDUP/deta=1.1326508
+start1000 all37 external_only alpha=0.5 eta=0: R_D=0.09863268 ppm, R_end=0.074643896 ppm, DUP=0.0077741614, first ACK miss=0.0073732741, dDUP/dalpha=-0.00033710517, dDUP/deta=1.095662
+start1000 all37 external_only alpha=1 eta=0: R_D=0.09863268 ppm, R_end=0.051541053 ppm, DUP=0.0076088558, first ACK miss=0.0073732741, dDUP/dalpha=-0.00032411702, dDUP/deta=1.059246
+start1000 all37 combined_nominal alpha=0 eta=0: R_D=0.09863268 ppm, R_end=952.26512 ppm, DUP=0.052461041, first ACK miss=0.042098388, dDUP/dalpha=-0.0027494273, dDUP/deta=1.1563019
+start1000 all37 combined_nominal alpha=0.5 eta=0: R_D=0.09863268 ppm, R_end=907.99572 ppm, DUP=0.051098206, first ACK miss=0.042098388, dDUP/dalpha=-0.0027019137, dDUP/deta=1.1221701
+start1000 all37 combined_nominal alpha=1 eta=0: R_D=0.09863268 ppm, R_end=865.53519 ppm, DUP=0.049759128, first ACK miss=0.042098388, dDUP/dalpha=-0.0026544001, dDUP/deta=1.0884931
+start1000 all37 combined_nominal alpha=0.5 eta=0.1: R_D=0.09863268 ppm, R_end=3235.2551 ppm, DUP=0.17391715, first ACK miss=0.13788854, dDUP/dalpha=-0.0094138224, dDUP/deta=1.340863
+start1000 all37 combined_local_stress alpha=0.5 eta=0: R_D=0.09863268 ppm, R_end=1479.8297 ppm, DUP=0.060215528, first ACK miss=0.047181035, dDUP/dalpha=-0.0023459562, dDUP/deta=1.1269314
+start1000 K36_exclude1 ideal_ACK alpha=0.5 eta=0: R_D=0.082020019 ppm, R_end=0 ppm, DUP=0, first ACK miss=0, dDUP/dalpha=0, dDUP/deta=1.0412533
+start1000 K36_exclude1 external_only alpha=0 eta=0: R_D=0.082020019 ppm, R_end=0.086318308 ppm, DUP=0.0079583547, first ACK miss=0.007511769, dDUP/dalpha=-0.00025645201, dDUP/deta=1.0916726
+start1000 K36_exclude1 external_only alpha=0.5 eta=0: R_D=0.082020019 ppm, R_end=0.052913328 ppm, DUP=0.0078320296, first ACK miss=0.007511769, dDUP/dalpha=-0.00024884863, dDUP/deta=1.0640998
+start1000 K36_exclude1 external_only alpha=1 eta=0: R_D=0.082020019 ppm, R_end=0.032819941 ppm, DUP=0.0077095061, first ACK miss=0.007511769, dDUP/dalpha=-0.00024124525, dDUP/deta=1.0367741
+start1000 K36_exclude1 combined_nominal alpha=0 eta=0: R_D=0.082020019 ppm, R_end=486.70646 ppm, DUP=0.049268231, first ACK miss=0.042751487, dDUP/dalpha=-0.001933453, dDUP/deta=1.1248718
+start1000 K36_exclude1 combined_nominal alpha=0.5 eta=0: R_D=0.082020019 ppm, R_end=403.79358 ppm, DUP=0.04830437, first ACK miss=0.042751487, dDUP/dalpha=-0.0019219912, dDUP/deta=1.0990157
+start1000 K36_exclude1 combined_nominal alpha=1 eta=0: R_D=0.082020019 ppm, R_end=331.61242 ppm, DUP=0.04734624, first ACK miss=0.042751487, dDUP/dalpha=-0.0019105293, dDUP/deta=1.0733784
+start1000 K36_exclude1 combined_nominal alpha=0.5 eta=0.1: R_D=0.082020019 ppm, R_end=2343.7108 ppm, DUP=0.16922322, first ACK miss=0.13847633, dDUP/dalpha=-0.0072511779, dDUP/deta=1.3262704
+start1000 K36_exclude1 combined_local_stress alpha=0.5 eta=0: R_D=0.082020019 ppm, R_end=603.5009 ppm, DUP=0.056393889, first ACK miss=0.047509581, dDUP/dalpha=-0.0015232896, dDUP/deta=1.1080479
+start57344 all37 ideal_ACK alpha=0.5 eta=0: R_D=134.0718 ppm, R_end=0 ppm, DUP=0, first ACK miss=0, dDUP/dalpha=0, dDUP/deta=1.0745977
+start57344 all37 external_only alpha=0 eta=0: R_D=134.0718 ppm, R_end=56.239203 ppm, DUP=0.0063632661, first ACK miss=0.0057919832, dDUP/dalpha=-0.00039536835, dDUP/deta=1.156782
+start57344 all37 external_only alpha=0.5 eta=0: R_D=134.0718 ppm, R_end=31.338009 ppm, DUP=0.0061685829, first ACK miss=0.0057919832, dDUP/dalpha=-0.00038336441, dDUP/deta=1.1174607
+start57344 all37 external_only alpha=1 eta=0: R_D=134.0718 ppm, R_end=17.565028 ppm, DUP=0.0059799017, first ACK miss=0.0057919832, dDUP/dalpha=-0.00037136047, dDUP/deta=1.0784795
+start57344 all37 combined_nominal alpha=0 eta=0: R_D=134.0718 ppm, R_end=1076.4204 ppm, DUP=0.044809541, first ACK miss=0.035846998, dDUP/dalpha=-0.0019004299, dDUP/deta=1.1825343
+start57344 all37 combined_nominal alpha=0.5 eta=0: R_D=134.0718 ppm, R_end=1012.7489 ppm, DUP=0.043862638, first ACK miss=0.035846998, dDUP/dalpha=-0.0018871836, dDUP/deta=1.145624
+start57344 all37 combined_nominal alpha=1 eta=0: R_D=134.0718 ppm, R_end=962.43143 ppm, DUP=0.042922358, first ACK miss=0.035846998, dDUP/dalpha=-0.0018739372, dDUP/deta=1.1090264
+start57344 all37 combined_nominal alpha=0.5 eta=0.1: R_D=134.0718 ppm, R_end=2902.1639 ppm, DUP=0.16932781, first ACK miss=0.13224889, dDUP/dalpha=-0.0093527424, dDUP/deta=1.3708918
+start57344 all37 combined_local_stress alpha=0.5 eta=0: R_D=134.0718 ppm, R_end=1308.2065 ppm, DUP=0.052120196, first ACK miss=0.039755002, dDUP/dalpha=-0.0018837577, dDUP/deta=1.1521003
+start57344 K36_exclude1 ideal_ACK alpha=0.5 eta=0: R_D=0.024467876 ppm, R_end=0 ppm, DUP=0, first ACK miss=0, dDUP/dalpha=0, dDUP/deta=1.0854164
+start57344 K36_exclude1 external_only alpha=0 eta=0: R_D=0.024467876 ppm, R_end=0.032320985 ppm, DUP=0.0062337779, first ACK miss=0.0057702964, dDUP/dalpha=-0.00030628654, dDUP/deta=1.186359
+start57344 K36_exclude1 external_only alpha=0.5 eta=0: R_D=0.024467876 ppm, R_end=0.024494416 ppm, DUP=0.0060807921, first ACK miss=0.0057702964, dDUP/dalpha=-0.0003056565, dDUP/deta=1.1252144
+start57344 K36_exclude1 external_only alpha=1 eta=0: R_D=0.024467876 ppm, R_end=0.018809174 ppm, DUP=0.0059281214, first ACK miss=0.0057702964, dDUP/dalpha=-0.00030502646, dDUP/deta=1.0674373
+start57344 K36_exclude1 combined_nominal alpha=0 eta=0: R_D=0.024467876 ppm, R_end=256.95151 ppm, DUP=0.042982437, first ACK miss=0.035872479, dDUP/dalpha=-0.0020369755, dDUP/deta=1.2157638
+start57344 K36_exclude1 combined_nominal alpha=0.5 eta=0: R_D=0.024467876 ppm, R_end=221.56473 ppm, DUP=0.041964532, first ACK miss=0.035872479, dDUP/dalpha=-0.0020346452, dDUP/deta=1.1586531
+start57344 K36_exclude1 combined_nominal alpha=1 eta=0: R_D=0.024467876 ppm, R_end=187.96486 ppm, DUP=0.040947792, first ACK miss=0.035872479, dDUP/dalpha=-0.0020323149, dDUP/deta=1.1045025
+start57344 K36_exclude1 combined_nominal alpha=0.5 eta=0.1: R_D=0.024467876 ppm, R_end=1786.3716 ppm, DUP=0.16886124, first ACK miss=0.13228523, dDUP/dalpha=-0.013184702, dDUP/deta=1.3862309
+start57344 K36_exclude1 combined_local_stress alpha=0.5 eta=0: R_D=0.024467876 ppm, R_end=301.00818 ppm, DUP=0.049526077, first ACK miss=0.03980444, dDUP/dalpha=-0.0018770773, dDUP/deta=1.1648393
+
+Duplicate-count tails and horizon-mixture variance, nominal all37 at start1000:
+ideal_ACK alpha=0.5 eta=0 tails >=1,>=2,>=3: 0, 0, 0; mean=0; variance=0
+external_only alpha=0 eta=0 tails >=1,>=2,>=3: 0.00737323149, 0.000511047975, 6.16815562e-05; mean=0.00794596102; variance=0.0091516449
+external_only alpha=0.5 eta=0 tails >=1,>=2,>=3: 0.00737323149, 0.000369847749, 3.10821601e-05; mean=0.0077741614; variance=0.00857774795
+external_only alpha=1 eta=0 tails >=1,>=2,>=3: 0.00737323149, 0.000228647522, 6.97683791e-06; mean=0.00760885585; variance=0.00803616356
+combined_nominal alpha=0 eta=0 tails >=1,>=2,>=3: 0.0420597037, 0.00851910453, 0.0018822332; mean=0.0524610414; variance=0.0742760224
+combined_nominal alpha=0.5 eta=0 tails >=1,>=2,>=3: 0.0420597037, 0.00739100846, 0.00164749402; mean=0.0510982062; variance=0.0698591725
+combined_nominal alpha=1 eta=0 tails >=1,>=2,>=3: 0.0420597037, 0.00626291239, 0.00143651164; mean=0.0497591277; variance=0.0655550283
+combined_nominal alpha=0.5 eta=0.1 tails >=1,>=2,>=3: 0.137804687, 0.030406717, 0.0057057454; mean=0.17391715; variance=0.22730639
+combined_local_stress alpha=0.5 eta=0 tails >=1,>=2,>=3: 0.0471382389, 0.0103842955, 0.00269299344; mean=0.0602155278; variance=0.0881301827
+
+Archived original nominal marginals and 8 fixed-map risk/duplicate pairs matched; reduced/full, cohort identities, duplicate PMF, monotonicities and derivative finite differences passed.

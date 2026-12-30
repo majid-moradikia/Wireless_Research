@@ -1,0 +1,13 @@
+independent_risk MAE ppm mean, median,max 6.535179239 0.265180013 94.257301293
+max absolute shift vs archived 0.0
+Markov_risk MAE ppm mean, median,max 2.515464953 0.064259243 47.135616118
+max absolute shift vs archived 0.0
+exact_independent_risk MAE ppm mean, median,max 6.519102074 0.263502121 93.628002080
+max absolute shift vs archived 0.984898818909806
+exact_markov_risk MAE ppm mean, median,max 2.506981128 0.064602003 48.104529791
+max absolute shift vs archived 0.9689136730609915
+Threshold classifications shifted at 100 ppm: 0 0
+Archived vs exact MAE relative improvements 0.61508860565604 0.6154407310435854
+Largest shift rows:
+{'c0': 40960, 'map_id': 'm1fffffffff', 'Markov_risk': 0.0003014387996275, 'exact_markov_risk': 0.000302407713300561, 'held_risk': 0.0002543031835098}
+{'c0': 40960, 'map_id': 'm1fffffffff', 'independent_risk': 0.0002992154244899, 'exact_independent_risk': 0.0003002003233088098, 'held_risk': 0.0002543031835098}

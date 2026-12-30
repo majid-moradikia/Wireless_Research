@@ -1,0 +1,14 @@
+comparison,scope,policy,n_choices,bridge_pass,exact_pass,both_pass,bridge_pass_exact_fail,bridge_fail_exact_pass
+bridge_to_exact_Markov,full,,65536,56288,56209,56208,80,1
+bridge_to_exact_Markov,whole_bank,,2490368,2158959,2158361,2158033,926,328
+bridge_to_exact_Markov,single_exclusion,,2424832,2102671,2102152,2101825,846,327
+bridge_to_exact_independent,full,,65536,59080,59078,59078,2,0
+bridge_to_exact_independent,whole_bank,,2490368,2259316,2258853,2258788,528,65
+bridge_to_exact_independent,single_exclusion,,2424832,2200236,2199775,2199710,526,65
+bridge_choice_evaluation,natural,B0,65536,56288,56209,56208,80,1
+bridge_choice_evaluation,natural,B1,65536,60974,60895,60894,80,1
+bridge_choice_evaluation,natural,B2,65536,62640,62561,62560,80,1
+bridge_choice_evaluation,natural,B3,65536,65458,65378,65378,80,0
+bridge_choice_evaluation,fixed36,B1,65536,58948,58952,58948,0,4
+bridge_choice_evaluation,fixed36,B2,65536,65341,65341,65341,0,0
+bridge_choice_evaluation,fixed36,B3,65536,65434,65434,65434,0,0
