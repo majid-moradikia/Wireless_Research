@@ -2,16 +2,25 @@
 
 **Majid Moradikia** · Research portfolio
 
-[**Paper 01 · Deadline-constrained, correlation-aware adaptive frequency hopping for Bluetooth LE Audio**](Paper_01_AFH/README.md) studies how ordered hops, correlated interference and delayed map changes affect receiver delivery and native LC3 audio. The working paper is unpublished.
+## Paper 01 — current working version (V4)
 
-**[Read the manuscript results and reproduce all nine figures](Paper_01_AFH/publication/README.md)** · [Explore the matched decisions](Paper_01_AFH/publication/Decision_replay.ipynb)
+**Correlation-Aware Adaptive Frequency Hopping for Deadline-Constrained Bluetooth LE Audio**
 
-On the tested maps, accounting for persistent Wi-Fi activity improved estimates of deadline risk. A simpler controller with a stricter threshold closed much of the delivery gap when the two policies spent about the same time excluding a channel. The remaining difference was uncertain.
+The V4 reproducibility companion is the current research snapshot. Start there to find the exact evidence associated with the V4 manuscript, rather than using the historical scalar-model results on earlier branches.
 
-- [Start with the executed overview](Paper_01_AFH/notebooks/00_Research_Overview.ipynb)
-- [Browse the publication exhibits](Paper_01_AFH/docs/FIGURE_TABLE_INDEX.md)
-- [Inspect the validation report](Paper_01_AFH/docs/VALIDATION_REPORT.md)
-- [Explore Stage 23 robustness across hopping identifiers, fading phases and Wi-Fi persistence](Paper_01_AFH/docs/STAGE23_RESULTS.md) · [Notebook 07](Paper_01_AFH/notebooks/07_Robustness.ipynb)
-- [Test stricter thresholds and errors in interference assumptions in Stages 24 and 25](Paper_01_AFH/docs/STAGES24_25_RESULTS.md) · [Notebook 08](Paper_01_AFH/notebooks/08_Threshold_and_Mismatch.ipynb) · [Protocol](Paper_01_AFH/docs/STAGES24_25.md) · [Validation](Paper_01_AFH/docs/STAGES24_25_VALIDATION.md)
+- **[Start here — V4 research companion](https://github.com/majid-moradikia/Wireless_Research/tree/paper01-v4-restored/Paper_01_AFH_V4)**
+- [Paper-to-code, figure and table index](https://github.com/majid-moradikia/Wireless_Research/blob/paper01-v4-restored/Paper_01_AFH_V4/PAPER_MAP.md)
+- [Reproduction and verification guide](https://github.com/majid-moradikia/Wireless_Research/blob/paper01-v4-restored/Paper_01_AFH_V4/REPRODUCIBILITY.md)
 
-The study uses simulated radio links and recorded speech and music. Start with the saved outputs, or follow the [reproduction guide](Paper_01_AFH/docs/REPRODUCIBILITY.md) to rebuild them. Third-party assets retain their [own terms](Paper_01_AFH/docs/ATTRIBUTION.md).
+The manuscript is an unpublished working paper. The manuscript and authorized full evidence are provided separately to collaborators; this public repository contains compact code, plots, tables and checksums, not the private manuscript or restricted raw audio. The reported results are synthetic-model evaluations, not hardware measurements or perceptual audio-quality certification.
+
+## Archived research versions
+
+Earlier releases and their scientific contents remain preserved. They are useful for tracing the evolution of the model, not for reproducing current V4 conclusions without the corresponding version-specific evidence.
+
+- [V3 reconciliation and original primary experiment workflow](https://github.com/majid-moradikia/Wireless_Research/tree/paper01-v3-reconciled/Paper_01_AFH_V3)
+- [V2 frozen branch](https://github.com/majid-moradikia/Wireless_Research/tree/paper01-v2)
+- [Original repository landing page (before the V4 navigation update)](https://github.com/majid-moradikia/Wireless_Research/blob/98f59edc59f8082eecccb4f7e746720cd06222a6/README.md)
+- [Earlier research portfolio implementation](https://github.com/majid-moradikia/Wireless_Research/tree/98f59edc59f8082eecccb4f7e746720cd06222a6/Paper_01_AFH)
+
+The default branch keeps its prior research contents; the current V4 companion lives on the separate branch linked above.
