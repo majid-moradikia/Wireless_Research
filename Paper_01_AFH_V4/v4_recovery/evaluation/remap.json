@@ -1,0 +1,27 @@
+{
+  "start": 48505,
+  "chosen_map": 15,
+  "omitted_channel": 22,
+  "event": 48550,
+  "hops_full": [
+    2,
+    14,
+    0,
+    14
+  ],
+  "hops_reduced": [
+    2,
+    13,
+    36,
+    13
+  ],
+  "train_full_rf_ppm": 99.2055748343913,
+  "train_full_chron_ppm": 364.42988503727,
+  "train_reduced_chron_ppm": 0.0,
+  "held_full_chron_ppm": 368.2160482170374,
+  "held_reduced_chron_ppm": 0.0,
+  "event_train_full_ppm": 17965.014345537547,
+  "event_train_reduced_ppm": 0.0,
+  "eligible_count": 2816,
+  "post_selected": "Largest training chronological difference among full-map RF-reset selections with full-map chronological risk > epsilon and reduced Markov selection feasible; event selected by largest training event improvement. Illustrative not frequency estimate."
+}

@@ -1,0 +1,431 @@
+{
+  "primary": "high_contiguous",
+  "input_hashes": {
+    "trajectory_step3/replay/tau8000/schedules.npz": "d8f1e803149e9a99a9256f11f29abd92cd85574b6c36217f958515077b6db35c",
+    "trajectory_step4/replay/old/schedules.npz": "d8f1e803149e9a99a9256f11f29abd92cd85574b6c36217f958515077b6db35c",
+    "trajectory_step4/calibration/Q_eval_tau8000.npz": "fcf8e91fe2f9f12df67bb63c7361052a07509f810170e35ef5bca529513bc3ee",
+    "trajectory_step4/direct/stationary_prediction.json": "44e3f8130f3855339858c3e92d2a80e50567e88c9fef0f5d6d68c6aae4cc4584",
+    "vid_stage/simulation/contract.json": "c43b89a2e38031287081956807ebdad6248b1c08a6cd091c076b75f2d9176be9"
+  },
+  "outputs": {
+    "per_session.csv": "dc20d8f1387d60b2972b2abc61b8e29bb3abd43bb938151c85a1d9984dc9faa3",
+    "per_configuration.csv": "b8474f6df44050670787a98f7e53dd84117c88da08976f7938e24264e1e35ce1",
+    "per_phase.csv": "d97542b7948a861dbca03c7bb9d8029799887725532a76d301fd530453d938a1",
+    "figure_data.csv": "b796b0809aea6ad71eda84eb499b0501e3ebdfb4127ddadf18fb0746314de758"
+  },
+  "identities": "All direct LUT, state covariance, full-bank stationary B5 mean, and archive parity assertions passed",
+  "max_seq_kernel_abs_error": 7.771561172376096e-16,
+  "lut_errors": {
+    "high_contiguous_phase1": [
+      7.771561172376096e-16,
+      7.771561172376096e-16
+    ],
+    "high_contiguous_phase2": [
+      5.551115123125783e-16,
+      5.551115123125783e-16
+    ],
+    "high_contiguous_phase3": [
+      6.661338147750939e-16,
+      7.771561172376096e-16
+    ],
+    "low_contiguous_phase1": [
+      7.771561172376096e-16,
+      7.771561172376096e-16
+    ],
+    "low_contiguous_phase2": [
+      7.771561172376096e-16,
+      7.771561172376096e-16
+    ],
+    "low_contiguous_phase3": [
+      7.771561172376096e-16,
+      7.771561172376096e-16
+    ],
+    "high_alternating_phase1": [
+      7.771561172376096e-16,
+      7.771561172376096e-16
+    ],
+    "high_alternating_phase2": [
+      4.440892098500626e-16,
+      3.3306690738754696e-16
+    ],
+    "high_alternating_phase3": [
+      7.771561172376096e-16,
+      6.661338147750939e-16
+    ]
+  },
+  "elapsed_s": 370.04181844400046,
+  "counts": {
+    "sessions_per_policy": 672,
+    "events_per_policy": 4032000,
+    "adjacent_positions_per_policy": 4031328
+  },
+  "summary": [
+    {
+      "law": "high_alternating",
+      "policy": "B2-A",
+      "sessions": 672,
+      "offered_events": 4032000,
+      "adjacent_opportunities": 4031328,
+      "expected_adjacent_pairs": 0.002714397126428023,
+      "marginal": 2.4070281450954683e-05,
+      "eligible_current": 2.4073808740536276e-05,
+      "eligible_next": 2.4005629353107035e-05,
+      "joint": 6.73325793988488e-10,
+      "independent": 1.627856045715242e-10,
+      "marginal_A": 2.4155495780246882e-05,
+      "marginal_B": 2.3985067121662478e-05,
+      "joint_AB": 6.78190728539614e-10,
+      "joint_BA": 6.684608594373619e-10,
+      "independent_AB": 1.641360632377809e-10,
+      "independent_BA": 1.614351459052675e-10,
+      "marginal_ppm": 24.070281450954685,
+      "eligible_current_ppm": 24.073808740536276,
+      "pair_ppm": 0.0006733257939884879,
+      "independent_pair_ppm": 0.0001627856045715242,
+      "excess_pair_ppm": 0.0005105401894169639,
+      "conditional_next_miss": 2.7969225860580993e-05,
+      "conditional_independent": 6.761938101527757e-06,
+      "enrichment": 4.136273571368802
+    },
+    {
+      "law": "high_alternating",
+      "policy": "B2-M",
+      "sessions": 672,
+      "offered_events": 4032000,
+      "adjacent_opportunities": 4031328,
+      "expected_adjacent_pairs": 0.001376900954992208,
+      "marginal": 1.4928000763409413e-05,
+      "eligible_current": 1.4930004085548509e-05,
+      "eligible_next": 1.4861824698119266e-05,
+      "joint": 3.415502174450226e-10,
+      "independent": 8.307163366739169e-11,
+      "marginal_A": 1.4950627867577961e-05,
+      "marginal_B": 1.4905373659240863e-05,
+      "joint_AB": 3.4096063213980793e-10,
+      "joint_BA": 3.421398027502374e-10,
+      "independent_AB": 8.288035948344007e-11,
+      "independent_BA": 8.32629078513433e-11,
+      "marginal_ppm": 14.928000763409413,
+      "eligible_current_ppm": 14.930004085548509,
+      "pair_ppm": 0.0003415502174450226,
+      "independent_pair_ppm": 8.307163366739169e-05,
+      "excess_pair_ppm": 0.00025847858377763086,
+      "conditional_next_miss": 2.2876766509101358e-05,
+      "conditional_independent": 5.5640730700000844e-06,
+      "enrichment": 4.111514392657143
+    },
+    {
+      "law": "high_alternating",
+      "policy": "B5-R",
+      "sessions": 672,
+      "offered_events": 4032000,
+      "adjacent_opportunities": 4031328,
+      "expected_adjacent_pairs": 0.0011847419256421732,
+      "marginal": 1.1960816809669825e-05,
+      "eligible_current": 1.1962325700046604e-05,
+      "eligible_next": 1.1894146131285209e-05,
+      "joint": 2.9388378361725297e-10,
+      "independent": 7.153699317448257e-11,
+      "marginal_A": 1.2003464174908163e-05,
+      "marginal_B": 1.191816944443149e-05,
+      "joint_AB": 2.8853989509146143e-10,
+      "joint_BA": 2.9922767214304466e-10,
+      "independent_AB": 7.017704891485396e-11,
+      "independent_BA": 7.289693743411116e-11,
+      "marginal_ppm": 11.960816809669826,
+      "eligible_current_ppm": 11.962325700046604,
+      "pair_ppm": 0.00029388378361725295,
+      "independent_pair_ppm": 7.153699317448257e-05,
+      "excess_pair_ppm": 0.0002223467904427704,
+      "conditional_next_miss": 2.4567445410394403e-05,
+      "conditional_independent": 5.980191057179112e-06,
+      "enrichment": 4.108137210917639
+    },
+    {
+      "law": "high_contiguous",
+      "policy": "B2-A",
+      "sessions": 672,
+      "offered_events": 4032000,
+      "adjacent_opportunities": 4031328,
+      "expected_adjacent_pairs": 0.0027113027464356126,
+      "marginal": 2.4070281450954683e-05,
+      "eligible_current": 2.4073808740536276e-05,
+      "eligible_next": 2.4005629353107035e-05,
+      "joint": 6.725582107026798e-10,
+      "independent": 1.626417446878999e-10,
+      "marginal_A": 2.4314993397485838e-05,
+      "marginal_B": 2.3825569504423522e-05,
+      "joint_AB": 6.760670807143065e-10,
+      "joint_BA": 6.690493406910531e-10,
+      "independent_AB": 1.6318624583333934e-10,
+      "independent_BA": 1.6209724354246048e-10,
+      "marginal_ppm": 24.070281450954685,
+      "eligible_current_ppm": 24.073808740536276,
+      "pair_ppm": 0.0006725582107026798,
+      "independent_pair_ppm": 0.0001626417446878999,
+      "excess_pair_ppm": 0.00050991646601478,
+      "conditional_next_miss": 2.7937341280368488e-05,
+      "conditional_independent": 6.755962317422518e-06,
+      "enrichment": 4.135212715488757
+    },
+    {
+      "law": "high_contiguous",
+      "policy": "B2-M",
+      "sessions": 672,
+      "offered_events": 4032000,
+      "adjacent_opportunities": 4031328,
+      "expected_adjacent_pairs": 0.0013767755698836043,
+      "marginal": 1.4928000763409413e-05,
+      "eligible_current": 1.4930004085548509e-05,
+      "eligible_next": 1.4861824698119266e-05,
+      "joint": 3.4151911476406887e-10,
+      "independent": 8.308822410041822e-11,
+      "marginal_A": 1.501324113177721e-05,
+      "marginal_B": 1.4842760395041613e-05,
+      "joint_AB": 3.3444756604052613e-10,
+      "joint_BA": 3.4859066348761156e-10,
+      "independent_AB": 8.16843864839528e-11,
+      "independent_BA": 8.449206171688364e-11,
+      "marginal_ppm": 14.928000763409413,
+      "eligible_current_ppm": 14.930004085548509,
+      "pair_ppm": 0.0003415191147640689,
+      "independent_pair_ppm": 8.308822410041822e-05,
+      "excess_pair_ppm": 0.00025843089066365067,
+      "conditional_next_miss": 2.2874683275850015e-05,
+      "conditional_independent": 5.565184284232275e-06,
+      "enrichment": 4.110319103117645
+    },
+    {
+      "law": "high_contiguous",
+      "policy": "B5-R",
+      "sessions": 672,
+      "offered_events": 4032000,
+      "adjacent_opportunities": 4031328,
+      "expected_adjacent_pairs": 0.0011848328533877886,
+      "marginal": 1.1960816809669825e-05,
+      "eligible_current": 1.1962325700046604e-05,
+      "eligible_next": 1.1894146131285209e-05,
+      "joint": 2.9390633890067707e-10,
+      "independent": 7.15680117063149e-11,
+      "marginal_A": 1.2050109011591705e-05,
+      "marginal_B": 1.1871524607747951e-05,
+      "joint_AB": 2.8987634675580075e-10,
+      "joint_BA": 2.9793633104555345e-10,
+      "independent_AB": 7.089647043143086e-11,
+      "independent_BA": 7.223955298119895e-11,
+      "marginal_ppm": 11.960816809669826,
+      "eligible_current_ppm": 11.962325700046604,
+      "pair_ppm": 0.0002939063389006771,
+      "independent_pair_ppm": 7.156801170631489e-05,
+      "excess_pair_ppm": 0.00022233832719436216,
+      "conditional_next_miss": 2.4569330937004337e-05,
+      "conditional_independent": 5.9827840756781994e-06,
+      "enrichment": 4.106671848126023
+    },
+    {
+      "law": "low_contiguous",
+      "policy": "B2-A",
+      "sessions": 672,
+      "offered_events": 4032000,
+      "adjacent_opportunities": 4031328,
+      "expected_adjacent_pairs": 0.0028311502601491767,
+      "marginal": 2.4191680594095912e-05,
+      "eligible_current": 2.419526449905707e-05,
+      "eligible_next": 2.4127356475811043e-05,
+      "joint": 7.022872512852283e-10,
+      "independent": 1.7005218168824305e-10,
+      "marginal_A": 2.4650385165868566e-05,
+      "marginal_B": 2.3732976022323254e-05,
+      "joint_AB": 6.630834968272805e-10,
+      "joint_BA": 7.414910057431759e-10,
+      "independent_AB": 1.6012181216292087e-10,
+      "independent_BA": 1.799825512135652e-10,
+      "marginal_ppm": 24.19168059409591,
+      "eligible_current_ppm": 24.19526449905707,
+      "pair_ppm": 0.0007022872512852283,
+      "independent_pair_ppm": 0.00017005218168824305,
+      "excess_pair_ppm": 0.0005322350695969851,
+      "conditional_next_miss": 2.902581417585237e-05,
+      "conditional_independent": 7.028324972222158e-06,
+      "enrichment": 4.129833821084005
+    },
+    {
+      "law": "low_contiguous",
+      "policy": "B2-M",
+      "sessions": 672,
+      "offered_events": 4032000,
+      "adjacent_opportunities": 4031328,
+      "expected_adjacent_pairs": 0.0013714946132321174,
+      "marginal": 1.4985913921344305e-05,
+      "eligible_current": 1.4987963276101636e-05,
+      "eligible_next": 1.4920055252855613e-05,
+      "joint": 3.402091353598907e-10,
+      "independent": 8.318047651196381e-11,
+      "marginal_A": 1.5154488973849327e-05,
+      "marginal_B": 1.4817338868839279e-05,
+      "joint_AB": 2.858873063884121e-10,
+      "joint_BA": 3.945309643313693e-10,
+      "independent_AB": 7.004722006450745e-11,
+      "independent_BA": 9.631373295942016e-11,
+      "marginal_ppm": 14.985913921344306,
+      "eligible_current_ppm": 14.987963276101636,
+      "pair_ppm": 0.0003402091353598907,
+      "independent_pair_ppm": 8.318047651196381e-05,
+      "excess_pair_ppm": 0.0002570286588479269,
+      "conditional_next_miss": 2.269882365553667e-05,
+      "conditional_independent": 5.5498185430301525e-06,
+      "enrichment": 4.0900118588640035
+    },
+    {
+      "law": "low_contiguous",
+      "policy": "B5-R",
+      "sessions": 672,
+      "offered_events": 4032000,
+      "adjacent_opportunities": 4031328,
+      "expected_adjacent_pairs": 0.0011955978959425188,
+      "marginal": 1.2007737739197938e-05,
+      "eligible_current": 1.2009290648517338e-05,
+      "eligible_next": 1.1941382625271315e-05,
+      "joint": 2.96576685385689e-10,
+      "independent": 7.266219809535396e-11,
+      "marginal_A": 1.2169532947924226e-05,
+      "marginal_B": 1.184594253047165e-05,
+      "joint_AB": 2.427441205745945e-10,
+      "joint_BA": 3.504092501967835e-10,
+      "independent_AB": 5.962763767502276e-11,
+      "independent_BA": 8.569675851568511e-11,
+      "marginal_ppm": 12.007737739197939,
+      "eligible_current_ppm": 12.009290648517338,
+      "pair_ppm": 0.00029657668538568896,
+      "independent_pair_ppm": 7.266219809535395e-05,
+      "excess_pair_ppm": 0.00022391448729033503,
+      "conditional_next_miss": 2.4695603934134463e-05,
+      "conditional_independent": 6.050498753173636e-06,
+      "enrichment": 4.081581526015688
+    }
+  ],
+  "contrasts": [
+    {
+      "law": "high_alternating",
+      "metrics": {
+        "pair_ppm": {
+          "B5-R": 0.00029388378361725295,
+          "B2-M": 0.0003415502174450226,
+          "difference_B5_minus_B2M": -4.7666433827769634e-05,
+          "ratio_B5_over_B2M": 0.8604409208568511
+        },
+        "marginal_ppm": {
+          "B5-R": 11.960816809669826,
+          "B2-M": 14.928000763409413,
+          "difference_B5_minus_B2M": -2.967183953739587,
+          "ratio_B5_over_B2M": 0.8012336681404408
+        },
+        "conditional_next_miss": {
+          "B5-R": 2.4567445410394403e-05,
+          "B2-M": 2.2876766509101358e-05,
+          "difference_B5_minus_B2M": 1.6906789012930448e-06,
+          "ratio_B5_over_B2M": 1.0739037529897602
+        },
+        "independent_pair_ppm": {
+          "B5-R": 7.153699317448257e-05,
+          "B2-M": 8.307163366739169e-05,
+          "difference_B5_minus_B2M": -1.1534640492909118e-05,
+          "ratio_B5_over_B2M": 0.8611482646520188
+        },
+        "enrichment": {
+          "B5-R": 4.108137210917639,
+          "B2-M": 4.111514392657143,
+          "difference_B5_minus_B2M": -0.003377181739503854,
+          "ratio_B5_over_B2M": 0.9991786039359281
+        }
+      }
+    },
+    {
+      "law": "high_contiguous",
+      "metrics": {
+        "pair_ppm": {
+          "B5-R": 0.0002939063389006771,
+          "B2-M": 0.0003415191147640689,
+          "difference_B5_minus_B2M": -4.761277586339181e-05,
+          "ratio_B5_over_B2M": 0.8605853265452387
+        },
+        "marginal_ppm": {
+          "B5-R": 11.960816809669826,
+          "B2-M": 14.928000763409413,
+          "difference_B5_minus_B2M": -2.967183953739587,
+          "ratio_B5_over_B2M": 0.8012336681404408
+        },
+        "conditional_next_miss": {
+          "B5-R": 2.4569330937004337e-05,
+          "B2-M": 2.2874683275850015e-05,
+          "difference_B5_minus_B2M": 1.6946476611543225e-06,
+          "ratio_B5_over_B2M": 1.0740839836214673
+        },
+        "independent_pair_ppm": {
+          "B5-R": 7.156801170631489e-05,
+          "B2-M": 8.308822410041822e-05,
+          "difference_B5_minus_B2M": -1.1520212394103334e-05,
+          "ratio_B5_over_B2M": 0.861349637462701
+        },
+        "enrichment": {
+          "B5-R": 4.106671848126023,
+          "B2-M": 4.110319103117645,
+          "difference_B5_minus_B2M": -0.0036472549916215513,
+          "ratio_B5_over_B2M": 0.9991126589201176
+        }
+      }
+    },
+    {
+      "law": "low_contiguous",
+      "metrics": {
+        "pair_ppm": {
+          "B5-R": 0.00029657668538568896,
+          "B2-M": 0.0003402091353598907,
+          "difference_B5_minus_B2M": -4.363244997420172e-05,
+          "ratio_B5_over_B2M": 0.8717481530058119
+        },
+        "marginal_ppm": {
+          "B5-R": 12.007737739197939,
+          "B2-M": 14.985913921344306,
+          "difference_B5_minus_B2M": -2.978176182146367,
+          "ratio_B5_over_B2M": 0.8012682978310334
+        },
+        "conditional_next_miss": {
+          "B5-R": 2.4695603934134463e-05,
+          "B2-M": 2.269882365553667e-05,
+          "difference_B5_minus_B2M": 1.9967802785977926e-06,
+          "ratio_B5_over_B2M": 1.0879684475680194
+        },
+        "independent_pair_ppm": {
+          "B5-R": 7.266219809535395e-05,
+          "B2-M": 8.318047651196381e-05,
+          "difference_B5_minus_B2M": -1.0518278416609859e-05,
+          "ratio_B5_over_B2M": 0.8735487116968245
+        },
+        "enrichment": {
+          "B5-R": 4.081581526015688,
+          "B2-M": 4.0900118588640035,
+          "difference_B5_minus_B2M": -0.008430332848315736,
+          "ratio_B5_over_B2M": 0.997938799901021
+        }
+      }
+    }
+  ],
+  "B5_lower_config_counts_out_of_21": {
+    "high_alternating": {
+      "pair_ppm": 8,
+      "marginal_ppm": 17,
+      "conditional_next_miss": 7
+    },
+    "high_contiguous": {
+      "pair_ppm": 9,
+      "marginal_ppm": 17,
+      "conditional_next_miss": 7
+    },
+    "low_contiguous": {
+      "pair_ppm": 8,
+      "marginal_ppm": 17,
+      "conditional_next_miss": 6
+    }
+  }
+}

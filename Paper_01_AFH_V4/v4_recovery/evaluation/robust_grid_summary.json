@@ -1,0 +1,14 @@
+{
+  "starts": 65536,
+  "grid_points": 9,
+  "nominal_full_pass": 54461,
+  "nominal_full_fails_grid": 4000,
+  "nominal_selector_available": 65445,
+  "nominal_selector_fails_grid": 4039,
+  "robust_full": 50461,
+  "robust_reduced": 14929,
+  "robust_unavailable": 146,
+  "robust_nominal_held_pass": 65328,
+  "illustration_full_worst_ppm": 725.9881727665795,
+  "illustration_reduced_worst_ppm": 0.0
+}

@@ -1,0 +1,22 @@
+{
+  "n": 64000,
+  "misses": 1,
+  "risk_ppm": 15.625,
+  "upper95_one_sided_ppm": 74.12071511929105,
+  "two_sided95_ppm": [
+    0.395590671508519,
+    87.05381872497459
+  ],
+  "mean_100ppm_gate_pass": true,
+  "evaluated_slots": [
+    64000,
+    7994,
+    846,
+    132
+  ],
+  "initial_on_fraction": 0.100328125,
+  "average_jump_count": 0.08234375,
+  "elapsed_s": 415.70043636300034,
+  "trials_sha256": "669fbaa100761b5447b463403667bad75672c6adb6a3b9309c0e21a4f355d4fa",
+  "preregister_manifest_sha256": "cffe7b9ff886481f88bf5b30d4980285859963675b5eab8619aa0153fe458806"
+}

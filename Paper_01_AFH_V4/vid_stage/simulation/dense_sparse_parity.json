@@ -1,0 +1,18 @@
+{
+  "sparse_dense_primary_session_count": 2016,
+  "max_absolute_probability_deviations": {
+    "marginal": 2.0328790734103208e-20,
+    "eligible_current": 2.0328790734103208e-20,
+    "eligible_next": 2.0328790734103208e-20,
+    "joint": 3.970466940254533e-23,
+    "independent": 8.271806125530277e-24,
+    "marginal_A": 2.710505431213761e-20,
+    "marginal_B": 2.0328790734103208e-20,
+    "joint_AB": 3.3087224502121107e-23,
+    "joint_BA": 4.632211430296955e-23,
+    "independent_AB": 6.617444900424222e-24,
+    "independent_BA": 8.271806125530277e-24
+  },
+  "independent_aggregate_laws_policies": 9,
+  "raw_session_count": 6048
+}

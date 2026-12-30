@@ -1,0 +1,65 @@
+{
+  "sessions_per_policy": 672,
+  "events_per_session": 6000,
+  "eligible_triplet_starts_per_policy": 4030656,
+  "bank_group_sizes": [
+    21,
+    21,
+    22
+  ],
+  "max_lut_abs_error": 3.3306690738754696e-16,
+  "scope": "primary high held empirical block law; fixed schedule; full-session count/run only plug-in; split triple averages all six assignments; not waveform-observed",
+  "source_sha256": {
+    "trajectory_step4/calibration/Q_eval_tau8000.npz": "fcf8e91fe2f9f12df67bb63c7361052a07509f810170e35ef5bca529513bc3ee",
+    "trajectory_step3/replay/tau8000/schedules.npz": "d8f1e803149e9a99a9256f11f29abd92cd85574b6c36217f958515077b6db35c",
+    "trajectory_step4/direct/stationary_prediction.json": "44e3f8130f3855339858c3e92d2a80e50567e88c9fef0f5d6d68c6aae4cc4584"
+  },
+  "summary": {
+    "B2-A": {
+      "sessions": 672,
+      "p0": 0.8662924281307302,
+      "p1": 0.12357461027138247,
+      "p2": 0.009577889114360763,
+      "p3plus": 0.0005550724835094706,
+      "mean_count": 0.1444216887057265,
+      "var_count": 0.13865502819255332,
+      "p_any_run2": 4.0395704714785435e-06,
+      "p_any_run3": 9.604467475500836e-14,
+      "mean_windows2": 4.039572135211061e-06,
+      "mean_windows3": 9.604467513963407e-14,
+      "triple_split_per_start": 1.4451893124119844e-17,
+      "triple_independent_split_per_start": 3.0767823619565574e-18
+    },
+    "B2-M": {
+      "sessions": 672,
+      "p0": 0.9144882616982398,
+      "p1": 0.08157180065558992,
+      "p2": 0.003825792992385485,
+      "p3plus": 0.00011414465376924696,
+      "mean_count": 0.08956800458045562,
+      "var_count": 0.0847380635773279,
+      "p_any_run2": 2.0491283638423252e-06,
+      "p_any_run3": 9.604359473830233e-14,
+      "mean_windows2": 2.049128572521337e-06,
+      "mean_windows3": 9.604359512292806e-14,
+      "triple_split_per_start": 1.445183962752059e-17,
+      "triple_independent_split_per_start": 3.076778875718034e-18
+    },
+    "B5-R": {
+      "sessions": 672,
+      "p0": 0.9310071805536622,
+      "p1": 0.06629264998261004,
+      "p2": 0.002629497216909053,
+      "p3plus": 7.06722468032677e-05,
+      "mean_count": 0.07176490085801834,
+      "var_count": 0.06777688833897359,
+      "p_any_run2": 1.7634454010252877e-06,
+      "p_any_run3": 9.6044674943971e-14,
+      "mean_windows2": 1.763445600859095e-06,
+      "mean_windows3": 9.604467532859676e-14,
+      "triple_split_per_start": 1.4451893124119844e-17,
+      "triple_independent_split_per_start": 3.0767823619565574e-18
+    }
+  },
+  "elapsed_s": 123.97099942799832
+}

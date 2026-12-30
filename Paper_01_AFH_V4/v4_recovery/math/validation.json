@@ -1,0 +1,507 @@
+{
+  "occupation_feynman_kac_max_abs_error": 7.438494264988549e-15,
+  "intra_event": {
+    "ncase": 2000,
+    "negative": 877,
+    "positive": 846,
+    "max_covariance_error": 2.5088438271314573e-16,
+    "max_violation": 2.220446049250313e-16
+  },
+  "inter_event": {
+    "toy_count_run_tests": 20,
+    "toy_max_abs_error": 8.699490059000012e-16,
+    "actual_held_paths": 30,
+    "actual_max_abs_error": 5.624840870854797e-16
+  },
+  "robust_toy": {
+    "grid_points": 289,
+    "levels": [
+      {
+        "parts": 1,
+        "upper": [
+          0.14942066413385585,
+          0.11838691213995621,
+          0.2061786616193511
+        ],
+        "sampled_lower": [
+          0.07476554239828186,
+          0.056140969713343175,
+          0.09851382359006217
+        ]
+      },
+      {
+        "parts": 2,
+        "upper": [
+          0.1186374794482667,
+          0.09284061451275605,
+          0.16104823176080815
+        ],
+        "sampled_lower": [
+          0.07540380337836312,
+          0.05696824981079094,
+          0.09891431294532844
+        ]
+      },
+      {
+        "parts": 4,
+        "upper": [
+          0.09860181326097436,
+          0.07630155813047129,
+          0.13202013249404282
+        ],
+        "sampled_lower": [
+          0.07571047884692983,
+          0.057410334571322864,
+          0.09908667881443663
+        ]
+      },
+      {
+        "parts": 8,
+        "upper": [
+          0.08667678669132557,
+          0.06656118666043159,
+          0.11498035093432711
+        ],
+        "sampled_lower": [
+          0.07586220364782484,
+          0.05763709594059615,
+          0.09916718163483018
+        ]
+      },
+      {
+        "parts": 16,
+        "upper": [
+          0.08009107837203933,
+          0.06122861954425929,
+          0.10566880540616337
+        ],
+        "sampled_lower": [
+          0.07593777240083238,
+          0.05775176593934542,
+          0.09920614506608352
+        ]
+      }
+    ],
+    "sampled_grid_max": [
+      0.07601317749123865,
+      0.0578672475738649,
+      0.09924429521941039
+    ],
+    "proposal_max_abs_error": 5.551115123125783e-16
+  },
+  "actual_reweight_and_cp": {
+    "rows": [
+      {
+        "case": "strong repeated",
+        "hops": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "p": 0.08,
+        "tau_us": 6000.0,
+        "modeled_weighted_risk": 0.055349187413762845,
+        "max_weight": 2.079372404898886
+      },
+      {
+        "case": "quiet repeated",
+        "hops": [
+          30,
+          30,
+          30,
+          30
+        ],
+        "p": 0.08,
+        "tau_us": 6000.0,
+        "modeled_weighted_risk": 0.004236143769958289,
+        "max_weight": 2.079372404898886
+      },
+      {
+        "case": "mixed",
+        "hops": [
+          2,
+          30,
+          30,
+          2
+        ],
+        "p": 0.08,
+        "tau_us": 6000.0,
+        "modeled_weighted_risk": 0.0036351707278455374,
+        "max_weight": 2.079372404898886
+      },
+      {
+        "case": "strong repeated",
+        "hops": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "p": 0.08,
+        "tau_us": 8000.0,
+        "modeled_weighted_risk": 0.060609721071212,
+        "max_weight": 1.0236795919042494
+      },
+      {
+        "case": "quiet repeated",
+        "hops": [
+          30,
+          30,
+          30,
+          30
+        ],
+        "p": 0.08,
+        "tau_us": 8000.0,
+        "modeled_weighted_risk": 0.004236143769958289,
+        "max_weight": 1.0236795919042494
+      },
+      {
+        "case": "mixed",
+        "hops": [
+          2,
+          30,
+          30,
+          2
+        ],
+        "p": 0.08,
+        "tau_us": 8000.0,
+        "modeled_weighted_risk": 0.003966284301271667,
+        "max_weight": 1.0236795919042494
+      },
+      {
+        "case": "strong repeated",
+        "hops": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "p": 0.08,
+        "tau_us": 10000.0,
+        "modeled_weighted_risk": 0.06403070695660762,
+        "max_weight": 0.8273889561091293
+      },
+      {
+        "case": "quiet repeated",
+        "hops": [
+          30,
+          30,
+          30,
+          30
+        ],
+        "p": 0.08,
+        "tau_us": 10000.0,
+        "modeled_weighted_risk": 0.004236143769958289,
+        "max_weight": 0.8273889561091293
+      },
+      {
+        "case": "mixed",
+        "hops": [
+          2,
+          30,
+          30,
+          2
+        ],
+        "p": 0.08,
+        "tau_us": 10000.0,
+        "modeled_weighted_risk": 0.004183568815618987,
+        "max_weight": 0.8273889561091293
+      },
+      {
+        "case": "strong repeated",
+        "hops": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "p": 0.1,
+        "tau_us": 6000.0,
+        "modeled_weighted_risk": 0.06985300826298055,
+        "max_weight": 3.1116041252110205
+      },
+      {
+        "case": "quiet repeated",
+        "hops": [
+          30,
+          30,
+          30,
+          30
+        ],
+        "p": 0.1,
+        "tau_us": 6000.0,
+        "modeled_weighted_risk": 0.004236143769958289,
+        "max_weight": 3.1116041252110205
+      },
+      {
+        "case": "mixed",
+        "hops": [
+          2,
+          30,
+          30,
+          2
+        ],
+        "p": 0.1,
+        "tau_us": 6000.0,
+        "modeled_weighted_risk": 0.004594990506984403,
+        "max_weight": 3.1116041252110205
+      },
+      {
+        "case": "strong repeated",
+        "hops": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "p": 0.1,
+        "tau_us": 8000.0,
+        "modeled_weighted_risk": 0.07628766903474386,
+        "max_weight": 1.0
+      },
+      {
+        "case": "quiet repeated",
+        "hops": [
+          30,
+          30,
+          30,
+          30
+        ],
+        "p": 0.1,
+        "tau_us": 8000.0,
+        "modeled_weighted_risk": 0.004236143769958289,
+        "max_weight": 1.0
+      },
+      {
+        "case": "mixed",
+        "hops": [
+          2,
+          30,
+          30,
+          2
+        ],
+        "p": 0.1,
+        "tau_us": 8000.0,
+        "modeled_weighted_risk": 0.004996539347984315,
+        "max_weight": 1.0
+      },
+      {
+        "case": "strong repeated",
+        "hops": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "p": 0.1,
+        "tau_us": 10000.0,
+        "modeled_weighted_risk": 0.08047165172555981,
+        "max_weight": 0.8103253368644384
+      },
+      {
+        "case": "quiet repeated",
+        "hops": [
+          30,
+          30,
+          30,
+          30
+        ],
+        "p": 0.1,
+        "tau_us": 10000.0,
+        "modeled_weighted_risk": 0.004236143769958289,
+        "max_weight": 0.8103253368644384
+      },
+      {
+        "case": "mixed",
+        "hops": [
+          2,
+          30,
+          30,
+          2
+        ],
+        "p": 0.1,
+        "tau_us": 10000.0,
+        "modeled_weighted_risk": 0.005260602496995048,
+        "max_weight": 0.8103253368644384
+      },
+      {
+        "case": "strong repeated",
+        "hops": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "p": 0.12,
+        "tau_us": 6000.0,
+        "modeled_weighted_risk": 0.08462418758516183,
+        "max_weight": 4.286963918663246
+      },
+      {
+        "case": "quiet repeated",
+        "hops": [
+          30,
+          30,
+          30,
+          30
+        ],
+        "p": 0.12,
+        "tau_us": 6000.0,
+        "modeled_weighted_risk": 0.004236143769958289,
+        "max_weight": 4.286963918663246
+      },
+      {
+        "case": "mixed",
+        "hops": [
+          2,
+          30,
+          30,
+          2
+        ],
+        "p": 0.12,
+        "tau_us": 6000.0,
+        "modeled_weighted_risk": 0.00557475178189373,
+        "max_weight": 4.286963918663246
+      },
+      {
+        "case": "strong repeated",
+        "hops": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "p": 0.12,
+        "tau_us": 8000.0,
+        "modeled_weighted_risk": 0.09217614767253564,
+        "max_weight": 1.40964626590727
+      },
+      {
+        "case": "quiet repeated",
+        "hops": [
+          30,
+          30,
+          30,
+          30
+        ],
+        "p": 0.12,
+        "tau_us": 8000.0,
+        "modeled_weighted_risk": 0.004236143769958289,
+        "max_weight": 1.40964626590727
+      },
+      {
+        "case": "mixed",
+        "hops": [
+          2,
+          30,
+          30,
+          2
+        ],
+        "p": 0.12,
+        "tau_us": 8000.0,
+        "modeled_weighted_risk": 0.006041996686333519,
+        "max_weight": 1.40964626590727
+      },
+      {
+        "case": "strong repeated",
+        "hops": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "p": 0.12,
+        "tau_us": 10000.0,
+        "modeled_weighted_risk": 0.09708607030906284,
+        "max_weight": 0.9734986937625034
+      },
+      {
+        "case": "quiet repeated",
+        "hops": [
+          30,
+          30,
+          30,
+          30
+        ],
+        "p": 0.12,
+        "tau_us": 10000.0,
+        "modeled_weighted_risk": 0.004236143769958289,
+        "max_weight": 0.9734986937625034
+      },
+      {
+        "case": "mixed",
+        "hops": [
+          2,
+          30,
+          30,
+          2
+        ],
+        "p": 0.12,
+        "tau_us": 10000.0,
+        "modeled_weighted_risk": 0.006349916250084521,
+        "max_weight": 0.9734986937625034
+      }
+    ],
+    "cp_rows": [
+      {
+        "case": "strong repeated",
+        "hops": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "nominal": 0.07628766903474388,
+        "bank_cp_lower": 0.05822025950930439,
+        "bank_cp_upper": 0.07760054062231451,
+        "bank_box_lower": 0.05822025950930439,
+        "bank_box_upper": 0.2529146529120368
+      },
+      {
+        "case": "quiet repeated",
+        "hops": [
+          30,
+          30,
+          30,
+          30
+        ],
+        "nominal": 0.004236143769958288,
+        "bank_cp_lower": 0.00033486318416585143,
+        "bank_cp_upper": 0.027869168022253428,
+        "bank_box_lower": 0.00033486318416585143,
+        "bank_box_upper": 0.20318328031197572
+      },
+      {
+        "case": "mixed",
+        "hops": [
+          2,
+          30,
+          30,
+          2
+        ],
+        "nominal": 0.0049965393479843145,
+        "bank_cp_lower": 0.001202561176086127,
+        "bank_cp_upper": 0.013983406386203604,
+        "bank_box_lower": 0.001202561176086127,
+        "bank_box_upper": 0.1892975186759259
+      }
+    ],
+    "C": 170496,
+    "weights_scope": "all 64 held blocks 4 slots 4 dynamic strata 64 accepted paths",
+    "box": [
+      0.08,
+      0.12,
+      6000.0,
+      10000.0
+    ],
+    "tv_radius": 0.1753141122897223,
+    "block_population_radius": 0.3876125178714134,
+    "nominal_weighted_kernel_max_abs_error": 2.220446049250313e-16,
+    "max_jumps": 4,
+    "source_sha256": {
+      "Q_eval_tau8000.npz": "fcf8e91fe2f9f12df67bb63c7361052a07509f810170e35ef5bca529513bc3ee",
+      "dynamic_eval_tau8000.npz": "a96b4e9046a0ce2440e70e2267d431ddbb3fdb5e689a41fd49c3c04100cd044f"
+    }
+  }
+}

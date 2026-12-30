@@ -1,0 +1,8 @@
+{
+  "n_pairs": 97,
+  "MAE_ppm": {
+    "train_rf_ppm": 12.962253005320456,
+    "train_chron_ppm": 8.485676732075447,
+    "held_stationary_ppm": 7.691732682667875
+  }
+}

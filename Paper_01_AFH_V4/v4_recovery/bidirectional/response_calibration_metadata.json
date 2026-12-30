@@ -1,0 +1,27 @@
+{
+  "seed": 426752463,
+  "n_trials_each_channel_phase": 24576,
+  "n_atom_pair": 2048,
+  "n_other_pair": 512,
+  "sampling": "Disjoint independent X and Y conditional-path subsets for each pair; independent random guarded response bit blocks and noise; scenarios/phase/channel paired within trial. Pool over irrelevant source strata when disabled. No smoothing.",
+  "assumptions": {
+    "px": 0.1,
+    "taux_us": 8000.0,
+    "py": 0.1,
+    "tauy_us": 2000.0,
+    "L": 80,
+    "support_us": 90,
+    "external_on": -72,
+    "collocated_peak_admitted": -90,
+    "desense_db": 3
+  },
+  "source_sha256": {
+    "calibrate.py": "25181e214369cb4708ce9e82a0b3222e417510799c8e347ec34aa4c591ca055e",
+    "receiver.py": "76314a75f60f4d4a79435dda3abecdf8eabee0b9f18b5406795091552505fc0a",
+    "pilot.json": "0f99419049a065a9e059c0917831acbf50217cd34c634a8ecc8cdd6bd0d17a3d",
+    "trajectory_phy.py": "a3e847e5b9aab124337afb65a95987af0929c795b309de1673a66cee9164e808",
+    "trajectory_kernel.py": "4b93c6888042cd4e9b6825cc0fa94b8dcd4ca9bc95e8f30b15d9340df76e8ee4"
+  },
+  "output_sha256": "049752d9be4a811b03fd72ffc9a1d9f12a174ae147e1b0affe1aa63408145a8a",
+  "seconds": 430.84040691500195
+}

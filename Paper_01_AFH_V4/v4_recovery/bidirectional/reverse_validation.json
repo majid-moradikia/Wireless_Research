@@ -1,0 +1,6 @@
+{
+  "decision_fixtures": 2304,
+  "max_projection_abs_error": 2.908381734874007e-15,
+  "covariance_trials": 4000,
+  "max_standardized_complex_covariance_discrepancy": 1.5523149351227694
+}

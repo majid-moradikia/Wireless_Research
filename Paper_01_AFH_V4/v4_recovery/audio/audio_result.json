@@ -1,0 +1,273 @@
+{
+  "protocol": {
+    "purpose": "model-consistent LC3 replay with actual archived prepared recordings, Markov event loss patterns and native decoder PLC on a fixed stationary replay design; not real-device or speech/music perceptual quality",
+    "radio_schedules": "original primary tau=8 ms Stage3 frozen B2-A, B2-M, B5-R; add B0 full map, without retuning",
+    "held_bank": "independent Step4 64-block high-resolution bank, treat empirical mean event kernels as the conditional numerical model; no unbiased population multi-event risk claim",
+    "window_design": "all 7 hopping IDs x 3 phase values x 32 initial counters x two 208-event windows starting zero-based offered events 55 and 3055, all policies equally weighted; 1344 windows per policy",
+    "payload_assumption": "fresh guarded random DATA block independently per event, independent of audio content; conditional on actual loss flag only, the archived LC3 frame is decoded once or concealed; radio waveform not actual LC3-encoded BLE packet",
+    "codec": "reuse exact 208x60 uint8 packets from four user-owned archived excerpts, decode with installed native Linux liblc3, no re-encoding, verify packet and original PCM hashes, define loss-free comparator in same binary",
+    "estimator": "nonnegative exact Markov prefix/suffix products for singleton and adjacent-only pair probabilities, exact positive other-multi mass; 512 fixed conditional >=2-loss samples per policy, uniform windows weighted by their exact >=2 mass, Markov suffix conditional sampling, adjacent-only samples set to zero residual; report quadrature SE only and deterministic PCM bound",
+    "seed": 2026123004,
+    "draws": 512,
+    "uncertainty": "fixed finite bank and scheduled windows. Neither confidence/statistical significance nor true link population inferred from number of windows; report residual quadrature error and upper bound, distinguish from bank uncertainty. No actual audio file redistributed."
+  },
+  "archive_sha256": "89d07602e35a275947f42b47670edac7901fb68906d3bad5529d9038f46627df",
+  "schedule_sha256": "d8f1e803149e9a99a9256f11f29abd92cd85574b6c36217f958515077b6db35c",
+  "bank_sha256": "fcf8e91fe2f9f12df67bb63c7361052a07509f810170e35ef5bca529513bc3ee",
+  "liblc3_sha256": "bfe271a28e56a883ad8b844e6727cfeab046523cf76e9f800c72e607d21454d9",
+  "codec_integrity": {
+    "speech_1272": {
+      "source_sha256": "2854d69a628b9bfda227f58ea33ad2558dacd08d0b920da6819c97cf701f164b",
+      "packets_sha256": "d93e2b415d22ff38ca650097ee3d26e75145aa9c4ad9133e41b6701835878e38",
+      "native_clean_sha256": "5a0cfa232093eae11d8d2ef18c1053b1d13a9f20d0e83261945a25b1a5870d95",
+      "archived_clean_sha256": "5a0cfa232093eae11d8d2ef18c1053b1d13a9f20d0e83261945a25b1a5870d95",
+      "max_pcm_count_difference_old": 0,
+      "clean_energy": 681525537846.0,
+      "pcm_global_distortion_bound": 63.175277555687124
+    },
+    "speech_237": {
+      "source_sha256": "7366286f9e70a4c1055eb28e568816e1ad430ad474d308dcefafea09e585e955",
+      "packets_sha256": "cafa21e525f8a664da9bcf342b16ba36db5279393ee986bca5e4579099ad4bc9",
+      "native_clean_sha256": "0c31ecf272d758953e425ad996d309eda35bca1837dbc7fa60a432e415985cb8",
+      "archived_clean_sha256": "0c31ecf272d758953e425ad996d309eda35bca1837dbc7fa60a432e415985cb8",
+      "max_pcm_count_difference_old": 0,
+      "clean_energy": 93911655021.0,
+      "pcm_global_distortion_bound": 401.68081533194896
+    },
+    "music_piano": {
+      "source_sha256": "78bca327d62bb282aead06bd249b29e0c23db01ee23caeb1b2cbc96d9af1bca7",
+      "packets_sha256": "0a977e04273188a9d98c7bc2d7ca791e655ba01ed63d2a0969a7072ff2d63b59",
+      "native_clean_sha256": "b9f5a085834e8c7682b88db43bc4b76621c3ef5540ef47a573c4c83c28a1cfbf",
+      "archived_clean_sha256": "b9f5a085834e8c7682b88db43bc4b76621c3ef5540ef47a573c4c83c28a1cfbf",
+      "max_pcm_count_difference_old": 0,
+      "clean_energy": 967526174366.0,
+      "pcm_global_distortion_bound": 47.13187627467403
+    },
+    "music_band": {
+      "source_sha256": "b2b8807a71039e82536302bddf995a3170629b8bb3acec345623d4614155d961",
+      "packets_sha256": "4e62a525b6a1c9a4488284dd55021d7bbb472a53c7162fd7723e32d120023c89",
+      "native_clean_sha256": "b71b261ace65a8d63d85f91052c6e58ee786f9289f0befd17861f43df31fc842",
+      "archived_clean_sha256": "b71b261ace65a8d63d85f91052c6e58ee786f9289f0befd17861f43df31fc842",
+      "max_pcm_count_difference_old": 0,
+      "clean_energy": 823717825278.0,
+      "pcm_global_distortion_bound": 54.38411809443266
+    }
+  },
+  "pattern_probabilities": [
+    {
+      "policy": "B0",
+      "windows": 1344,
+      "mean_marginal": 0.0005853439262125764,
+      "mean_adjacent_plugin": 1.6476292252099235e-06,
+      "mean_triple_plugin": 3.753533234833513e-11,
+      "zero": 0.8858480483418195,
+      "one": 0.10688563107582905,
+      "adjacent_only": 0.00030169332350508526,
+      "multi": 0.00726632058235061,
+      "other": 0.006964627258845525,
+      "residual_draw_fraction": 0.95703125
+    },
+    {
+      "policy": "B2-A",
+      "windows": 1344,
+      "mean_marginal": 2.312602284008721e-05,
+      "mean_adjacent_plugin": 1.6982770543050122e-09,
+      "mean_triple_plugin": 1.4028385536960254e-19,
+      "zero": 0.9952047637977373,
+      "one": 0.004780334584003277,
+      "adjacent_only": 3.5145845807843564e-07,
+      "multi": 1.4901618258790308e-05,
+      "other": 1.4550159800711871e-05,
+      "residual_draw_fraction": 0.974609375
+    },
+    {
+      "policy": "B2-M",
+      "windows": 1344,
+      "mean_marginal": 1.4595638278104724e-05,
+      "mean_adjacent_plugin": 1.2570129745242488e-09,
+      "mean_triple_plugin": 1.402840082520423e-19,
+      "zero": 0.9969705812341584,
+      "one": 0.0030229538808919185,
+      "adjacent_only": 2.6019399752992747e-07,
+      "multi": 6.46488494921906e-06,
+      "other": 6.2046909516891316e-06,
+      "residual_draw_fraction": 0.94921875
+    },
+    {
+      "policy": "B5-R",
+      "windows": 1344,
+      "mean_marginal": 1.1350762717405157e-05,
+      "mean_adjacent_plugin": 1.2294981779374507e-09,
+      "mean_triple_plugin": 1.402840082520423e-19,
+      "zero": 0.997641053315356,
+      "one": 0.002356935188937983,
+      "adjacent_only": 2.545044411682488e-07,
+      "multi": 2.0114957055452018e-06,
+      "other": 1.7569912643769525e-06,
+      "residual_draw_fraction": 0.876953125
+    }
+  ],
+  "audio_results": [
+    {
+      "policy": "B0",
+      "clip": "speech_1272",
+      "exact_single_adjacent": 0.0010038620044508636,
+      "residual_mc": 0.0001240096073795334,
+      "residual_mc_se": 5.278005314219397e-06,
+      "estimate": 0.001127871611830397,
+      "deterministic_lower": 0.0010038620044508636,
+      "deterministic_upper": 0.4409961221539213
+    },
+    {
+      "policy": "B0",
+      "clip": "speech_237",
+      "exact_single_adjacent": 0.0011874990474269238,
+      "residual_mc": 0.00013701472097463327,
+      "residual_mc_se": 9.868217741699135e-06,
+      "estimate": 0.001324513768401557,
+      "deterministic_lower": 0.0011874990474269238,
+      "deterministic_upper": 2.798744654863614
+    },
+    {
+      "policy": "B0",
+      "clip": "music_piano",
+      "exact_single_adjacent": 0.0009957424649779875,
+      "residual_mc": 0.0001350332165423889,
+      "residual_mc_se": 4.878630318868293e-06,
+      "estimate": 0.0011307756815203765,
+      "deterministic_lower": 0.0009957424649779875,
+      "deterministic_upper": 0.3292516927281074
+    },
+    {
+      "policy": "B0",
+      "clip": "music_band",
+      "exact_single_adjacent": 0.001110916324337057,
+      "residual_mc": 0.00013927517556227762,
+      "residual_mc_se": 3.1881070464600625e-06,
+      "estimate": 0.0012501914998993345,
+      "deterministic_lower": 0.001110916324337057,
+      "deterministic_upper": 0.3798760276530969
+    },
+    {
+      "policy": "B2-A",
+      "clip": "speech_1272",
+      "exact_single_adjacent": 4.064330416308895e-05,
+      "residual_mc": 2.729775738371461e-07,
+      "residual_mc_se": 7.4564028151715e-09,
+      "estimate": 4.09162817369261e-05,
+      "deterministic_lower": 4.064330416308895e-05,
+      "deterministic_upper": 0.0009598536880526627
+    },
+    {
+      "policy": "B2-A",
+      "clip": "speech_237",
+      "exact_single_adjacent": 5.142319685592256e-05,
+      "residual_mc": 2.8702566939003025e-07,
+      "residual_mc_se": 2.6016715599792456e-08,
+      "estimate": 5.171022252531259e-05,
+      "deterministic_lower": 5.142319685592256e-05,
+      "deterministic_upper": 0.0058959432488160145
+    },
+    {
+      "policy": "B2-A",
+      "clip": "music_piano",
+      "exact_single_adjacent": 5.033046010377683e-05,
+      "residual_mc": 3.0581899015457214e-07,
+      "residual_mc_se": 9.371584186402629e-09,
+      "estimate": 5.0636279093931405e-05,
+      "deterministic_lower": 5.033046010377683e-05,
+      "deterministic_upper": 0.0007361067916076644
+    },
+    {
+      "policy": "B2-A",
+      "clip": "music_band",
+      "exact_single_adjacent": 4.516363318022252e-05,
+      "residual_mc": 3.2212335561484425e-07,
+      "residual_mc_se": 7.3566978630390885e-09,
+      "estimate": 4.548575653583737e-05,
+      "deterministic_lower": 4.516363318022252e-05,
+      "deterministic_upper": 0.0008364612420750036
+    },
+    {
+      "policy": "B2-M",
+      "clip": "speech_1272",
+      "exact_single_adjacent": 2.449151032472798e-05,
+      "residual_mc": 1.1998430000021539e-07,
+      "residual_mc_se": 2.6695436545452365e-09,
+      "estimate": 2.4611494624728198e-05,
+      "deterministic_lower": 2.449151032472798e-05,
+      "deterministic_upper": 0.00041647458334494934
+    },
+    {
+      "policy": "B2-M",
+      "clip": "speech_237",
+      "exact_single_adjacent": 3.363173550839205e-05,
+      "residual_mc": 2.710556489811459e-08,
+      "residual_mc_se": 3.8343873348946505e-09,
+      "estimate": 3.3658841073290165e-05,
+      "deterministic_lower": 3.363173550839205e-05,
+      "deterministic_upper": 0.0025259370558656487
+    },
+    {
+      "policy": "B2-M",
+      "clip": "music_piano",
+      "exact_single_adjacent": 3.400301176992625e-05,
+      "residual_mc": 1.7139228641375975e-07,
+      "residual_mc_se": 4.20787590609091e-09,
+      "estimate": 3.4174404056340004e-05,
+      "deterministic_lower": 3.400301176992625e-05,
+      "deterministic_upper": 0.00032644173802752783
+    },
+    {
+      "policy": "B2-M",
+      "clip": "music_band",
+      "exact_single_adjacent": 2.8657806118374215e-05,
+      "residual_mc": 1.5404314094896606e-07,
+      "residual_mc_se": 2.6427802035763575e-09,
+      "estimate": 2.881184925932318e-05,
+      "deterministic_lower": 2.8657806118374215e-05,
+      "deterministic_upper": 0.0003660944515744937
+    },
+    {
+      "policy": "B5-R",
+      "clip": "speech_1272",
+      "exact_single_adjacent": 1.6987869574037785e-05,
+      "residual_mc": 2.5746058979374265e-08,
+      "residual_mc_se": 8.649149107419819e-10,
+      "estimate": 1.7013615633017158e-05,
+      "deterministic_lower": 1.6987869574037785e-05,
+      "deterministic_upper": 0.00012798628036396942
+    },
+    {
+      "policy": "B5-R",
+      "clip": "speech_237",
+      "exact_single_adjacent": 3.1442549307117474e-05,
+      "residual_mc": 2.2138146950912548e-08,
+      "residual_mc_se": 2.1671165029163766e-09,
+      "estimate": 3.1464687454068384e-05,
+      "deterministic_lower": 3.1442549307117474e-05,
+      "deterministic_upper": 0.0007371922329131637
+    },
+    {
+      "policy": "B5-R",
+      "clip": "music_piano",
+      "exact_single_adjacent": 2.4785777094176684e-05,
+      "residual_mc": 3.24494431148951e-08,
+      "residual_mc_se": 1.2052121876247542e-09,
+      "estimate": 2.481822653729158e-05,
+      "deterministic_lower": 2.4785777094176684e-05,
+      "deterministic_upper": 0.0001075960719824743
+    },
+    {
+      "policy": "B5-R",
+      "clip": "music_band",
+      "exact_single_adjacent": 2.3256244066142505e-05,
+      "residual_mc": 3.460817690294204e-08,
+      "residual_mc_se": 7.319243062013681e-10,
+      "estimate": 2.3290852243045448e-05,
+      "deterministic_lower": 2.3256244066142505e-05,
+      "deterministic_upper": 0.00011880866447890524
+    }
+  ],
+  "wall_s": 436.8741352558136
+}

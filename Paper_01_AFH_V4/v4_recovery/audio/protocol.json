@@ -1,0 +1,12 @@
+{
+  "purpose": "model-consistent LC3 replay with actual archived prepared recordings, Markov event loss patterns and native decoder PLC on a fixed stationary replay design; not real-device or speech/music perceptual quality",
+  "radio_schedules": "original primary tau=8 ms Stage3 frozen B2-A, B2-M, B5-R; add B0 full map, without retuning",
+  "held_bank": "independent Step4 64-block high-resolution bank, treat empirical mean event kernels as the conditional numerical model; no unbiased population multi-event risk claim",
+  "window_design": "all 7 hopping IDs x 3 phase values x 32 initial counters x two 208-event windows starting zero-based offered events 55 and 3055, all policies equally weighted; 1344 windows per policy",
+  "payload_assumption": "fresh guarded random DATA block independently per event, independent of audio content; conditional on actual loss flag only, the archived LC3 frame is decoded once or concealed; radio waveform not actual LC3-encoded BLE packet",
+  "codec": "reuse exact 208x60 uint8 packets from four user-owned archived excerpts, decode with installed native Linux liblc3, no re-encoding, verify packet and original PCM hashes, define loss-free comparator in same binary",
+  "estimator": "nonnegative exact Markov prefix/suffix products for singleton and adjacent-only pair probabilities, exact positive other-multi mass; 512 fixed conditional >=2-loss samples per policy, uniform windows weighted by their exact >=2 mass, Markov suffix conditional sampling, adjacent-only samples set to zero residual; report quadrature SE only and deterministic PCM bound",
+  "seed": 2026123004,
+  "draws": 512,
+  "uncertainty": "fixed finite bank and scheduled windows. Neither confidence/statistical significance nor true link population inferred from number of windows; report residual quadrature error and upper bound, distinguish from bank uncertainty. No actual audio file redistributed."
+}

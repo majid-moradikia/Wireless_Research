@@ -1,0 +1,10 @@
+80 independent sequence enumerations: max abs discrepancy 7.771561172376096e-16 both covariance signs {np.float64(1.0), np.float64(-1.0)}
+actual B0 P(any) 0.11415195165817969 P(count>=2) 0.007266320582351551 P(run>=2) 0.00034105110633589526
+actual B2-A P(any) 0.004795236202262067 P(count>=2) 1.4901618259341906e-05 P(run>=2) 3.515433502122382e-07
+actual B2-M P(any) 0.0030294187658411386 P(count>=2) 6.464884949727261e-06 P(run>=2) 2.602016856976211e-07
+actual B5-R P(any) 0.002358946684643528 P(count>=2) 2.0114957060388094e-06 P(run>=2) 2.545061228041538e-07
+occupation/Feynman-Kac max abs discrepancy 1.7763568394002505e-15
+nonmonotone path box checks 961 points, envelope 0.09369316290645252 0.23509390328304272
+30 independent feedback reward/count enumeration cases: PASS
+exact CP upper bound ppm for Z=0..3: [ 46.80722128  74.12071512  98.36847395 121.14638402]
+PASS

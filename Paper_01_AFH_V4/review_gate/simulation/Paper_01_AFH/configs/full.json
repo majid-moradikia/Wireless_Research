@@ -1,0 +1,16 @@
+{
+  "mode": "full",
+  "version": "1.0.0",
+  "config": "configs/pilot.json",
+  "source": "configs/studies.json",
+  "stages": [
+    "20",
+    "20B",
+    "20C",
+    "21A",
+    "22"
+  ],
+  "study_output": true,
+  "archive_manifest": "results/reference/manifests/archives.csv",
+  "frozen_upstream": true
+}

@@ -1,0 +1,6 @@
+{
+  "schedule_sha256": "85db810df6d35c7f949d5494ab81932bdb6c8810167b840da742d8bf73ed508d",
+  "factors_sha256": "4593a36f02cecd823f8b02c016531ed0c33f77a1d312456423153b71d04ba226",
+  "gate_sha256": "a3926dbd3733e1b82d66d8a7366ea73c07906b27500610dc55bdb41b07742842",
+  "no_held_traffic_or_receiver_outcomes": true
+}

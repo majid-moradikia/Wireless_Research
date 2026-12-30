@@ -1,0 +1,41 @@
+{
+  "design": "Paper01-Stage23-v1",
+  "reviewed_ancestor": "e50c036de1d36d10fa1fbd8730b45833dc0fbc15",
+  "scenario": "S0",
+  "policies": ["B0", "B2-A", "B5-R"],
+  "test_aa_hex": ["8E89BED6", "A3B22DF4", "A3B28914", "A3B2874B", "A3B21566", "9B87E7E5", "A3B29560", "A3B28777"],
+  "channel_id_hex": ["305F", "8E46", "2AA6", "24F9", "B6D4", "7C62", "36D2", "24C5"],
+  "phase_offset_quarter_turns": [0, 1, 2, 3],
+  "tau_external_us": [250, 2000, 8000],
+  "tau_collocated_us": 2000,
+  "occupancy_each": 0.1,
+  "sessions": 32,
+  "events": 6000,
+  "counter_stride": 2048,
+  "horizon": 50,
+  "lag": 5,
+  "epsilon": 0.0001,
+  "restore_margin_fraction": 0.8,
+  "seed_anchor": 20261218,
+  "seed_smoke": 23012026,
+  "seed_full": 23012027,
+  "seed_scheme": "afh.interference.session_rng. PCG64 SeedSequence([master,j,stream_index,21])",
+  "calibration_paths_per_pair": 512,
+  "calibration_seeds": [2001, 2002],
+  "primary": "B5-R minus B2-A conditional expected misses per million, uid>0 AND phase>0, tau=2000 us, equal cell average within each of 32 j blocks",
+  "secondary": "Same contrast at 250 and 8000 us, paired long minus short contrast, all cells and anchor geometry with fresh streams, costs, cell heterogeneity and model coverage",
+  "input_sha256": {
+    "configs/pilot.json": "0f99419049a065a9e059c0917831acbf50217cd34c634a8ecc8cdd6bd0d17a3d",
+    "data/fixtures/bridges_primary.npz": "d247110ffd61bbee0f81f01cc394d8971fb11eaa74061af31f304373b8a9eb5d",
+    "data/fixtures/paper01_gfsk_ack_per.csv": "d4715a451ab01ef3f924044e496ac7cc8ee110db74ef760a5eeb5f4b08fb6fe0",
+    "data/fixtures/paper01_gfsk_per.csv": "6e5f7b6f1c542091ff1373a3c1023b24ff4ff5b574dd2e156a711fa71609b46e",
+    "results/reference/tables/21A_sessions.csv": "9a1ae2c9235c92632625aba1e6cbd764fb6dfae55ab620e569ddc955fab04dfe"
+  },
+  "schedule_source": "Stage 21A results/schedule.npz active[:,0,policy_index,:] C-order uint8",
+  "schedule_source_sha256": "074ced070f163cca92831b81e5fb0207931bd502516ac9ad4585e7a741bce556",
+  "s0_schedule_hashes": {
+    "B0": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5",
+    "B2-A": "1faf67aa3cb900d94ed703ffe3b9ed66ec7d37e2dfd6eaa1e17d0b1511533c5d",
+    "B5-R": "a9fd4c293c781c5a2462155269b472ca4c3b04e9f79c09e9b440ba3dcb75958b"
+  }
+}
