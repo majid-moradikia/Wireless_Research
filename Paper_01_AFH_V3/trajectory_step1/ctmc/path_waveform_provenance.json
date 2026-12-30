@@ -1,0 +1,311 @@
+{
+  "n": 2048,
+  "channels": [
+    0,
+    1,
+    4,
+    9,
+    14,
+    29
+  ],
+  "p": 0.1,
+  "tau_us": [
+    250.0,
+    2000.0,
+    8000.0
+  ],
+  "groups": [
+    {
+      "tau_us": 250.0,
+      "start": 0,
+      "raw_file": "ctmc_tau250_x0.npz",
+      "sha256": "3aa08b95de8de8d43b7d4daaba37c6d9d8ddada2193b3aa668d507c0020bd53e",
+      "exact_path_seed": [
+        726381,
+        250000,
+        0,
+        11,
+        12
+      ],
+      "waveform_seed": [
+        281740,
+        250,
+        0,
+        42
+      ],
+      "waveform_metadata": {
+        "variant_labels": [
+          "gated",
+          "average",
+          "energy_matched_average",
+          "scalar_average"
+        ],
+        "channel_indices": [
+          0,
+          1,
+          4,
+          9,
+          14,
+          29
+        ],
+        "n_packets": 2048,
+        "batch_size": 64,
+        "projection": "polyphase_C",
+        "support_us": [
+          -5.0,
+          565.0
+        ],
+        "sample_time_us": 0.125,
+        "mask_samples": 4561,
+        "gate_renormalization": false,
+        "occupancy_reference": "continuous supplied",
+        "bits_reference": "random per trial"
+      }
+    },
+    {
+      "tau_us": 250.0,
+      "start": 1,
+      "raw_file": "ctmc_tau250_x1.npz",
+      "sha256": "0bdd4873abf09633fc7aefb2f8c6e379593c500c48ebd13aa09272e520d9976e",
+      "exact_path_seed": [
+        726381,
+        250000,
+        1,
+        11,
+        12
+      ],
+      "waveform_seed": [
+        281740,
+        250,
+        1,
+        42
+      ],
+      "waveform_metadata": {
+        "variant_labels": [
+          "gated",
+          "average",
+          "energy_matched_average",
+          "scalar_average"
+        ],
+        "channel_indices": [
+          0,
+          1,
+          4,
+          9,
+          14,
+          29
+        ],
+        "n_packets": 2048,
+        "batch_size": 64,
+        "projection": "polyphase_C",
+        "support_us": [
+          -5.0,
+          565.0
+        ],
+        "sample_time_us": 0.125,
+        "mask_samples": 4561,
+        "gate_renormalization": false,
+        "occupancy_reference": "continuous supplied",
+        "bits_reference": "random per trial"
+      }
+    },
+    {
+      "tau_us": 2000.0,
+      "start": 0,
+      "raw_file": "ctmc_tau2000_x0.npz",
+      "sha256": "614267183eab041dc713176958a3290630473edf9c4d8cd6811fa4ebc2e4b16d",
+      "exact_path_seed": [
+        726381,
+        2000000,
+        0,
+        11,
+        12
+      ],
+      "waveform_seed": [
+        281740,
+        2000,
+        0,
+        42
+      ],
+      "waveform_metadata": {
+        "variant_labels": [
+          "gated",
+          "average",
+          "energy_matched_average",
+          "scalar_average"
+        ],
+        "channel_indices": [
+          0,
+          1,
+          4,
+          9,
+          14,
+          29
+        ],
+        "n_packets": 2048,
+        "batch_size": 64,
+        "projection": "polyphase_C",
+        "support_us": [
+          -5.0,
+          565.0
+        ],
+        "sample_time_us": 0.125,
+        "mask_samples": 4561,
+        "gate_renormalization": false,
+        "occupancy_reference": "continuous supplied",
+        "bits_reference": "random per trial"
+      }
+    },
+    {
+      "tau_us": 2000.0,
+      "start": 1,
+      "raw_file": "ctmc_tau2000_x1.npz",
+      "sha256": "4dbff504fd17fca3ae3f03525ed5555c4dfe8871ae5ee2755d39c2316eed8aff",
+      "exact_path_seed": [
+        726381,
+        2000000,
+        1,
+        11,
+        12
+      ],
+      "waveform_seed": [
+        281740,
+        2000,
+        1,
+        42
+      ],
+      "waveform_metadata": {
+        "variant_labels": [
+          "gated",
+          "average",
+          "energy_matched_average",
+          "scalar_average"
+        ],
+        "channel_indices": [
+          0,
+          1,
+          4,
+          9,
+          14,
+          29
+        ],
+        "n_packets": 2048,
+        "batch_size": 64,
+        "projection": "polyphase_C",
+        "support_us": [
+          -5.0,
+          565.0
+        ],
+        "sample_time_us": 0.125,
+        "mask_samples": 4561,
+        "gate_renormalization": false,
+        "occupancy_reference": "continuous supplied",
+        "bits_reference": "random per trial"
+      }
+    },
+    {
+      "tau_us": 8000.0,
+      "start": 0,
+      "raw_file": "ctmc_tau8000_x0.npz",
+      "sha256": "673eb173264cf68eafb5a22f349cd5cb285c9ca5226bf32751df26e8fab23ce4",
+      "exact_path_seed": [
+        726381,
+        8000000,
+        0,
+        11,
+        12
+      ],
+      "waveform_seed": [
+        281740,
+        8000,
+        0,
+        42
+      ],
+      "waveform_metadata": {
+        "variant_labels": [
+          "gated",
+          "average",
+          "energy_matched_average",
+          "scalar_average"
+        ],
+        "channel_indices": [
+          0,
+          1,
+          4,
+          9,
+          14,
+          29
+        ],
+        "n_packets": 2048,
+        "batch_size": 64,
+        "projection": "polyphase_C",
+        "support_us": [
+          -5.0,
+          565.0
+        ],
+        "sample_time_us": 0.125,
+        "mask_samples": 4561,
+        "gate_renormalization": false,
+        "occupancy_reference": "continuous supplied",
+        "bits_reference": "random per trial"
+      }
+    },
+    {
+      "tau_us": 8000.0,
+      "start": 1,
+      "raw_file": "ctmc_tau8000_x1.npz",
+      "sha256": "6d65279d3bb6d61f284a749357db52afea4261c755f40331010a0596cc929713",
+      "exact_path_seed": [
+        726381,
+        8000000,
+        1,
+        11,
+        12
+      ],
+      "waveform_seed": [
+        281740,
+        8000,
+        1,
+        42
+      ],
+      "waveform_metadata": {
+        "variant_labels": [
+          "gated",
+          "average",
+          "energy_matched_average",
+          "scalar_average"
+        ],
+        "channel_indices": [
+          0,
+          1,
+          4,
+          9,
+          14,
+          29
+        ],
+        "n_packets": 2048,
+        "batch_size": 64,
+        "projection": "polyphase_C",
+        "support_us": [
+          -5.0,
+          565.0
+        ],
+        "sample_time_us": 0.125,
+        "mask_samples": 4561,
+        "gate_renormalization": false,
+        "occupancy_reference": "continuous supplied",
+        "bits_reference": "random per trial"
+      }
+    }
+  ],
+  "scope": "Exploratory actual continuous CTMC Gaussian-equivalent external interference under frozen nominal link; NOT hardware/full AFH or phase/codec replay",
+  "pairing": "same guarded bits, thermal/external white draws, desired multipath per actual trajectory and across compared channels; RNG independent groups; no gate or energy normalization of actual interference.",
+  "confidence": "pointwise Clopper-Pearson; paired difference via Bonferroni two discordant binomial CP; stratified weighted prior (0.9,0.1), extra alpha split for two start strata; no simultaneous claim across channels/cases.",
+  "ctmc_inputs": {
+    "forward_duration_us": 1000.0,
+    "DATA_window_us": 560.0,
+    "prefilter_mask_sample_rate_mhz": 8.0,
+    "mask_t0_us": -5.0,
+    "mask_tend_us": 565.0
+  }
+}

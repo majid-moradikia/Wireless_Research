@@ -1,0 +1,115 @@
+{
+  "bank_labels": [
+    "train",
+    "eval"
+  ],
+  "blocks_per_bank": 32,
+  "slots": 4,
+  "atom_trials": 64,
+  "dynamic_trials": 16,
+  "z_labels": [
+    "atom_off",
+    "atom_on",
+    "dynamic_00",
+    "dynamic_01",
+    "dynamic_10",
+    "dynamic_11"
+  ],
+  "phase_quarters": [
+    1,
+    2,
+    3
+  ],
+  "phase_radians": [
+    2.3707963267948964,
+    3.941592653589793,
+    5.5123889803846895
+  ],
+  "taus_us": [
+    250.0,
+    2000.0,
+    8000.0
+  ],
+  "Q_shape": [
+    2,
+    3,
+    3,
+    32,
+    4,
+    37,
+    6
+  ],
+  "F_shape": [
+    2,
+    3,
+    3,
+    32,
+    4,
+    37,
+    2,
+    2
+  ],
+  "master_seed": 78802415,
+  "bit_rng_key": "[MASTER,1,bank,block]",
+  "atom_rng_key": "[MASTER,3,bank,block,slot,0,0]",
+  "path_rng_key": "[MASTER,2,bank,block,slot,tau_us,z]",
+  "dynamic_noise_rng_key": "[MASTER,3,bank,block,slot,tau_us,z]",
+  "seed_scheme": "numpy SeedSequence + default_rng PCG64; separate keys; entire noise block generated with independent real/imag draws; shared phase/channel trials; atom OFF/ON paired; reuse atom over tau only",
+  "raw_path_stats": "dynamic errors_active on uncoupled channels are placeholders, not evaluated, excluded from Q; counts,n there alias off atom exactly",
+  "p": 0.1,
+  "delta_us": 1000.0,
+  "support_us": 570.0,
+  "elapsed_s": 88.06255592400157,
+  "workers": 3,
+  "zero_coupling_channels": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36
+  ],
+  "original_input_hashes": {
+    "review_gate/wireless/legacy_evidence/paper01_gfsk.py": "0074a35d86e89b1902944a3a87a1a59b94cf8abfad1fd696e5c2218d3e01b75b",
+    "review_gate/wireless/pinned/phy.py": "f5a98e99f3ecdc4831706fe1aca1ed289e58970523ed3d23be99f40a9b75b406",
+    "review_gate/wireless/pinned/pilot.json": "0f99419049a065a9e059c0917831acbf50217cd34c634a8ecc8cdd6bd0d17a3d",
+    "review_gate/wireless/pinned/paper01_gfsk_per.csv": "6e5f7b6f1c542091ff1373a3c1023b24ff4ff5b574dd2e156a711fa71609b46e",
+    "review_gate/wireless/pinned/paper01_gfsk_ack_per.csv": "d4715a451ab01ef3f924044e496ac7cc8ee110db74ef760a5eeb5f4b08fb6fe0"
+  },
+  "output_sha256": {
+    "atom_bank.npz": "10674cd5f83375a7be45e87377fcb23280dec982b5904d0f2dbd159e4502c9e9",
+    "blocks.npy": "d0e85b715ba57d7fbfba2a351df73e383dfd86d067d6f5f4343d575c32a702ba",
+    "phase_coefficients.npy": "67b108d2976074bd06e59cc879f2edf316adfdf69240077840933a57d65d9c41",
+    "q_bank.npz": "21a24593f9204ed6dde77a2feb0ed8e82dd3d029dfb9a0e4d5bd4a389a71446d",
+    "Q_tau8000.npz": "25d31dc02a4d723a7dd0401f92ee5f3c84ca2941ae801f9afe7d861e2d1bb8c9",
+    "Q_tau2000.npz": "1610cae51a0b2127398e5a576e22aab7dad9a09fe65cb4ffd588338a77126439",
+    "Q_tau250.npz": "5486ef402cbd89cf5148089d549c52652b40fd5df7c75ad8b0c518f4e6792887",
+    "dynamic_tau8000.npz": "a48141d63b1a04807e55f3a3ef3a58cd59ec89789eb6053e48b7dbdd7d7e4110",
+    "dynamic_tau2000.npz": "6446bb7109528b983b7de6105f3f617545f361f6a40ba171c65414566c982c0a",
+    "dynamic_tau250.npz": "c21f0938761c6922d7a85638dea2f3503902512a6760361fdd072cae2e718490"
+  },
+  "source_sha256": {
+    "calibrate_bank.py": "085a9cc9ef20f72f18f52d3d92d82a2eb48554eb12dc38b84707c609f684c321",
+    "bank_kernels.c": "fd58e7e51d13922e28e585d81d4be554829516209a41ede0cc2cb681ab9fac58"
+  }
+}

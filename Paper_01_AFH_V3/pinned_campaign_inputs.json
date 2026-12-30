@@ -1,0 +1,479 @@
+{
+  "commit": "03428ec9750bfe805c88d6cbbe6786ff06918fc7",
+  "files": [
+    {
+      "destination": "review_gate/simulation/Paper_01_AFH/configs/full.json",
+      "source": "Paper_01_AFH/configs/full.json",
+      "sha256": "f3220b88ebdd7067a6cca65cb4a8382245ff344d2f13ae6e579b737ce1e46a4c",
+      "git_blob_sha1": "cbff3ad44b41a6adfb167e01af746614565c67d0"
+    },
+    {
+      "destination": "review_gate/simulation/Paper_01_AFH/configs/pilot.json",
+      "source": "Paper_01_AFH/configs/pilot.json",
+      "sha256": "0f99419049a065a9e059c0917831acbf50217cd34c634a8ecc8cdd6bd0d17a3d",
+      "git_blob_sha1": "f2935ee2242f09fcba6b546242fecffe7c5e04f7"
+    },
+    {
+      "destination": "review_gate/simulation/Paper_01_AFH/configs/quick.json",
+      "source": "Paper_01_AFH/configs/quick.json",
+      "sha256": "3ca6caa9e2df881f1e313ef9a52001abd843f7631c0a78ac35ac111889c9e3d3",
+      "git_blob_sha1": "6f84ca70f7fb44ef15a5b71787e1f1602c47cd71"
+    },
+    {
+      "destination": "review_gate/simulation/Paper_01_AFH/configs/reference.json",
+      "source": "Paper_01_AFH/configs/reference.json",
+      "sha256": "736f78add465b6f938bfc45235cdcbcf42165ef9be1a3308dce18a114d7ac39f",
+      "git_blob_sha1": "d86518a026d97f07c1041230f72217e3cb7e6d5e"
+    },
+    {
+      "destination": "review_gate/simulation/Paper_01_AFH/configs/studies.json",
+      "source": "Paper_01_AFH/configs/studies.json",
+      "sha256": "7713a9d85733f5e53775ed39b960522584591cddf8abcccdcc8512fa3cd50438",
+      "git_blob_sha1": "4d14fd766a450c1a13613f9ee44f6eccac954a56"
+    },
+    {
+      "destination": "review_gate/simulation/Paper_01_AFH/data/fixtures/bridges_primary.npz",
+      "source": "Paper_01_AFH/data/fixtures/bridges_primary.npz",
+      "sha256": "d247110ffd61bbee0f81f01cc394d8971fb11eaa74061af31f304373b8a9eb5d",
+      "git_blob_sha1": "d8e14d0ec7a9fc761cec5baa89024f7ca74dda08"
+    },
+    {
+      "destination": "review_gate/simulation/Paper_01_AFH/data/fixtures/controller_s1.npz",
+      "source": "Paper_01_AFH/data/fixtures/controller_s1.npz",
+      "sha256": "dcbdc376bbdc684157041f5adf51b08f529c9d7b31eb99b1547609756c4d5905",
+      "git_blob_sha1": "3a12b85308bf603c8edec899f3e6a041535555c2"
+    },
+    {
+      "destination": "review_gate/simulation/Paper_01_AFH/data/fixtures/demo_21a_j0.npz",
+      "source": "Paper_01_AFH/data/fixtures/demo_21a_j0.npz",
+      "sha256": "a8a239fe27a2982e48a2c38fd5e87e9ad565876545d43ee1df8727eefe17c305",
+      "git_blob_sha1": "8ab020388760ed60e7049b70f3c6585ed1f9a94b"
+    },
+    {
+      "destination": "review_gate/simulation/Paper_01_AFH/data/fixtures/paper01_gfsk_ack_per.csv",
+      "source": "Paper_01_AFH/data/fixtures/paper01_gfsk_ack_per.csv",
+      "sha256": "d4715a451ab01ef3f924044e496ac7cc8ee110db74ef760a5eeb5f4b08fb6fe0",
+      "git_blob_sha1": "d5fcd7e64ff5eab01fe5a21a91f68ec093b18de7"
+    },
+    {
+      "destination": "review_gate/simulation/Paper_01_AFH/data/fixtures/paper01_gfsk_per.csv",
+      "source": "Paper_01_AFH/data/fixtures/paper01_gfsk_per.csv",
+      "sha256": "6e5f7b6f1c542091ff1373a3c1023b24ff4ff5b574dd2e156a711fa71609b46e",
+      "git_blob_sha1": "9b4b6171604fd0d2356d48a0b7687fa467bae9fc"
+    },
+    {
+      "destination": "review_gate/simulation/Paper_01_AFH/data/fixtures/static_choices.npz",
+      "source": "Paper_01_AFH/data/fixtures/static_choices.npz",
+      "sha256": "3df99b3d0506fbd1572eec4ec9527e7f0f82a8a659cfe418110eab53dcf062df",
+      "git_blob_sha1": "d191a5301ba523086b3d83db5ea0c562ef8bbb17"
+    },
+    {
+      "destination": "review_gate/simulation/Paper_01_AFH/results/stage23/23_radio.csv",
+      "source": "Paper_01_AFH/results/stage23/23_radio.csv",
+      "sha256": "6da18edb58920439deb8fa7e5597f5fd8a83166d747953df7f4c191d327e4bf1",
+      "git_blob_sha1": "8fcc3dba8f58296d653f9528e961e77d273eb1c6"
+    },
+    {
+      "destination": "review_gate/simulation/Paper_01_AFH/scripts/check_stage24_25.py",
+      "source": "Paper_01_AFH/scripts/check_stage24_25.py",
+      "sha256": "e3cba9e6b01ae6299f217c5cd7082d7491d2fbe705fc9683cdf904b902f96dcc",
+      "git_blob_sha1": "a60ca620662c397a20142d4aeac43f6b2a404a2d"
+    },
+    {
+      "destination": "review_gate/simulation/Paper_01_AFH/scripts/download_artifacts.py",
+      "source": "Paper_01_AFH/scripts/download_artifacts.py",
+      "sha256": "190a1491bcfc819ee4e4b0ae877b59e2bd8a5a68dbacb36c0d26c94fda6e00b9",
+      "git_blob_sha1": "4ff91eeefb61d9672f7d31ae2e4f2a3fa1114b50"
+    },
+    {
+      "destination": "review_gate/simulation/Paper_01_AFH/scripts/execute_notebooks.py",
+      "source": "Paper_01_AFH/scripts/execute_notebooks.py",
+      "sha256": "5bc736bde6023539ace5b9dceecc4858bea3d2ed9a98cf340a2c41fe21394aef",
+      "git_blob_sha1": "9541d5b233577c74e421e5bc32a519942f18cd84"
+    },
+    {
+      "destination": "review_gate/simulation/Paper_01_AFH/scripts/full_suite.py",
+      "source": "Paper_01_AFH/scripts/full_suite.py",
+      "sha256": "109db29b52b56e735d116640b8f2fdd97041502892aaf16c4fe99b9375e05a05",
+      "git_blob_sha1": "707ba7ef4e14358f8f3d3177645819f9d5ceb571"
+    },
+    {
+      "destination": "review_gate/simulation/Paper_01_AFH/scripts/reproduce_archives.py",
+      "source": "Paper_01_AFH/scripts/reproduce_archives.py",
+      "sha256": "c5e58ea33fa5a9ce0b11fdcbdbb03ed8f77933b1b1a2ce9ded0ffc0883e2aec6",
+      "git_blob_sha1": "84b3cf53d362e7355686d203548ebb8f7cd40335"
+    },
+    {
+      "destination": "review_gate/simulation/Paper_01_AFH/scripts/run_all.py",
+      "source": "Paper_01_AFH/scripts/run_all.py",
+      "sha256": "7838a3cdc82ddcc22568357fef946291be82646edf19bf98d9bf2d47cd568a73",
+      "git_blob_sha1": "6efece3b90a36e6e36728293aae5b57c6b39e75a"
+    },
+    {
+      "destination": "review_gate/simulation/Paper_01_AFH/scripts/stage23/analysis23.py",
+      "source": "Paper_01_AFH/scripts/stage23/analysis23.py",
+      "sha256": "4079cf436467c73b9dc317159c09cd9de90a99b72701644429e0da6a9363cbd1",
+      "git_blob_sha1": "319bcfd4529b20fe93805903a367adc86e5cb04c"
+    },
+    {
+      "destination": "review_gate/simulation/Paper_01_AFH/scripts/stage23/check23.py",
+      "source": "Paper_01_AFH/scripts/stage23/check23.py",
+      "sha256": "deed40de5dd3bb6ddaf8d7e519ca7c9bb69ef35f9c11859334598fd2026de68f",
+      "git_blob_sha1": "305b6fcfd52133b218e7dd07b470a5c0c8e7d8f3"
+    },
+    {
+      "destination": "review_gate/simulation/Paper_01_AFH/scripts/stage23/hops23.py",
+      "source": "Paper_01_AFH/scripts/stage23/hops23.py",
+      "sha256": "a4c298e0a8fc4630554711a3b029016b96a69f40801f1bd6145929e7449aa57f",
+      "git_blob_sha1": "a4a86de698c9efbda299e1c11f611c8068654c33"
+    },
+    {
+      "destination": "review_gate/simulation/Paper_01_AFH/scripts/stage23/plot23.py",
+      "source": "Paper_01_AFH/scripts/stage23/plot23.py",
+      "sha256": "6338a80d0c37a66fc39117080432ca292ec2898f4bc59533876e04a4bf98f668",
+      "git_blob_sha1": "db063a6f456326904d2635b97c39fda4b39fefc4"
+    },
+    {
+      "destination": "review_gate/simulation/Paper_01_AFH/scripts/stage23/protocol23.json",
+      "source": "Paper_01_AFH/scripts/stage23/protocol23.json",
+      "sha256": "26d8e3a8403b881560e0f706056b17ba0eefcfdfcfa1336b70c56f1b21cfb7f2",
+      "git_blob_sha1": "c7519cbe6b8499154cb99040062e6922870caf48"
+    },
+    {
+      "destination": "review_gate/simulation/Paper_01_AFH/scripts/stage23/run23.py",
+      "source": "Paper_01_AFH/scripts/stage23/run23.py",
+      "sha256": "a31c069cd0984c5c40a84c16a26d2491e14eb489fdfc1025fc3bb8c01eed6a8f",
+      "git_blob_sha1": "f829feb032c83b0ee6caae090cb0ec87b4056fd4"
+    },
+    {
+      "destination": "review_gate/simulation/Paper_01_AFH/scripts/stage24_25/erlang.py",
+      "source": "Paper_01_AFH/scripts/stage24_25/erlang.py",
+      "sha256": "0e0d2c54ea4bbbaa6fee00753b900fe97cf0387cc7000899f0df501c4a11c5a0",
+      "git_blob_sha1": "0581f131a49b8e350359abe9e9b6e69ab549627f"
+    },
+    {
+      "destination": "review_gate/simulation/Paper_01_AFH/scripts/stage24_25/evaluate.py",
+      "source": "Paper_01_AFH/scripts/stage24_25/evaluate.py",
+      "sha256": "88391069ef09f3d495ea997f252b3224172a6dc2716984805e6ac1b39d916a53",
+      "git_blob_sha1": "72eb6674ac12e775bf91beb89e1ebcbd905eb7e6"
+    },
+    {
+      "destination": "review_gate/simulation/Paper_01_AFH/scripts/stage24_25/models.py",
+      "source": "Paper_01_AFH/scripts/stage24_25/models.py",
+      "sha256": "058ce8716aa8650409a5147e0eb2281922aa25f303bbd81aa5ab80dbcf01d83e",
+      "git_blob_sha1": "d4993788867bd5d102c9ee4c34db908cc75fa333"
+    },
+    {
+      "destination": "review_gate/simulation/Paper_01_AFH/scripts/stage24_25/policy.py",
+      "source": "Paper_01_AFH/scripts/stage24_25/policy.py",
+      "sha256": "2aa12eb2bb15fb09a731f5f964e0f0831ff90a003fba0e34320aad4a994a031e",
+      "git_blob_sha1": "b35932fba74c1cf55be99698158dfd4843bd84d5"
+    },
+    {
+      "destination": "review_gate/simulation/Paper_01_AFH/scripts/stage24_25/protocol.json",
+      "source": "Paper_01_AFH/scripts/stage24_25/protocol.json",
+      "sha256": "e32ceff1f990886a52709fc9a2e7fb56e5c8d43f304899996e3620e9a94c6d2f",
+      "git_blob_sha1": "975412530e40f83bde8e35a8af51bdf76912838e"
+    },
+    {
+      "destination": "review_gate/simulation/Paper_01_AFH/scripts/stage24_25/report.py",
+      "source": "Paper_01_AFH/scripts/stage24_25/report.py",
+      "sha256": "358d110656e9455ad3fa57015a81ea4208a12df6b4888051d1249d14238772ca",
+      "git_blob_sha1": "2474d0a0bceea096edcfcde044b3b6722acaaf28"
+    },
+    {
+      "destination": "review_gate/simulation/Paper_01_AFH/scripts/stage24_25/run.py",
+      "source": "Paper_01_AFH/scripts/stage24_25/run.py",
+      "sha256": "f504f039c00622156ec71e1f399e1fadc53526cf9ffc0e1f750e92bee1799a9a",
+      "git_blob_sha1": "adccd78929632d78fa3e4a84fa1e794586a22eb7"
+    },
+    {
+      "destination": "review_gate/simulation/Paper_01_AFH/scripts/stage24_25/test_erlang.py",
+      "source": "Paper_01_AFH/scripts/stage24_25/test_erlang.py",
+      "sha256": "4faf19a9735f837cc551704b05e2f89925ae6bba16763d82766a727daa8c7ccf",
+      "git_blob_sha1": "d4cb3434a54da871ab8fba549645d8fa496eab3d"
+    },
+    {
+      "destination": "review_gate/simulation/Paper_01_AFH/scripts/stage24_25/test_policy.py",
+      "source": "Paper_01_AFH/scripts/stage24_25/test_policy.py",
+      "sha256": "ef8af6c85cb0f7e4317d6cfddbcdf9003296068d2e7bb16a50f9e53e9c2063d2",
+      "git_blob_sha1": "9ed0c045c58441fae6ad781ca1640aee5ed206a7"
+    },
+    {
+      "destination": "review_gate/simulation/Paper_01_AFH/scripts/stage24_25/test_traffic.py",
+      "source": "Paper_01_AFH/scripts/stage24_25/test_traffic.py",
+      "sha256": "4f2fbc35353d7c1c8ce61c4d7510ef308033a2919f00ff2547fd6b5f8c5db7be",
+      "git_blob_sha1": "42399ba87763b46fe453a93458996198d6e88a7d"
+    },
+    {
+      "destination": "review_gate/simulation/Paper_01_AFH/scripts/stage24_25/traffic.py",
+      "source": "Paper_01_AFH/scripts/stage24_25/traffic.py",
+      "sha256": "57e347546ef91a0d97c8594f3293db6e77c4fe1e7ed56c8c3c21054d76d5eec5",
+      "git_blob_sha1": "d7041664eb482d2975f0541475e9bd1e0e5b31d9"
+    },
+    {
+      "destination": "review_gate/simulation/Paper_01_AFH/scripts/stage26/check26.py",
+      "source": "Paper_01_AFH/scripts/stage26/check26.py",
+      "sha256": "5a3fb0fcdc5553bb3d55d9d50c2848125be769dfcf7a17a3c737588261021e49",
+      "git_blob_sha1": "c971d128084646b7b0ea0580a7706565673adfd1"
+    },
+    {
+      "destination": "review_gate/simulation/Paper_01_AFH/scripts/stage26/independent26.py",
+      "source": "Paper_01_AFH/scripts/stage26/independent26.py",
+      "sha256": "14731db9f35eb1a900561eb5910883bd8c5d54f037fb7393780e5e19895d296a",
+      "git_blob_sha1": "4fb04eb3590e1e5f80deb393e40f17c176cd23df"
+    },
+    {
+      "destination": "review_gate/simulation/Paper_01_AFH/scripts/stage26/plot26.py",
+      "source": "Paper_01_AFH/scripts/stage26/plot26.py",
+      "sha256": "c2ca4803d01ab35292ec00e0bf51864beb99034c984ecc6c4f12ad790df15370",
+      "git_blob_sha1": "c851f8353827183431d25b598fcbd0c95eac5565"
+    },
+    {
+      "destination": "review_gate/simulation/Paper_01_AFH/scripts/stage26/protocol.json",
+      "source": "Paper_01_AFH/scripts/stage26/protocol.json",
+      "sha256": "af7b0b2e4472950d876cc93b7561c387cd54aebdd245366ebcfaa7caf45a5d22",
+      "git_blob_sha1": "babe43a6c566d4562ad09c5c632b9260d443fce1"
+    },
+    {
+      "destination": "review_gate/simulation/Paper_01_AFH/scripts/stage26/report26.py",
+      "source": "Paper_01_AFH/scripts/stage26/report26.py",
+      "sha256": "c12be28a20962dc484cffc3076f91a4276005513c38af2b1f9ce1398177fd2a7",
+      "git_blob_sha1": "5d1b046eb44d2308f8cffb18ebbf13ade6ef0e7f"
+    },
+    {
+      "destination": "review_gate/simulation/Paper_01_AFH/scripts/stage26/run26.py",
+      "source": "Paper_01_AFH/scripts/stage26/run26.py",
+      "sha256": "00859f3621cca48552f255c2eb5bd9ef4f3a82e8688ca56b064b6418fec926fd",
+      "git_blob_sha1": "ef9657166979af90129d1fc03dede6f1676c2ed5"
+    },
+    {
+      "destination": "review_gate/simulation/Paper_01_AFH/scripts/stage26/study26.py",
+      "source": "Paper_01_AFH/scripts/stage26/study26.py",
+      "sha256": "ef2a1d1d70328ee7cf9d8740602e7d3fd91dbf5ac32941610ef22855ccea201c",
+      "git_blob_sha1": "fecb931350170379bd5de8812972eba9e306656c"
+    },
+    {
+      "destination": "review_gate/simulation/Paper_01_AFH/scripts/stage26/test26.py",
+      "source": "Paper_01_AFH/scripts/stage26/test26.py",
+      "sha256": "87907fbbb4594d014f87d77d506c082af56e100652ef98c7e97adebb67326a85",
+      "git_blob_sha1": "98350d8ca2d023f6bba350ed9aef26e7cbe70127"
+    },
+    {
+      "destination": "review_gate/simulation/Paper_01_AFH/scripts/verify_results.py",
+      "source": "Paper_01_AFH/scripts/verify_results.py",
+      "sha256": "f01c5bdfd5d226d672cfced1b7484e406cdc0d7da7976ab241db92769e0ef574",
+      "git_blob_sha1": "db413672ff1b273064981902100c249bb34027cb"
+    },
+    {
+      "destination": "review_gate/simulation/Paper_01_AFH/scripts/verify_wlan.py",
+      "source": "Paper_01_AFH/scripts/verify_wlan.py",
+      "sha256": "fe025567a270aa645e2702ffe80a3845b820b7ef325c68b608d677abcd8b620c",
+      "git_blob_sha1": "aa69981c7f396caa18c18019b1801db2e01d2cfb"
+    },
+    {
+      "destination": "review_gate/simulation/Paper_01_AFH/src/afh/__init__.py",
+      "source": "Paper_01_AFH/src/afh/__init__.py",
+      "sha256": "8205c8368d568209ded24d81c355da89f39fd776716dbd83aea71516e523163b",
+      "git_blob_sha1": "ae4590c5411bd34f38bf70568d0029ed82e6d9fa"
+    },
+    {
+      "destination": "review_gate/simulation/Paper_01_AFH/src/afh/audio.py",
+      "source": "Paper_01_AFH/src/afh/audio.py",
+      "sha256": "60c916ffad646af159b7c17f8f0f5262c5f6842409ff7c0671098d9b32fc27bb",
+      "git_blob_sha1": "71f80b2163e650fc9ce4ad2d61ac91995975c2b7"
+    },
+    {
+      "destination": "review_gate/simulation/Paper_01_AFH/src/afh/channel_selection.py",
+      "source": "Paper_01_AFH/src/afh/channel_selection.py",
+      "sha256": "1110040a37c9688fdfe916e50cb0f66f78ae7557afdb4ccb9272de56bd46441e",
+      "git_blob_sha1": "0425891195118d923e43c82832997d7342acf812"
+    },
+    {
+      "destination": "review_gate/simulation/Paper_01_AFH/src/afh/context.py",
+      "source": "Paper_01_AFH/src/afh/context.py",
+      "sha256": "2b8ef225c780626cb2670c0ed43f216fce240d99168b971ddc2d5411a8be31d4",
+      "git_blob_sha1": "2d2e90b4f240379a22f6f417e253c6de2be83177"
+    },
+    {
+      "destination": "review_gate/simulation/Paper_01_AFH/src/afh/controller.py",
+      "source": "Paper_01_AFH/src/afh/controller.py",
+      "sha256": "c878fc36ffb49fb6c7630ea3f0cfcd78d8767a1dd363ad58efcef5a42182a6db",
+      "git_blob_sha1": "b40b6442944a0965d80fc0ef61002642a2289733"
+    },
+    {
+      "destination": "review_gate/simulation/Paper_01_AFH/src/afh/interference.py",
+      "source": "Paper_01_AFH/src/afh/interference.py",
+      "sha256": "6cbf73081a79eef400b245a3d1b1e52a48ea0f820d0d12b4af5439e9752a2c64",
+      "git_blob_sha1": "4c2dd1eba2eca80df0364c150463ff7534489ba8"
+    },
+    {
+      "destination": "review_gate/simulation/Paper_01_AFH/src/afh/metrics.py",
+      "source": "Paper_01_AFH/src/afh/metrics.py",
+      "sha256": "e552154594277b64f6563c1980081f94c46bbb36f8925a97e39f5777be6e722b",
+      "git_blob_sha1": "05db98436b4de7d8930eac09788d9e201a660824"
+    },
+    {
+      "destination": "review_gate/simulation/Paper_01_AFH/src/afh/optimization.py",
+      "source": "Paper_01_AFH/src/afh/optimization.py",
+      "sha256": "d9d594eebeff78a6cc6fa685b2e29dca70ec566322cbfb032882a3fc50c440ed",
+      "git_blob_sha1": "2b169a2f1d6721156071803d4a6a473cac20e4a2"
+    },
+    {
+      "destination": "review_gate/simulation/Paper_01_AFH/src/afh/parity.py",
+      "source": "Paper_01_AFH/src/afh/parity.py",
+      "sha256": "38426dc46399ca978b3e8554a2dd59f3ad62b6f95e01a5f9c765e16031106355",
+      "git_blob_sha1": "9368b694b939147bcb17c72a6a76b92d005d988f"
+    },
+    {
+      "destination": "review_gate/simulation/Paper_01_AFH/src/afh/phy.py",
+      "source": "Paper_01_AFH/src/afh/phy.py",
+      "sha256": "f5a98e99f3ecdc4831706fe1aca1ed289e58970523ed3d23be99f40a9b75b406",
+      "git_blob_sha1": "c25c863937263e58fe5ce66efb715bcd1da3ab37"
+    },
+    {
+      "destination": "review_gate/simulation/Paper_01_AFH/src/afh/reliability.py",
+      "source": "Paper_01_AFH/src/afh/reliability.py",
+      "sha256": "b00147cf02e2503f7de59a52d691df1c08b6df7717c65d2da4c3b04d8bbb68a8",
+      "git_blob_sha1": "800c521b77d72d43f1303494dc7452a0fb7e05a4"
+    },
+    {
+      "destination": "review_gate/simulation/Paper_01_AFH/src/afh/simulation.py",
+      "source": "Paper_01_AFH/src/afh/simulation.py",
+      "sha256": "0fa527a6d135a620effe251469f08be8b93b7941defaad12bf89dae1bb0fb77d",
+      "git_blob_sha1": "a8fb0328fadbc05591a8961d0123ef8c1b16e624"
+    },
+    {
+      "destination": "review_gate/simulation/Paper_01_AFH/src/afh/validation.py",
+      "source": "Paper_01_AFH/src/afh/validation.py",
+      "sha256": "0188e0d125c02e7e15b17891c7917b9afafa2d5f08d9abc211c0680d23fe2594",
+      "git_blob_sha1": "ad7ae695f764f9dffb4da0aa5d0378aab659a93c"
+    },
+    {
+      "destination": "review_gate/simulation/Paper_01_AFH/src/afh/visualization.py",
+      "source": "Paper_01_AFH/src/afh/visualization.py",
+      "sha256": "8bc610738e63397d753a17a83f9abcbafe4ddd699f27e4f21cbc8cc707b47aa9",
+      "git_blob_sha1": "2df7c27eef8464d282423129fdbea9f98dc24d28"
+    },
+    {
+      "destination": "review_gate/wireless/pinned/channel_selection.py",
+      "source": "Paper_01_AFH/src/afh/channel_selection.py",
+      "sha256": "1110040a37c9688fdfe916e50cb0f66f78ae7557afdb4ccb9272de56bd46441e",
+      "git_blob_sha1": "0425891195118d923e43c82832997d7342acf812"
+    },
+    {
+      "destination": "review_gate/wireless/pinned/controller.py",
+      "source": "Paper_01_AFH/src/afh/controller.py",
+      "sha256": "c878fc36ffb49fb6c7630ea3f0cfcd78d8767a1dd363ad58efcef5a42182a6db",
+      "git_blob_sha1": "b40b6442944a0965d80fc0ef61002642a2289733"
+    },
+    {
+      "destination": "review_gate/wireless/pinned/interference.py",
+      "source": "Paper_01_AFH/src/afh/interference.py",
+      "sha256": "6cbf73081a79eef400b245a3d1b1e52a48ea0f820d0d12b4af5439e9752a2c64",
+      "git_blob_sha1": "4c2dd1eba2eca80df0364c150463ff7534489ba8"
+    },
+    {
+      "destination": "review_gate/wireless/pinned/paper01_gfsk_ack_per.csv",
+      "source": "Paper_01_AFH/data/fixtures/paper01_gfsk_ack_per.csv",
+      "sha256": "d4715a451ab01ef3f924044e496ac7cc8ee110db74ef760a5eeb5f4b08fb6fe0",
+      "git_blob_sha1": "d5fcd7e64ff5eab01fe5a21a91f68ec093b18de7"
+    },
+    {
+      "destination": "review_gate/wireless/pinned/paper01_gfsk_per.csv",
+      "source": "Paper_01_AFH/data/fixtures/paper01_gfsk_per.csv",
+      "sha256": "6e5f7b6f1c542091ff1373a3c1023b24ff4ff5b574dd2e156a711fa71609b46e",
+      "git_blob_sha1": "9b4b6171604fd0d2356d48a0b7687fa467bae9fc"
+    },
+    {
+      "destination": "review_gate/wireless/pinned/phy.py",
+      "source": "Paper_01_AFH/src/afh/phy.py",
+      "sha256": "f5a98e99f3ecdc4831706fe1aca1ed289e58970523ed3d23be99f40a9b75b406",
+      "git_blob_sha1": "c25c863937263e58fe5ce66efb715bcd1da3ab37"
+    },
+    {
+      "destination": "review_gate/wireless/pinned/pilot.json",
+      "source": "Paper_01_AFH/configs/pilot.json",
+      "sha256": "0f99419049a065a9e059c0917831acbf50217cd34c634a8ecc8cdd6bd0d17a3d",
+      "git_blob_sha1": "f2935ee2242f09fcba6b546242fecffe7c5e04f7"
+    },
+    {
+      "destination": "review_gate/wireless/pinned/reliability.py",
+      "source": "Paper_01_AFH/src/afh/reliability.py",
+      "sha256": "b00147cf02e2503f7de59a52d691df1c08b6df7717c65d2da4c3b04d8bbb68a8",
+      "git_blob_sha1": "800c521b77d72d43f1303494dc7452a0fb7e05a4"
+    },
+    {
+      "destination": "vic_review/stage26/blocks.csv",
+      "source": "Paper_01_AFH/results/stage26/blocks.csv",
+      "sha256": "d396b2e0bf0bf2700f4b931b1ca92d066f5db71928ec935ca1b6d2339e48be20",
+      "git_blob_sha1": "5aeb64ff55eedc80a2b38912b2ef0d872475aee4"
+    },
+    {
+      "destination": "vic_review/stage26/calibration.csv",
+      "source": "Paper_01_AFH/results/stage26/calibration.csv",
+      "sha256": "0f1576d240624738645adc3c394b93026a7922aca29a1c90a63d29e5ea5e513a",
+      "git_blob_sha1": "5a8a70b4b9394c1d0d5b194fdbe18ea8a1a4b830"
+    },
+    {
+      "destination": "vic_review/stage26/frozen_factors.json",
+      "source": "Paper_01_AFH/results/stage26/frozen_factors.json",
+      "sha256": "e5b690f9d17c055de055c14f23e8ffbddc78ab2981b5e76da3aaf5be5c899417",
+      "git_blob_sha1": "152448eb481629499c558263362bbdccc42d6535"
+    },
+    {
+      "destination": "vic_review/stage26/interaction.csv",
+      "source": "Paper_01_AFH/results/stage26/interaction.csv",
+      "sha256": "5446f9cfadff0306f2f6ac61ded8e2aa36549b28c74a31ee83f4189ef2a0c6b0",
+      "git_blob_sha1": "51e5cb8eb9d60278e64674f5c746a739bc036e50"
+    },
+    {
+      "destination": "vic_review/stage26/interaction_blocks.csv",
+      "source": "Paper_01_AFH/results/stage26/interaction_blocks.csv",
+      "sha256": "ac0299f55522c859a62e3f35cd10827ea83fa073fdfb130700dc086f1bbf13bf",
+      "git_blob_sha1": "d2990f0d48e035f9821ee8839ba92326199bfd87"
+    },
+    {
+      "destination": "vic_review/stage26/matched_balance.csv",
+      "source": "Paper_01_AFH/results/stage26/matched_balance.csv",
+      "sha256": "56fa0d4e4118a405fc4d4964ae32585be306cf060222df6303bc157348b08f99",
+      "git_blob_sha1": "82827835b1243b977b71a33c444d4745b4852923"
+    },
+    {
+      "destination": "vic_review/stage26/paired.csv",
+      "source": "Paper_01_AFH/results/stage26/paired.csv",
+      "sha256": "4bfe1653b1ade054ae974ec82e0310b0f07ca6b40d70551d564c30f704be5594",
+      "git_blob_sha1": "5219af8953df04b6f2bc1b73e5ba3abeb3f84d28"
+    },
+    {
+      "destination": "vic_review/stage26/per_link.csv",
+      "source": "Paper_01_AFH/results/stage26/per_link.csv",
+      "sha256": "9482f815afbaa531050709290f0c3d1be9c5a28631c8a9ac52c1dbe222b02a75",
+      "git_blob_sha1": "82f83861d9a9dfad233db82f4728cdd553421bc2"
+    },
+    {
+      "destination": "vic_review/stage26/plan.json",
+      "source": "Paper_01_AFH/results/stage26/plan.json",
+      "sha256": "f4612afbe7ad760e84359555123b1d7d13279c5d51524678d6eadc8ad95aa703",
+      "git_blob_sha1": "f586e1fbe33f6b909a4cc324d2d0f10dd60a92c6"
+    },
+    {
+      "destination": "vic_review/stage26/sessions.csv",
+      "source": "Paper_01_AFH/results/stage26/sessions.csv",
+      "sha256": "9f91dbfbf7c5a77981d314f96e1a5b08d38228b18826cd44b8178ad4369cb52a",
+      "git_blob_sha1": "0b07c540077ec57c8d559954559d8aa22b3be2b4"
+    },
+    {
+      "destination": "vic_review/stage26/summary.csv",
+      "source": "Paper_01_AFH/results/stage26/summary.csv",
+      "sha256": "4693fabf4c495923a5c7c71a679e348d7860c912bbd615970d743939aff0d6aa",
+      "git_blob_sha1": "16828fbf5677c5a02ac115b9fde1d0e6033190f0"
+    },
+    {
+      "destination": "vic_review/stage26/traffic.csv",
+      "source": "Paper_01_AFH/results/stage26/traffic.csv",
+      "sha256": "9525b73a4b893361ea7ecdfc0936cbc9890d3dc73408eed15ca5b3f668cd1300",
+      "git_blob_sha1": "bd7fde48c6e92dc158fcbbed5180539cda653749"
+    }
+  ]
+}

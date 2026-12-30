@@ -1,0 +1,61 @@
+{
+  "n_events_per_tau": 512,
+  "taus": [
+    250.0,
+    2000.0
+  ],
+  "channels": [
+    1,
+    4,
+    9,
+    14,
+    29
+  ],
+  "sequences": [
+    [
+      1,
+      4,
+      9,
+      14
+    ],
+    [
+      1,
+      14,
+      29,
+      14
+    ],
+    [
+      4,
+      4,
+      4,
+      4
+    ]
+  ],
+  "bank_shape": [
+    3,
+    592
+  ],
+  "bank_sha256": "fa2dd4ef7f2305474b7d5bece079ed0b186ea9161432032d33e60a4d92befe17",
+  "seed": 7918632,
+  "groups": [
+    {
+      "tau_us": 250.0,
+      "file": "direct_tau250.npz",
+      "sha256": "97acf2651fb0449f85ba057f12fddece4d1e3d7a03992f23800559392e797f75",
+      "end_on": 61,
+      "prior_on": 52,
+      "elapsed_s": 126.15408144100002
+    },
+    {
+      "tau_us": 2000.0,
+      "file": "direct_tau2000.npz",
+      "sha256": "07da5e56e808a58d428bba32dccf9c0171afba489823874665f60604ac69d233",
+      "end_on": 58,
+      "prior_on": 47,
+      "elapsed_s": 201.64275402299972
+    }
+  ],
+  "scope": "Independent complete shifted-path finite-bank shared/iid and iid random guarded-block DATA event trial; no full controller/ACK/hardware validation.",
+  "paired": "Common CTMC path and raw noises among block laws and across channels; different independent noise streams per subevent (disjoint time support); events independent. Bank weights equal. All potential attempts evaluated.",
+  "confidence": "Direct event-level exact pointwise Clopper-Pearson; paired shared minus iid-bank via two Bonferroni discordant CP intervals; no simultaneous claim."
+}

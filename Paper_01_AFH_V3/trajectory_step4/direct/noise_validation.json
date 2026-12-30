@@ -1,0 +1,8 @@
+{
+  "atom_covariance_max_abs": 1.1102230246251565e-16,
+  "atom_covariance_relative_fro": 4.027665984028302e-17,
+  "minimum_covariance_eigen": 0.9969901572607207,
+  "dynamic_combined_raw_fft_vs_polyphase_max_abs": 1.1221341429180947e-15,
+  "atom_bandwidth": 11,
+  "direct_schedule_sha256": "d8f1e803149e9a99a9256f11f29abd92cd85574b6c36217f958515077b6db35c"
+}

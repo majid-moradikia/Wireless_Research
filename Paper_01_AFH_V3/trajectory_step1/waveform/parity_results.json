@@ -1,0 +1,46 @@
+{
+  "seed": 614291,
+  "passed": true,
+  "actual_trajectories": 384,
+  "deterministic_masks": 6,
+  "channel_indices": [
+    0,
+    1,
+    3,
+    5,
+    8,
+    10,
+    14,
+    28,
+    29,
+    36
+  ],
+  "max_payload_jumps": 3,
+  "total_payload_jumps": 109,
+  "mask_times_us": [
+    -5.0,
+    565.0
+  ],
+  "sample_time_us": 0.125,
+  "full_waveform_parity_paths": 18,
+  "full_waveform_decisions_checked": 720,
+  "projection_decisions_checked": 15600,
+  "max_noise_projection_abs_error": 3.1328164639182667e-15,
+  "max_numpy_projection_abs_error": 0.0,
+  "max_delayed_filter_order_abs_error": 1.6504651808933464e-15,
+  "max_combined_waveform_boundary_abs_error": 2.5541162674452484e-15,
+  "fast_full_evaluator_total_seconds": 7.866436004638672,
+  "fft_phase_evaluator_total_seconds": 9.031864881515503,
+  "numpy_phase_first_batch_seconds": 0.9492831230163574,
+  "accelerated_C_available": true,
+  "adjacent_complex_boundary_covariance_full_on": -0.00011358982080550374,
+  "11_boundaries_apart_covariance": 0.0,
+  "original_input_hashes": {
+    "review_gate/wireless/legacy_evidence/paper01_gfsk.py": "0074a35d86e89b1902944a3a87a1a59b94cf8abfad1fd696e5c2218d3e01b75b",
+    "review_gate/wireless/pinned/phy.py": "f5a98e99f3ecdc4831706fe1aca1ed289e58970523ed3d23be99f40a9b75b406",
+    "review_gate/wireless/pinned/pilot.json": "0f99419049a065a9e059c0917831acbf50217cd34c634a8ecc8cdd6bd0d17a3d",
+    "review_gate/wireless/pinned/paper01_gfsk_per.csv": "6e5f7b6f1c542091ff1373a3c1023b24ff4ff5b574dd2e156a711fa71609b46e",
+    "review_gate/wireless/pinned/paper01_gfsk_ack_per.csv": "d4715a451ab01ef3f924044e496ac7cc8ee110db74ef760a5eeb5f4b08fb6fe0"
+  },
+  "runtime_seconds": 34.155097007751465
+}

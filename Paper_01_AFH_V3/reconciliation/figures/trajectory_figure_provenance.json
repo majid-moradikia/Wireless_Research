@@ -1,0 +1,16 @@
+{
+  "sample_index_zero_based": 329,
+  "source": "ctmc_tau250_x0.npz",
+  "selection": "first path with >=4 payload jumps and 0.12<=U<=0.55, otherwise >=3",
+  "tau_us": 250,
+  "p": 0.1,
+  "DATA_jumps": 4,
+  "U": 0.13528936571156863,
+  "admitted_fraction": 0.1352678571428571,
+  "forward_jumps_us": [
+    114.46207611952889,
+    144.92797708651275,
+    361.3854295594913,
+    406.6815733909858
+  ]
+}

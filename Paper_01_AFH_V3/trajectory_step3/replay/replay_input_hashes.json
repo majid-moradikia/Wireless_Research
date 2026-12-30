@@ -1,0 +1,66 @@
+{
+  "pinned Stage26 relevant source checks": {
+    "configs/pilot.json": {
+      "actual": "0f99419049a065a9e059c0917831acbf50217cd34c634a8ecc8cdd6bd0d17a3d",
+      "pinned": "0f99419049a065a9e059c0917831acbf50217cd34c634a8ecc8cdd6bd0d17a3d"
+    },
+    "data/fixtures/bridges_primary.npz": {
+      "actual": "d247110ffd61bbee0f81f01cc394d8971fb11eaa74061af31f304373b8a9eb5d",
+      "pinned": "d247110ffd61bbee0f81f01cc394d8971fb11eaa74061af31f304373b8a9eb5d"
+    },
+    "data/fixtures/paper01_gfsk_per.csv": {
+      "actual": "6e5f7b6f1c542091ff1373a3c1023b24ff4ff5b574dd2e156a711fa71609b46e",
+      "pinned": "6e5f7b6f1c542091ff1373a3c1023b24ff4ff5b574dd2e156a711fa71609b46e"
+    },
+    "data/fixtures/paper01_gfsk_ack_per.csv": {
+      "actual": "d4715a451ab01ef3f924044e496ac7cc8ee110db74ef760a5eeb5f4b08fb6fe0",
+      "pinned": "d4715a451ab01ef3f924044e496ac7cc8ee110db74ef760a5eeb5f4b08fb6fe0"
+    },
+    "scripts/stage24_25/models.py": {
+      "actual": "058ce8716aa8650409a5147e0eb2281922aa25f303bbd81aa5ab80dbcf01d83e",
+      "pinned": "058ce8716aa8650409a5147e0eb2281922aa25f303bbd81aa5ab80dbcf01d83e"
+    },
+    "scripts/stage24_25/policy.py": {
+      "actual": "2aa12eb2bb15fb09a731f5f964e0f0831ff90a003fba0e34320aad4a994a031e",
+      "pinned": "2aa12eb2bb15fb09a731f5f964e0f0831ff90a003fba0e34320aad4a994a031e"
+    },
+    "scripts/stage24_25/traffic.py": {
+      "actual": "57e347546ef91a0d97c8594f3293db6e77c4fe1e7ed56c8c3c21054d76d5eec5",
+      "pinned": "57e347546ef91a0d97c8594f3293db6e77c4fe1e7ed56c8c3c21054d76d5eec5"
+    },
+    "scripts/stage23/hops23.py": {
+      "actual": "a4c298e0a8fc4630554711a3b029016b96a69f40801f1bd6145929e7449aa57f",
+      "pinned": "a4c298e0a8fc4630554711a3b029016b96a69f40801f1bd6145929e7449aa57f"
+    },
+    "scripts/stage23/protocol23.json": {
+      "actual": "26d8e3a8403b881560e0f706056b17ba0eefcfdfcfa1336b70c56f1b21cfb7f2",
+      "pinned": "26d8e3a8403b881560e0f706056b17ba0eefcfdfcfa1336b70c56f1b21cfb7f2"
+    },
+    "src/afh/channel_selection.py": {
+      "actual": "1110040a37c9688fdfe916e50cb0f66f78ae7557afdb4ccb9272de56bd46441e",
+      "pinned": "1110040a37c9688fdfe916e50cb0f66f78ae7557afdb4ccb9272de56bd46441e"
+    },
+    "src/afh/optimization.py": {
+      "actual": "d9d594eebeff78a6cc6fa685b2e29dca70ec566322cbfb032882a3fc50c440ed",
+      "pinned": "d9d594eebeff78a6cc6fa685b2e29dca70ec566322cbfb032882a3fc50c440ed"
+    },
+    "src/afh/interference.py": {
+      "actual": "6cbf73081a79eef400b245a3d1b1e52a48ea0f820d0d12b4af5439e9752a2c64",
+      "pinned": "6cbf73081a79eef400b245a3d1b1e52a48ea0f820d0d12b4af5439e9752a2c64"
+    },
+    "src/afh/controller.py": {
+      "actual": "c878fc36ffb49fb6c7630ea3f0cfcd78d8767a1dd363ad58efcef5a42182a6db",
+      "pinned": "c878fc36ffb49fb6c7630ea3f0cfcd78d8767a1dd363ad58efcef5a42182a6db"
+    },
+    "scripts/stage26/protocol.json": {
+      "actual": "af7b0b2e4472950d876cc93b7561c387cd54aebdd245366ebcfaa7caf45a5d22",
+      "pinned": "af7b0b2e4472950d876cc93b7561c387cd54aebdd245366ebcfaa7caf45a5d22"
+    }
+  },
+  "Q files": {
+    "Q_tau250.npz": "5486ef402cbd89cf5148089d549c52652b40fd5df7c75ad8b0c518f4e6792887",
+    "Q_tau2000.npz": "1610cae51a0b2127398e5a576e22aab7dad9a09fe65cb4ffd588338a77126439",
+    "Q_tau8000.npz": "25d31dc02a4d723a7dd0401f92ee5f3c84ca2941ae801f9afe7d861e2d1bb8c9"
+  },
+  "historical parity": "Partial all-fsum old replay halted for runtime after five calibration CIDs at tau=2000 and all 32 path hashes; original_parity.log retained. Root independent 96/96 archive schedule hashes and exact guarded-fast vs pinned all-fsum decision parity recorded in trajectory_step3/direct/schedule_parity.json. No full old sweep reproduction claimed."
+}

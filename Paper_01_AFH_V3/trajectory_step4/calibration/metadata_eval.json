@@ -1,0 +1,90 @@
+{
+  "F_shape": [
+    3,
+    64,
+    4,
+    37,
+    2,
+    2
+  ],
+  "Q_shape": [
+    3,
+    64,
+    4,
+    37,
+    6
+  ],
+  "atom_high": 256,
+  "atom_low": 64,
+  "bank_id": 0,
+  "bank_label": "eval",
+  "blocks": 64,
+  "channels": 37,
+  "dynamic_high": 64,
+  "dynamic_low": 16,
+  "elapsed_s": 384.308269535999,
+  "file_hashes": {
+    "Q_eval_tau8000.npz": "fcf8e91fe2f9f12df67bb63c7361052a07509f810170e35ef5bca529513bc3ee",
+    "atom_eval.npz": "1b2b550685cfe4ca988c4adb5b0d9610d25f06db777952be7759750b7fbb0c93",
+    "dynamic_eval_tau8000.npz": "a96b4e9046a0ce2440e70e2267d431ddbb3fdb5e689a41fd49c3c04100cd044f"
+  },
+  "input_hashes": {
+    "review_gate/wireless/legacy_evidence/paper01_gfsk.py": "0074a35d86e89b1902944a3a87a1a59b94cf8abfad1fd696e5c2218d3e01b75b",
+    "review_gate/wireless/pinned/paper01_gfsk_ack_per.csv": "d4715a451ab01ef3f924044e496ac7cc8ee110db74ef760a5eeb5f4b08fb6fe0",
+    "review_gate/wireless/pinned/paper01_gfsk_per.csv": "6e5f7b6f1c542091ff1373a3c1023b24ff4ff5b574dd2e156a711fa71609b46e",
+    "review_gate/wireless/pinned/phy.py": "f5a98e99f3ecdc4831706fe1aca1ed289e58970523ed3d23be99f40a9b75b406",
+    "review_gate/wireless/pinned/pilot.json": "0f99419049a065a9e059c0917831acbf50217cd34c634a8ecc8cdd6bd0d17a3d"
+  },
+  "invisible_dynamic_paths": 7,
+  "master_seed": 98261234,
+  "max_actual_jumps": 4,
+  "nested_first_trials": true,
+  "no_coupling_channels": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36
+  ],
+  "origin": "frozen Stage3 project/detect/conditional path helpers; no receiver/source modifications",
+  "phase_quarters": [
+    1,
+    2,
+    3
+  ],
+  "seed_roles": {
+    "atoms": "[MASTER,3,bank_id,block,slot,0,0]",
+    "bits": "[MASTER,1,bank_id,block]",
+    "noise_dynamic": "[MASTER,3,bank_id,block,slot,tau,z]",
+    "path": "[MASTER,2,bank_id,block,slot,tau,z]"
+  },
+  "slots": 4,
+  "source_hashes": {
+    "trajectory_step3/calibration/bank_kernels.c": "fd58e7e51d13922e28e585d81d4be554829516209a41ede0cc2cb681ab9fac58",
+    "trajectory_step3/calibration/calibrate_bank.py": "085a9cc9ef20f72f18f52d3d92d82a2eb48554eb12dc38b84707c609f684c321",
+    "trajectory_step4/calibration/calibrate_step4.py": "d3de1a675cb34047613a81505f2281c2d396e0481e0a4655ebf2ff23c4f97284"
+  },
+  "tau_us": 8000,
+  "workers": 4
+}

@@ -1,0 +1,202 @@
+[
+  {
+    "channels": "all",
+    "stratum": "atom_OFF",
+    "resolution": "low",
+    "n_cells": 28416,
+    "zero_count": 23910,
+    "zero_pct": 84.14273648648648,
+    "trial_counts": [
+      64
+    ]
+  },
+  {
+    "channels": "all",
+    "stratum": "atom_OFF",
+    "resolution": "high",
+    "n_cells": 28416,
+    "zero_count": 23430,
+    "zero_pct": 82.4535472972973,
+    "trial_counts": [
+      256
+    ]
+  },
+  {
+    "channels": "all",
+    "stratum": "atom_ON",
+    "resolution": "low",
+    "n_cells": 28416,
+    "zero_count": 17263,
+    "zero_pct": 60.75098536036037,
+    "trial_counts": [
+      64
+    ]
+  },
+  {
+    "channels": "all",
+    "stratum": "atom_ON",
+    "resolution": "high",
+    "n_cells": 28416,
+    "zero_count": 17027,
+    "zero_pct": 59.92046734234234,
+    "trial_counts": [
+      256
+    ]
+  },
+  {
+    "channels": "all",
+    "stratum": "dynamic",
+    "resolution": "low",
+    "n_cells": 113664,
+    "zero_count": 69052,
+    "zero_pct": 60.75098536036037,
+    "trial_counts": [
+      16,
+      64
+    ]
+  },
+  {
+    "channels": "all",
+    "stratum": "dynamic",
+    "resolution": "high",
+    "n_cells": 113664,
+    "zero_count": 68108,
+    "zero_pct": 59.92046734234234,
+    "trial_counts": [
+      64,
+      256
+    ]
+  },
+  {
+    "channels": "coupled",
+    "stratum": "atom_OFF",
+    "resolution": "low",
+    "n_cells": 8448,
+    "zero_count": 7159,
+    "zero_pct": 84.74195075757575,
+    "trial_counts": [
+      64
+    ]
+  },
+  {
+    "channels": "coupled",
+    "stratum": "atom_OFF",
+    "resolution": "high",
+    "n_cells": 8448,
+    "zero_count": 6915,
+    "zero_pct": 81.85369318181817,
+    "trial_counts": [
+      256
+    ]
+  },
+  {
+    "channels": "coupled",
+    "stratum": "atom_ON",
+    "resolution": "low",
+    "n_cells": 8448,
+    "zero_count": 512,
+    "zero_pct": 6.0606060606060606,
+    "trial_counts": [
+      64
+    ]
+  },
+  {
+    "channels": "coupled",
+    "stratum": "atom_ON",
+    "resolution": "high",
+    "n_cells": 8448,
+    "zero_count": 512,
+    "zero_pct": 6.0606060606060606,
+    "trial_counts": [
+      256
+    ]
+  },
+  {
+    "channels": "coupled",
+    "stratum": "dynamic",
+    "resolution": "low",
+    "n_cells": 33792,
+    "zero_count": 2048,
+    "zero_pct": 6.0606060606060606,
+    "trial_counts": [
+      16
+    ]
+  },
+  {
+    "channels": "coupled",
+    "stratum": "dynamic",
+    "resolution": "high",
+    "n_cells": 33792,
+    "zero_count": 2048,
+    "zero_pct": 6.0606060606060606,
+    "trial_counts": [
+      64
+    ]
+  },
+  {
+    "channels": "uncoupled",
+    "stratum": "atom_OFF",
+    "resolution": "low",
+    "n_cells": 19968,
+    "zero_count": 16751,
+    "zero_pct": 83.88922275641025,
+    "trial_counts": [
+      64
+    ]
+  },
+  {
+    "channels": "uncoupled",
+    "stratum": "atom_OFF",
+    "resolution": "high",
+    "n_cells": 19968,
+    "zero_count": 16515,
+    "zero_pct": 82.70733173076923,
+    "trial_counts": [
+      256
+    ]
+  },
+  {
+    "channels": "uncoupled",
+    "stratum": "atom_ON",
+    "resolution": "low",
+    "n_cells": 19968,
+    "zero_count": 16751,
+    "zero_pct": 83.88922275641025,
+    "trial_counts": [
+      64
+    ]
+  },
+  {
+    "channels": "uncoupled",
+    "stratum": "atom_ON",
+    "resolution": "high",
+    "n_cells": 19968,
+    "zero_count": 16515,
+    "zero_pct": 82.70733173076923,
+    "trial_counts": [
+      256
+    ]
+  },
+  {
+    "channels": "uncoupled",
+    "stratum": "dynamic",
+    "resolution": "low",
+    "n_cells": 79872,
+    "zero_count": 67004,
+    "zero_pct": 83.88922275641025,
+    "trial_counts": [
+      64
+    ]
+  },
+  {
+    "channels": "uncoupled",
+    "stratum": "dynamic",
+    "resolution": "high",
+    "n_cells": 79872,
+    "zero_count": 66060,
+    "zero_pct": 82.70733173076923,
+    "trial_counts": [
+      256
+    ]
+  }
+]

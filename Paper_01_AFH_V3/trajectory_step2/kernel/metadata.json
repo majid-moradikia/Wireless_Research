@@ -1,0 +1,46 @@
+{
+  "p": 0.1,
+  "delta_us": 1000.0,
+  "support_us": 570.0,
+  "tail_us": 430.0,
+  "master_seed": 784331,
+  "fixed_block_seed": 84213,
+  "fixed_labels": [
+    "zero_run",
+    "alternating",
+    "seeded_random"
+  ],
+  "fixed_atom_trials": 2048,
+  "dynamic_trials_per_stratum": 512,
+  "iid_atom_source": {
+    "path": "trajectory_step1/endpoints/endpoint_calibration.csv",
+    "n": 32768,
+    "seed": 886539,
+    "counts_sha256": "ff430fd8a8e5a97e9d0eed9c8c0e19a1607e0969379d4c5e13657f7576252f0b",
+    "csv_sha256": "b5a02a117d4c327707680bb25bfe8a40bd3876bc4be9cafe1a7c604a2b93cd8a"
+  },
+  "component_count": 788,
+  "fixed_shape": [
+    3,
+    2,
+    9,
+    2,
+    2
+  ],
+  "iid_shape": [
+    3,
+    37,
+    2,
+    2
+  ],
+  "batch": 64,
+  "elapsed_s": 330.0310183649999,
+  "original_input_hashes": {
+    "review_gate/wireless/legacy_evidence/paper01_gfsk.py": "0074a35d86e89b1902944a3a87a1a59b94cf8abfad1fd696e5c2218d3e01b75b",
+    "review_gate/wireless/pinned/phy.py": "f5a98e99f3ecdc4831706fe1aca1ed289e58970523ed3d23be99f40a9b75b406",
+    "review_gate/wireless/pinned/pilot.json": "0f99419049a065a9e059c0917831acbf50217cd34c634a8ecc8cdd6bd0d17a3d",
+    "review_gate/wireless/pinned/paper01_gfsk_per.csv": "6e5f7b6f1c542091ff1373a3c1023b24ff4ff5b574dd2e156a711fa71609b46e",
+    "review_gate/wireless/pinned/paper01_gfsk_ack_per.csv": "d4715a451ab01ef3f924044e496ac7cc8ee110db74ef760a5eeb5f4b08fb6fe0"
+  },
+  "scope": "Discrete sampled actual CTMC conditional synthetic DATA receiver only; CP propagation per row or simultaneous over pre-specified component family; no zero-count smoothing; no policy/reliability/hardware claims."
+}

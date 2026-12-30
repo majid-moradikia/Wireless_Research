@@ -1,0 +1,110 @@
+{
+  "seed": 264891,
+  "n_per_sampler_per_stratum": 16384,
+  "n_strata": 12,
+  "independent_paths_per_sampler": 196608,
+  "moment_checks": 48,
+  "diagnostic_z_checks": 144,
+  "max_abs_z": 2.464394296514598,
+  "passed": true,
+  "strata": [
+    {
+      "tau_us": 250.0,
+      "start": 0,
+      "support_end": 0,
+      "exponential_proposals": 33666,
+      "uniformization_proposals": 86556,
+      "max_actual_jump_count": 6
+    },
+    {
+      "tau_us": 250.0,
+      "start": 0,
+      "support_end": 1,
+      "exponential_proposals": 42791,
+      "uniformization_proposals": 158432,
+      "max_actual_jump_count": 5
+    },
+    {
+      "tau_us": 250.0,
+      "start": 1,
+      "support_end": 0,
+      "exponential_proposals": 20325,
+      "uniformization_proposals": 65536,
+      "max_actual_jump_count": 5
+    },
+    {
+      "tau_us": 250.0,
+      "start": 1,
+      "support_end": 1,
+      "exponential_proposals": 227934,
+      "uniformization_proposals": 155868,
+      "max_actual_jump_count": 6
+    },
+    {
+      "tau_us": 2000.0,
+      "start": 0,
+      "support_end": 0,
+      "exponential_proposals": 160469,
+      "uniformization_proposals": 137504,
+      "max_actual_jump_count": 4
+    },
+    {
+      "tau_us": 2000.0,
+      "start": 0,
+      "support_end": 1,
+      "exponential_proposals": 21349,
+      "uniformization_proposals": 149108,
+      "max_actual_jump_count": 3
+    },
+    {
+      "tau_us": 2000.0,
+      "start": 1,
+      "support_end": 0,
+      "exponential_proposals": 19100,
+      "uniformization_proposals": 65536,
+      "max_actual_jump_count": 3
+    },
+    {
+      "tau_us": 2000.0,
+      "start": 1,
+      "support_end": 1,
+      "exponential_proposals": 1204680,
+      "uniformization_proposals": 148272,
+      "max_actual_jump_count": 4
+    },
+    {
+      "tau_us": 8000.0,
+      "start": 0,
+      "support_end": 0,
+      "exponential_proposals": 543131,
+      "uniformization_proposals": 143184,
+      "max_actual_jump_count": 2
+    },
+    {
+      "tau_us": 8000.0,
+      "start": 0,
+      "support_end": 1,
+      "exponential_proposals": 19452,
+      "uniformization_proposals": 148616,
+      "max_actual_jump_count": 3
+    },
+    {
+      "tau_us": 8000.0,
+      "start": 1,
+      "support_end": 0,
+      "exponential_proposals": 18909,
+      "uniformization_proposals": 65536,
+      "max_actual_jump_count": 3
+    },
+    {
+      "tau_us": 8000.0,
+      "start": 1,
+      "support_end": 1,
+      "exponential_proposals": 4607196,
+      "uniformization_proposals": 148976,
+      "max_actual_jump_count": 4
+    }
+  ],
+  "elapsed_s": 131.565545776999,
+  "note": "Same original samples; exact conditional variance from semigroup second moments replaces degenerate studentized standard errors that could be zero when no rare >minimum jump count was observed. Prespecified |z|<5 diagnostic is not a formal simultaneous test. Full deterministic regeneration via test_paths.py."
+}

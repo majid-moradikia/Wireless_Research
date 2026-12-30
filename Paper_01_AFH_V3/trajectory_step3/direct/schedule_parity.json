@@ -1,0 +1,18 @@
+{
+  "pass_all": true,
+  "old_tau_us": 2000,
+  "new_tau_us": 8000,
+  "uid": 1,
+  "phase": 1,
+  "archived_schedule_hashes": 96,
+  "guard_old_max_abs_diff": [
+    1.3877787807814457e-17,
+    1.3877787807814457e-17
+  ],
+  "guard_new_max_abs_diff": [
+    3.469446951953614e-18,
+    3.469446951953614e-18
+  ],
+  "all100_factor_exact_decision_parity": true,
+  "elapsed_s": 24.913590381000176
+}

@@ -1,0 +1,19 @@
+{
+  "scope": "primary Stage3 B5-R/8ms schedule mean stationary synthetic DATA deadline miss probability, NOT per window or hardware",
+  "sample_size": 64000,
+  "one_sided_alpha": 0.05,
+  "target_mean": 0.0001,
+  "master_seed": 612982201,
+  "batch_size": 128,
+  "policy": "B5-R",
+  "tau_us": 8000.0,
+  "p_busy": 0.1,
+  "sample_with_replacement": "uniform offered position from 7 fixed UIDs x3 fixed phase x32 fixed start x6000 events",
+  "schedule_sha256": "d8f1e803149e9a99a9256f11f29abd92cd85574b6c36217f958515077b6db35c",
+  "source_sha256": "cbe5a398f9c129cc92318f2d7e6a27305c557c5e1837037b8a528fd841c7ee05",
+  "rng_keys": "selection [MASTER,1], bits [MASTER,2,batch], CTMC [MASTER,3,batch], noise [MASTER,4,batch,slot]",
+  "stopping_rule": "exactly 64000 trials, no optional stopping; stop attempt loop after first DATA success only",
+  "comparison": "one frozen primary schedule, single 95% one-sided CP; no multiplicity issue",
+  "power_at_11ppm": 0.9653708291940626,
+  "accept_max_misses": 2
+}

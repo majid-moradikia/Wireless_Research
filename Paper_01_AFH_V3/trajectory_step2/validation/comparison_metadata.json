@@ -1,0 +1,18 @@
+{
+  "complete": true,
+  "missing_checkpoints": [],
+  "waveform_risk_rows": 36,
+  "joint_endpoint_rows": 72,
+  "gap_rows": 6,
+  "source_checkpoint_sha256": {
+    "fixed_tau250.npz": "5525b0b68037a81e5274920298b2cbc5ec770533609ac3baf7a5843d9152b024",
+    "iid_tau250.npz": "9eca25c0b9f1c2e596570c939e3d1c758e61d62f17a2c2542a11996eb2385d11",
+    "fixed_tau2000.npz": "b05575397cca70d7937def5183ec26d72e3dfd87ef143b12067c6527683a940b",
+    "iid_tau2000.npz": "3e1ee2e174c3f1a05e6d0f59d68c9a4f3b4e4c25bb5e8f20c89317fa74c0911b"
+  },
+  "risk_matrix_point_inside_direct_ci95": 36,
+  "risk_simultaneous_matrix_band_overlaps_marginal_direct_ci95": 36,
+  "endpoint_matrix_point_inside_direct_ci95": 68,
+  "endpoint_simultaneous_matrix_band_overlaps_marginal_direct_ci95": 70,
+  "confidence": "Matrix calibration CP family simultaneous 95% for component errors per predeclared 788 bound, propagated entrywise by monotonic products. Direct event CI marginal binomial CP95, paired-gap marginal 95%. Overlap is descriptive, not a null test or blanket simultaneous confidence statement."
+}

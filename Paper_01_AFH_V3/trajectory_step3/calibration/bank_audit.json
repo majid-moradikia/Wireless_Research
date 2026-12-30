@@ -1,0 +1,91 @@
+{
+  "pass_all": true,
+  "master_seed": 78802415,
+  "total_atom_paired_draws": 16384,
+  "total_dynamic_paths": 49152,
+  "total_unique_guarded_blocks": 64,
+  "Q_shape": [
+    2,
+    3,
+    3,
+    32,
+    4,
+    37,
+    6
+  ],
+  "F_shape": [
+    2,
+    3,
+    3,
+    32,
+    4,
+    37,
+    2,
+    2
+  ],
+  "active_channels": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "all_hashes_valid": true,
+  "all_counts_and_aliases_rebuilt_exactly": true,
+  "all_path_chronology_and_parity_valid": true,
+  "all_phase_P_and_F_coefficients_rebuilt_exactly": true,
+  "all_stratum_weights_valid": true,
+  "random_block_ones_fraction": 0.4992873733108108,
+  "pairwise_block_hamming_fraction_min_mean_max": [
+    0.4358108108108108,
+    0.5003443733912485,
+    0.5641891891891891
+  ],
+  "taus": [
+    {
+      "tau_us": 250,
+      "dynamic_paths": 16384,
+      "invisible_grid_actual_jumps": 1,
+      "max_actual_jumps": 5,
+      "max_F_minus_P": 1.1102230246251565e-16,
+      "max_F_row": 1.0,
+      "F_min": 0.0,
+      "Q_min": 0.0,
+      "Q_max": 1.0,
+      "phases": 3,
+      "matrices_per_tau": 28416
+    },
+    {
+      "tau_us": 2000,
+      "dynamic_paths": 16384,
+      "invisible_grid_actual_jumps": 2,
+      "max_actual_jumps": 4,
+      "max_F_minus_P": 1.1102230246251565e-16,
+      "max_F_row": 1.0,
+      "F_min": 0.0,
+      "Q_min": 0.0,
+      "Q_max": 1.0,
+      "phases": 3,
+      "matrices_per_tau": 28416
+    },
+    {
+      "tau_us": 8000,
+      "dynamic_paths": 16384,
+      "invisible_grid_actual_jumps": 4,
+      "max_actual_jumps": 4,
+      "max_F_minus_P": 1.1102230246251565e-16,
+      "max_F_row": 1.0,
+      "F_min": 0.0,
+      "Q_min": 0.0,
+      "Q_max": 1.0,
+      "phases": 3,
+      "matrices_per_tau": 28416
+    }
+  ]
+}

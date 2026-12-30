@@ -1,0 +1,17 @@
+{
+  "paths_per_initial_union": 128,
+  "parameter_grid_points": 1089,
+  "sequences": 3,
+  "block_laws": 2,
+  "parameter_box": [
+    0.06,
+    0.15,
+    1200.0,
+    3400.0
+  ],
+  "nominal_shared_first": 0.07859869875839597,
+  "nominal_iid_first": 0.0458213204628912,
+  "evaluated_worst_first_shared": 0.08361866299720308,
+  "upper_first_shared_split32": 0.08521745105409578,
+  "max_4560_step_envelope_proposal_weight": 1.3552273599068076
+}

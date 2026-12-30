@@ -1,0 +1,11 @@
+{
+  "R0": 0.9999999999999998,
+  "banded_vs_dense_draw_max_abs": 8.95090418262362e-16,
+  "bandwidth": 11,
+  "covariance_max_abs": 1.1102230246251565e-16,
+  "covariance_relative_fro": 4.027665984028302e-17,
+  "h_hash": "e2fbdd9ce399357f842d82a66a4676cda92c4b1104c829895d132d122a18c10d",
+  "min_covariance_eigenvalue": 0.9969901572607207,
+  "pass_all": true,
+  "scope": "train atom only, constant full support; dynamic and eval use frozen raw path/projector"
+}

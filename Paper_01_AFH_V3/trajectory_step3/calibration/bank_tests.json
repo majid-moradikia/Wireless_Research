@@ -1,0 +1,22 @@
+{
+  "seed": 640197,
+  "pass_all": true,
+  "phase_quarters": [
+    1,
+    2,
+    3
+  ],
+  "phase_link_budget_checks": 3,
+  "shifted_paths": 24,
+  "constant_paths": 2,
+  "paired_fft_packet_decisions": 2886,
+  "independent_combined_full_decisions": 777,
+  "max_boundary_error": 2.3525204118543076e-15,
+  "projection_c_bitwise_parity": true,
+  "projection_fft_max_diff": 2.2315206618374916e-15,
+  "uncoupled_skip_exact": true,
+  "seed_keys": 6464,
+  "seed_key_and_first_random_digest_uniqueness": true,
+  "tested_all_q_extremes": true,
+  "elapsed_s": 10.120153230000142
+}

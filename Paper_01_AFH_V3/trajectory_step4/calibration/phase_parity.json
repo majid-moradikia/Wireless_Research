@@ -1,0 +1,20 @@
+{
+  "C_polyphase_bitwise_parity": true,
+  "all_six_strata_and_all_37_channels_checked": true,
+  "elapsed_s": 25.238490010000532,
+  "independent_full_waveform_packet_decisions": 666,
+  "max_boundary_difference": 2.318213734067276e-15,
+  "max_fft_project_difference": 2.6668472207145996e-15,
+  "new_random_payload": true,
+  "paired_fft_phase_packet_decisions": 1110,
+  "pass_all": true,
+  "phase_link_budget_checks": 3,
+  "phase_quarters": [
+    1,
+    2,
+    3
+  ],
+  "tau_us": 8000,
+  "test_seed": 41810372,
+  "uncoupled_skip_exact": true
+}

@@ -1,0 +1,53 @@
+{
+  "exact_binomial_design": {
+    "n": 64000,
+    "alpha": 0.05,
+    "threshold": 0.0001,
+    "x_max_pass": 2,
+    "cp_upper_ppm": {
+      "0": 46.807221282114256,
+      "1": 74.12071511929105,
+      "2": 98.36847394971687,
+      "3": 121.14638402058262,
+      "4": 143.01797646479275,
+      "5": 164.25909549066637,
+      "6": 185.02898635469535,
+      "7": 205.4294105504296,
+      "8": 225.5300637379591,
+      "9": 245.3811517943274
+    },
+    "exact_type_I_at_threshold": 0.04631673052011525,
+    "power_p_11ppm": 0.9653708291940626,
+    "numerical_max_noncoverage_on_grid": 0.04987553912152627,
+    "noncoverage_bound": 0.05,
+    "sample_size_fixed": true
+  },
+  "covariance_shortcut": {
+    "mask_count": 4,
+    "bandwidth": 10,
+    "support_samples": 4561,
+    "selected_dense_cov_max_abs_errors": [
+      8.673617379884035e-19,
+      8.998878031629687e-18,
+      8.998878031629687e-18,
+      8.998878031629687e-18
+    ],
+    "atom_cholesky_max_abs_error": 1.1102230246251565e-16,
+    "atom_band_matvec_max_abs_error": 1.3334236103572998e-15,
+    "combined_raw_vs_legacy_fft_max_abs_error": 1.4541908674370035e-15,
+    "combined_drive_reconstruction_abs_error": 4.577566798522237e-16,
+    "atom_gaussian_trials": 32768,
+    "cov_standardized_max": 1.5722506085635737,
+    "pseudo_cov_standardized_max": 2.3751814914236276,
+    "mean_z_max": 1.4644474982126274
+  },
+  "synthetic_pruning": {
+    "n": 200000,
+    "exact": 0.04754972240815561,
+    "empirical": 0.04744,
+    "z": -0.23057657259738173,
+    "full_count": 9488,
+    "pruned_count": 9488,
+    "exact_pairwise_parity": true
+  }
+}
