@@ -1,7 +1,7 @@
 """Outcome-agnostic, frozen-position paired overhead diagnostics and validation.
 Seed/n fixed prior to reading results. Not policy optimization or rare-event validation."""
 from joint_kernel import *
-from scipy.stats import beta
+import feedback_intervals
 import sys,time
 sys.path.insert(0,str(ROOT/'trajectory_step3/replay'))
 import common as cc
@@ -55,22 +55,31 @@ def run():
     (HERE/'frozen_position_summary.json').write_text(json.dumps(dict(n=N,seed=SEED,metrics=METRICS,rows=rows,contrasts_vs_B5R_combined_alpha_05=pairs),indent=2)+'\n')
     print('finished',time.monotonic()-t)
 def direct_summary():
-    f=np.load(HERE/'direct_joint_trials.npz');out=f['outcomes']; rr=[]
-    cmax=np.zeros(6);zmax=np.zeros(6)
-    for case,sc,ia in np.ndindex(out.shape[:3]):
-        phase=f['phases'][case]-1;hop=f['cases'][case:case+1];a=ALPHAS[ia]
-        blocks=metrics(marked_parts(sc,phase,a),hop,return_blocks=True)[0]
-        model=blocks.mean(0);se_model=blocks.std(0,ddof=1)/np.sqrt(len(blocks))
-        x=out[case,sc,ia];n=len(x);d=x.mean(0);se_direct=x.std(0,ddof=1)/np.sqrt(n)
-        ci=np.column_stack((d-1.96*se_direct,d+1.96*se_direct))
-        for k in (0,1,5):
-            v=int(x[:,k].sum())
-            ci[k]=[beta.ppf(.025,v,n-v+1) if v>0 else 0.,beta.ppf(.975,v+1,n-v) if v<n else 1.]
-        cmax=np.maximum(cmax,abs(model-d));z=np.divide(abs(model-d),np.sqrt(se_model**2+se_direct**2),out=np.zeros(6),where=se_model+se_direct>0)
-        zmax=np.maximum(zmax,z)
-        rr.append(dict(case=case,scenario=SCENARIOS[sc],alpha=a,model=model.tolist(),model_block_se=se_model.tolist(),direct=d.tolist(),direct_se=se_direct.tolist(),direct_marginal_ci95=ci.tolist(),z_combined_descriptive=z.tolist()))
-    (HERE/'direct_joint_summary.json').write_text(json.dumps(dict(metrics=METRICS,max_abs_error=cmax.tolist(),max_z_descriptive=zmax.tolist(),rows=rr),indent=2)+'\n')
-    print('direct max abs',cmax,'max standardized descriptive',zmax)
+    """Recompute the direct-trial summary in a disposable full-evidence copy."""
+    rows = []
+    n = feedback_intervals.TRIALS
+    with np.load(HERE / "direct_joint_trials.npz", allow_pickle=False) as f:
+        out = f["outcomes"]
+        if out.shape != (3, 4, 3, n, 6) or tuple(METRICS) != feedback_intervals.METRICS:
+            raise ValueError("Unexpected direct trial layout")
+        np.testing.assert_array_equal(f["scenarios"], SCENARIOS)
+        np.testing.assert_array_equal(f["alphas"], ALPHAS)
+        for case, sc, ia in np.ndindex(out.shape[:3]):
+            phase = f["phases"][case] - 1
+            hop = f["cases"][case:case+1]
+            a = ALPHAS[ia]
+            blocks = metrics(marked_parts(sc, phase, a), hop, return_blocks=True)[0]
+            x = out[case, sc, ia]
+            rows.append(dict(case=case, scenario=SCENARIOS[sc], alpha=a,
+                             model=blocks.mean(0).tolist(),
+                             model_block_se=(blocks.std(0, ddof=1)/np.sqrt(len(blocks))).tolist(),
+                             direct=x.mean(0).tolist(),
+                             direct_se=(x.std(0, ddof=1)/np.sqrt(n)).tolist()))
+    report = feedback_intervals.summarize(rows, n)
+    # Keep both the frozen evidence and the public reconstruction intact.
+    destination = HERE / "direct_joint_summary_replay_v2.json"
+    feedback_intervals.write_new(report, destination)
+    print("Direct max abs", report["max_abs_error"], "saved", destination.name)
 if __name__=='__main__':
     if '--direct' in sys.argv:direct_summary()
     else:run()

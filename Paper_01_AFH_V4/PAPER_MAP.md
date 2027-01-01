@@ -11,7 +11,7 @@ This index follows the reviewed 28-page V4 manuscript, **Correlation-Aware Adapt
 | Fig. 1 — CIS event/subevent timing and response example | [Exact PDF (preserved V3 path)](../Paper_01_AFH_V3/reconciliation/figures/Bluetooth_CIS_Transport_Figure.pdf) | [Forward waveform](trajectory_step1/waveform/trajectory_phy.py), [response receiver](v4_recovery/bidirectional/receiver.py) |
 | Fig. 2 — Smartphone/earbud coexistence model | [Exact PDF (preserved V3 path)](../Paper_01_AFH_V3/reconciliation/figures/Bluetooth_WiFi_Interference_System_Model.pdf) | [Forward receiver](trajectory_step1/waveform/trajectory_phy.py), [forward kernel](trajectory_step2/kernel/trajectory_kernel.py), [reverse receiver](v4_recovery/bidirectional/receiver.py) |
 | Fig. 3 — Sampled trajectory and gated variance | [PDF](reconciliation/figures/Fig_Trajectory_PER_Model.pdf) | [Trajectory PHY](trajectory_step1/waveform/trajectory_phy.py), [waveform test](trajectory_step1/waveform/test_trajectory_phy.py) |
-| Fig. 4 — Primary matched-cost AFH comparison | [PDF](reconciliation/figures/Fig_Step3_Matched_AFH_Replay.pdf) | [Summary by correlation time](trajectory_step3/replay/summary_all_taus.csv), [paired comparisons](trajectory_step3/replay/paired_all_taus.csv), [replay helper](trajectory_step3/replay/common.py) |
+| Fig. 4 — Primary matched-cost AFH comparison | [PDF](reconciliation/figures/Fig_Step3_Matched_AFH_Replay.pdf) | [Summary by correlation time](trajectory_step3/replay/summary_all_taus.csv), [paired history intervals](trajectory_step3/replay/paired_all_taus.csv), [replay helper](trajectory_step3/replay/common.py), preserved V3 [driver](../Paper_01_AFH_V3/trajectory_step3/replay/run_replay.py), [history and crossed intervals](../Paper_01_AFH_V3/trajectory_step3/deliverables/figure_data.csv) and [plot](../Paper_01_AFH_V3/trajectory_step3/deliverables/make_figure.py) |
 | Fig. 5 — Calibration sensitivity and independent direct mean validation | [PDF](reconciliation/figures/Fig_Step4_Calibration_Robustness.pdf) | [Figure data](reconciliation/figures/Fig_Step4_Calibration_Robustness_data.csv), [paired calibration](trajectory_step4/replay/paired_all.csv), [stationary predictions](trajectory_step4/direct/stationary_prediction.json), [direct trial](trajectory_step4/direct/direct_primary_result.json) |
 | Fig. 6 — Exhaustive static-map diagnostics and same-map forecast error | [PDF](v4_recovery/evaluation/Fig_V4_Static_Recovery.pdf) | [Static replay](v4_recovery/evaluation/static_replay.py), [coverage](v4_recovery/evaluation/static_summary.csv), [same-map pairs](v4_recovery/evaluation/static_same_map_replay.csv), [MAE](v4_recovery/evaluation/static_same_map_mae.json), [remapping example](v4_recovery/evaluation/remap.json) |
 | Fig. 7 — Adaptive regimes and operating costs | [PDF](v4_recovery/evaluation/Fig_V4_Adaptive_Recovery.pdf) | [Adaptive replay](v4_recovery/evaluation/adaptive_recovery.py), [scenario summary](v4_recovery/evaluation/adaptive_summary.csv), [contrasts](v4_recovery/evaluation/adaptive_contrasts.csv) |
@@ -29,6 +29,14 @@ Figures 6–8 can be regenerated from public CSVs using [plot_recovery.py](v4_re
 | Table III — Frozen-position delivery/confirmation feedback comparison | [Frozen-position summary](v4_recovery/bidirectional/frozen_position_summary.json), [feedback evaluator](v4_recovery/bidirectional/evaluate_feedback.py), [response validation](v4_recovery/bidirectional/response_kernel_validation.json); separate direct waveform check: [direct joint summary](v4_recovery/bidirectional/direct_joint_summary.json). |
 
 ## Scientific analysis and validation
+
+### Review supplements
+
+- **Figure 6** uses six displayed curves and seven selectors for the 97-pair union. See the [original protocol](v4_recovery/evaluation/protocol_original.json) and [post-results clarification](v4_recovery/evaluation/protocol.json).
+- **Observation delay** is a within-policy comparison across scenarios. The [32 pairs](v4_recovery/evaluation/activation_v1/observation_delay_pairs.csv) and [inclusive activation counts and interval](v4_recovery/evaluation/activation_v1/activation_diagnostics.json) supplement the frozen tables. The original `lag_gate_total` excludes the last transition.
+- **Direct feedback** retains the [original summary](v4_recovery/bidirectional/direct_joint_summary.json). Use [version 2](v4_recovery/bidirectional/direct_joint_summary_v2.json) for bounded count intervals and explicit zero-variance flags. The separate [Table III estimates](v4_recovery/bidirectional/frozen_position_summary.json) are unchanged.
+
+### Implementation index
 
 | Manuscript topic | Implementation and supporting evidence |
 |---|---|

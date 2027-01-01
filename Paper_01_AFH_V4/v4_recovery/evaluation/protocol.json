@@ -1,6 +1,11 @@
 {
   "scope": "V4 forward-only recovery, all results computed with V3 trajectory-gated synthetic DATA receiver. Do not mix with legacy scalar bridge or reverse-link calibration.",
-  "frozen_before_results": true,
+  "frozen_before_results": false,
+  "revision": {
+    "original": "protocol_original.json",
+    "baseline_commit": "0b42b3ca22c29a618e0f3f06044e8f4a3e8d04ee",
+    "reason": "Post-results clarification of the seven selectors already executed. The original list omitted B1-K36. No policy, parameter, data or selection rule changed."
+  },
   "nominal": {
     "p": 0.1,
     "tau_us": 2000,
@@ -29,10 +34,15 @@
     "B1",
     "B2",
     "B3",
+    "B1-K36",
     "B2-K36",
     "B3-K36"
   ],
-  "static_decisions": "train bank only, full map preferred if model forecast passes, otherwise lowest risk available allowed reduced map, enabled-tuple order on exact ties, unavailable if none passes. Evaluate common chronological model separately on independently generated held bank for all starts. No claim of measured pass or simultaneous confidence.",
+  "static_figure": {
+    "panel_a": ["B0", "B1", "B2", "B3", "B2-K36", "B3-K36"],
+    "panel_b": "Union of distinct available (start, map) pairs from all seven policies at H=50 over 32 starts with the external gate enabled."
+  },
+  "static_decisions": "B0 always uses the full map. B1, B2 and B3 prefer the full map if it passes, then use their respective reduced choice if feasible, otherwise unavailable. B1 uses the marginal choice with RF-reset feasibility. B2 and B3 minimize RF-reset and ordered risk respectively. The three K36 controls always use their reduced choices without a feasibility screen. All selections use training only. Evaluate the common chronological model separately on the held bank. No claim of measured pass or simultaneous confidence.",
   "calibration": {
     "blocks_per_bank": 32,
     "train_atom": 64,

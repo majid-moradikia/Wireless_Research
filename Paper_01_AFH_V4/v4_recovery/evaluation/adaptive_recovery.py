@@ -9,6 +9,7 @@ from static_replay import *
 from afh.controller import regimes
 from afh.optimization import BANK,marginal_index
 from common import policy
+import activation_diagnostics as diagnostics
 N=6000;H=50;L=5;W=N//H;J=32
 SEED=41052399;E=np.arange(N);TICKS=np.arange(0,N,H);IDX=(STARTS[:,None]+E)%MOD
 SCENARIOS=('S0','S1','S2','low_p','high_p','short_tau','long_tau','fade_error','switch_current','switch_delayed','high_load')
@@ -42,8 +43,8 @@ def calibrate_cost(fo):
 def gates():
  base=(regimes(N)&1).astype(np.uint8);out={}
  for k in range(3):out[f'S{k}']=np.broadcast_to(base[k],(J,N)).copy()
- shift=np.array([np.random.default_rng(np.random.SeedSequence([SEED,j,2501])).integers(0,200)for j in range(J)])
- s=np.stack([base[2,(E+int(k))%200] for k in shift])
+ s,shift=diagnostics.switching_gates(base[2],J,SEED)
+ # The observation delay affects what the controller sees, never the actual gate.
  for x in ('low_p','high_p','short_tau','long_tau','fade_error','high_load'):out[x]=out['S0'].copy()
  out['switch_current']=s;out['switch_delayed']=s.copy();out['switch_delayed_obs']=s[:,np.maximum(E-50,0)]
  np.savez_compressed(HERE/'gate_labels.npz',**out,phase_advance=shift)
@@ -128,6 +129,9 @@ def statify():
  for r,case in enumerate(SCENARIOS):
   name='high_load'if case=='high_load'else 'nominal';q,p,tau=actual[name];gate=g[case]
   st=np.where(gate[...,None]>0,hs[name],0)
+  # Keep the original half-open diagnostic for comparison. The inclusive
+  # flag counts switches through the actual activation at event n+L.
+  before,through=diagnostics.lag_flags(gate,TICKS,L)
   for j in range(J):
    for k,pol in enumerate(POLICIES):
     a=schedules[r,k,j];ch=plan[a,IDX[j]];risk=paired_q_risk(ch,st[j],q)
@@ -144,7 +148,8 @@ def statify():
      true_train=fo['nominal']['event'][gate[j],1,a,IDX[j]][L:L+119*H].reshape(119,H).mean(-1)
      toggled=int(((cf<=EPS)!=(true_train<=EPS)).sum())
     else:toggled=-1
-    rows.append(dict(case=case,policy=pol,j=j,risk_ppm=float(risk.mean()*1e6),stationary_ppm=float(stat.mean()*1e6),held_windows_exceed=int((rwin>EPS).sum()),stationary_windows_exceed=int((swin>EPS).sum()),complete=119,gate_changes_in_window=int((win_g.min(-1)!=win_g.max(-1)).sum()),lag_gate_change=int(np.sum(np.any(np.diff(gate[j,TICKS[:,None]+np.arange(L)],axis=1)!=0,axis=1))),classification_toggles=toggled,n_completed_restores=len(restores),restore_delay_median_events=float(np.median(restores))if restores else np.nan,restore_delay_sum_events=int(sum(restores)),restore_delays=';'.join(map(str,restores)),actual_external_enabled=float(gate[j].mean()),**m))
+    rows.append(dict(case=case,policy=pol,j=j,risk_ppm=float(risk.mean()*1e6),stationary_ppm=float(stat.mean()*1e6),held_windows_exceed=int((rwin>EPS).sum()),stationary_windows_exceed=int((swin>EPS).sum()),complete=119,gate_changes_in_window=int((win_g.min(-1)!=win_g.max(-1)).sum()),lag_gate_change=int(before[j].sum()),classification_toggles=toggled,n_completed_restores=len(restores),restore_delay_median_events=float(np.median(restores))if restores else np.nan,restore_delay_sum_events=int(sum(restores)),restore_delays=';'.join(map(str,restores)),actual_external_enabled=float(gate[j].mean()),**m))
+    rows[-1]["lag_gate_change_through_activation"]=int(through[j].sum())
    if j==0:
     # Audit direct per-slot held conditional risk against alternative pair contraction.
     ch=plan[schedules[r,0,j],IDX[j]];pair=C.importlib if False else None
@@ -160,8 +165,20 @@ def statify():
    a=sub[sub.policy==pol].sort_values('j');mean=a.risk_ppm.mean();x=base.risk_ppm.to_numpy()-a.risk_ppm.to_numpy();se=x.std(ddof=1)/np.sqrt(J);half=float(student_t.ppf(.975,J-1)*se)
    delays=[int(z)for ds in a.restore_delays.fillna('') for z in ds.split(';') if z]
    summary.append(dict(case=case,policy=pol,n_histories=len(a),mean_risk_ppm=float(mean),mean_stationary_ppm=float(a.stationary_ppm.mean()),mean_exclusion=float(a.exclusion.mean()),mean_changes=float(a.changes.mean()),guard_holds_total=int(a.guard_holds.sum()),fallbacks_total=int(a.fallbacks.sum()),held_windows_exceed=int(a.held_windows_exceed.sum()),n_complete=int(a.complete.sum()),completed_restores=len(delays),median_completed_restore_delay_ms=float(np.median(delays)*10)if delays else np.nan,censored=int(a.censored.sum()),gate_windows_total=int(a.gate_changes_in_window.sum()),lag_gate_total=int(a.lag_gate_change.sum()),classification_toggles=int(a.classification_toggles.sum())if a.classification_toggles.min()>=0 else np.nan))
+   # The legacy restoration count includes only returns with a measured
+   # qualifying delay. All physical returns can be counted on active maps.
+   active=schedules[SCENARIOS.index(case),POLICIES.index(pol)]
+   summary[-1].update(
+       lag_gate_total_through_activation=int(a.lag_gate_change_through_activation.sum()),
+       completed_qualifying_restores=len(delays),
+       all_returns_to_full=int(((active[:,:-1]>0)&(active[:,1:]==0)).sum()),
+       sessions_ending_reduced=int(a.censored.sum()))
    if pol!='B5-R':delta.append(dict(case=case,comparison=f'B5-R minus {pol}',delta_ppm=float(x.mean()),history_only_lo=float(x.mean()-half),history_only_hi=float(x.mean()+half),exclusion_gap_pp=float(100*(base.exclusion.mean()-a.exclusion.mean())),change_gap_per_min=float(base.changes.mean()-a.changes.mean())))
  pd.DataFrame(summary).to_csv(HERE/'adaptive_summary.csv',index=False);pd.DataFrame(delta).to_csv(HERE/'adaptive_contrasts.csv',index=False)
+ # Keep rerun outputs separate from the published 32-pair supplement.
+ paired_dir=HERE/'runs'/f'activation_v1_{time.time_ns()}'
+ diagnostics.export(HERE/'adaptive_summary.csv',paired_dir,HERE/'adaptive_sessions.csv')
+ print('Activation and paired observation-delay results',paired_dir,flush=True)
  print(pd.DataFrame(summary).to_string(index=False),flush=True)
  print('COMPLETE',round(time.monotonic()-t0,1),flush=True)
 if __name__=='__main__':statify()

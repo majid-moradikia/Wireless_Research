@@ -1,13 +1,19 @@
 from pathlib import Path
-import sys, io, csv, json, zipfile, hashlib, os, time
+import sys, io, csv, json, hashlib, time, os
 import numpy as np
 from scipy.io import wavfile
+if __package__:
+    from .lc3_provenance import ARCHIVE_SHA256, verified_archive, decoder_provenance
+else:
+    from lc3_provenance import ARCHIVE_SHA256, verified_archive, decoder_provenance
 HERE=Path(__file__).resolve().parent; ROOT=HERE.parents[1]
 sys.path.insert(0,str(ROOT/'trajectory_step3/replay'))
 import common as C
 sys.path.insert(0,str(ROOT/'review_gate/simulation/Paper_01_AFH/src'))
 from afh.audio import NativeLC3, distortion
-ARC=HERE/'local_archive/Wireless_research/Paper01_Stage22_Audio_Evaluation_Results_v1.zip'
+DEFAULT_ARCHIVE = HERE/'local_archive/Wireless_research/Paper01_Stage22_Audio_Evaluation_Results_v1.zip'
+# Read authorized material in place, keeping the same digest check for both paths.
+ARC = Path(os.environ.get('PAPER01_STAGE22_ARCHIVE', DEFAULT_ARCHIVE))
 PREFIX='Stage22_LC3_Audio_Evaluation_v1/'
 SCH=ROOT/'trajectory_step3/replay/tau8000/schedules.npz'
 BANK=ROOT/'trajectory_step4/calibration/Q_eval_tau8000.npz'
@@ -18,9 +24,12 @@ def sha(data): return hashlib.sha256(data).hexdigest()
 def rowmul(a,m): return np.einsum('...i,...ij->...j',a,m,optimize=False)
 def colmul(m,a): return np.einsum('...ij,...j->...i',m,a,optimize=False)
 def codec_inputs():
-    meta={}; packets={}; clean={}; refs={}
-    codec=NativeLC3()
-    with zipfile.ZipFile(ARC) as z:
+    """Verify source and native decoder before the first packet is decoded."""
+    meta={}; packets={}; clean={}
+    with verified_archive(ARC) as z:
+        codec = NativeLC3()
+        provenance = decoder_provenance(codec)
+        provenance["archive_sha256"] = ARCHIVE_SHA256
         for row in csv.DictReader(io.StringIO(z.read(PREFIX+'results/codec.csv').decode())):
             c=row['clip']; f=PREFIX+'results/audio/'+c+'/'
             raw=z.read(f+'original.wav')
@@ -38,7 +47,7 @@ def codec_inputs():
                 'native_clean_sha256':sha(ref.astype('<i2').tobytes()),'archived_clean_sha256':row['clean_pcm_sha256'],
                 'max_pcm_count_difference_old':int(delta),'clean_energy':float(np.sum(ref.astype(np.float64)**2)),
                 'pcm_global_distortion_bound':float(np.sum(np.maximum((ref.astype(float)+32768)**2,(ref.astype(float)-32767)**2))/np.sum(ref.astype(float)**2))}
-    return codec,packets,clean,meta
+    return codec,packets,clean,meta,provenance
 def all_codes():
     z=np.load(SCH); a=z['active']; assert a.shape==(7,3,3,32,6000) and z['policies'].tolist()==list(POL[1:])
     # 7 uid x 3 propagation phase x 4 policies x 32 starts x 2 windows x 208 events
@@ -137,9 +146,12 @@ def toy_qa():
     # In the adjacent double distribution, event kernels multiply in chrono order.
 if __name__=='__main__':
     t=time.time(); toy_qa(); cfg=json.loads((HERE/'protocol.json').read_text());
-    src=json.loads(PR.read_text()); assert C.sha(SCH)==src['schedule_sha256'] and C.sha(BANK)==src['eval_file_sha256']
-    assert C.sha(ARC); print('Archive',C.sha(ARC),flush=True)
-    codec,pack,cln,meta=codec_inputs(); print('codec integrity',json.dumps(meta),flush=True)
+    src=json.loads(PR.read_text())
+    if C.sha(SCH) != src['schedule_sha256'] or C.sha(BANK) != src['eval_file_sha256']:
+        raise ValueError('Schedule or held receiver bank differs from the stationary prediction')
+    codec,pack,cln,meta,provenance=codec_inputs()
+    print('verified inputs',json.dumps(provenance),flush=True)
+    print('codec integrity',json.dumps(meta),flush=True)
     err1={};err2={}
     for c in pack:
         p,ref=pack[c],cln[c]; d=np.zeros(N); e=np.zeros(N-1)
@@ -181,11 +193,10 @@ if __name__=='__main__':
         np.savez_compressed(HERE/f'conditional_masks_{pol}.npz',window=ix,masks=mask,adjacent_only=adj)
         print(pol,json.dumps(rec),flush=True)
     np.savez_compressed(HERE/'audio_event_kernels.npz',policies=POL,L=LL)
-    with (HERE/'audio_results.csv').open('w') as f:
+    with (HERE/'audio_results.csv').open('w',newline='') as f:
         wr=csv.DictWriter(f,fieldnames=out[0].keys());wr.writeheader();wr.writerows(out)
-    with (HERE/'pattern_probabilities.csv').open('w') as f:
+    with (HERE/'pattern_probabilities.csv').open('w',newline='') as f:
         wr=csv.DictWriter(f,fieldnames=info[0].keys());wr.writeheader();wr.writerows(info)
-    libpath=Path('/lib/x86_64-linux-gnu/liblc3.so.1')
-    result={'protocol':cfg,'archive_sha256':C.sha(ARC),'schedule_sha256':C.sha(SCH),'bank_sha256':C.sha(BANK),'liblc3_sha256':C.sha(libpath),'codec_integrity':meta,'pattern_probabilities':info,'audio_results':out,'wall_s':time.time()-t}
+    result={'protocol':cfg,**provenance,'schedule_sha256':C.sha(SCH),'bank_sha256':C.sha(BANK),'codec_integrity':meta,'pattern_probabilities':info,'audio_results':out,'wall_s':time.time()-t}
     (HERE/'audio_result.json').write_text(json.dumps(result,indent=2)+'\n')
     print('Finished',time.time()-t,flush=True)

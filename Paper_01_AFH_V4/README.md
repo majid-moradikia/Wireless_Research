@@ -6,12 +6,17 @@ This directory is the reproducibility companion for the separate V4 manuscript (
 
 ## Start here
 
+**V4 implementation review** · [Corrections and verification results](V4_CORRECTIONS.md) · [Rebuild the comparison](REPRODUCIBILITY.md#4-rebuild-the-review-comparison)
+
+The controlled rerun retained the 23.74% primary reduction. The original and corrected implementations produced identical primary and adaptive schedules on the same machine. The [verification report](V4_CORRECTIONS.md) details a small historical cost discrepancy at 0.25 ms, the inclusive gate count and the newly released paired delay evidence. This branch changes companion code and documentation only.
+
 | What you want to do | Where to go |
 |---|---|
 | Find a manuscript figure, table, result or implementation | [Paper-to-evidence index](PAPER_MAP.md) |
 | Verify the public scientific snapshot or regenerate public plots | [Reproduction guide](REPRODUCIBILITY.md#1-public-only-quick-start) |
 | Re-run numerical diagnostics from frozen inputs | [Full-evidence guide](REPRODUCIBILITY.md#2-authorized-full-evidence-replay) |
-| Inspect the original scientific evidence inventory | [Manifest](MANIFEST.json), [public checksums](PUBLIC_SHA256SUMS), [full checksums](SHA256SUMS) |
+| Check this review branch | [Review checksums](PUBLIC_SHA256SUMS), [numerical verifier](verify_v4.py) |
+| Inspect the original scientific evidence inventory | [Original manifest](MANIFEST.json), [original public checksums](frozen/PUBLIC_SHA256SUMS), [original full checksums](SHA256SUMS) |
 | Understand the earlier primary-experiment code | [Preserved V3 workflow](../Paper_01_AFH_V3/README.md) |
 
 ## Match to the V4 paper
@@ -36,6 +41,6 @@ The separate predeclared mean-risk validation observes one miss in 64,000 indepe
 
 ## Availability and scope
 
-The public snapshot contains 137 checksummed scientific files. The full private evidence inventory contains 174 files, including 37 larger bank/schedule/session artifacts not redistributed here. See the [reproduction guide](REPRODUCIBILITY.md) for which tasks are self-contained, which need the owner evidence archive, and which need authorized original codec material. The public clone alone does not regenerate the entire V4 numerical study from scratch.
+The [original snapshot](https://github.com/majid-moradikia/Wireless_Research/tree/0b42b3ca22c29a618e0f3f06044e8f4a3e8d04ee/Paper_01_AFH_V4) contains 137 checksummed scientific files. Its full evidence inventory has another 37 larger artifacts. The review includes new checks and compact supplements. It preserves all original result tables, figures and numerical summaries. See the [reproduction guide](REPRODUCIBILITY.md) for public rebuilds, authorized frozen evidence and the native audio prerequisites.
 
 Historical release refs at the time V4 was frozen: [main](https://github.com/majid-moradikia/Wireless_Research/commit/98f59edc59f8082eecccb4f7e746720cd06222a6), [V2](https://github.com/majid-moradikia/Wireless_Research/commit/2a077f7df5e44ce937a3b3aa9c0ed99977875d70), [V3](https://github.com/majid-moradikia/Wireless_Research/commit/6effc674469693168678ea5ae83edc0a3009aea5). No earlier scientific artifacts are overwritten.

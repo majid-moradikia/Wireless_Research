@@ -23,7 +23,20 @@ PI=np.array([.9,.1]);TAUS=(8000,2000,250);SEED=25012411
 E=np.arange(N);INDICES=(TRUTH[:,None]+E)%MOD
 assert (H,L,N,EPS,W,len(BANK),J)==(policy.H,policy.L,policy.EVENTS,policy.EPS,P['complete_windows'],P['maps'],P['histories'])
 assert P['seed_full']==SEED and S23['channel_id_hex'][1:]==P['held_cids']
-assert P['tau_external_us'] if 'tau_external_us' in P else P['external_tau_us']
+
+def validate_persistence(protocol):
+    """Allow either historical key and any order, but require each tau exactly once."""
+    keys = [k for k in ('external_tau_us', 'tau_external_us') if k in protocol]
+    if not keys:
+        raise ValueError('Missing external persistence grid')
+    for key in keys:
+        values = protocol[key]
+        if (not isinstance(values, list) or len(values) != len(TAUS)
+                or any(type(tau) not in (int, float) for tau in values)
+                or sorted(values) != sorted(TAUS)):
+            raise ValueError(f'{key} must contain exactly {sorted(TAUS)} microseconds')
+
+validate_persistence(P)
 assert P['phase_quarter_turns']==PHASES.tolist()
 assert not set(P['calibration_cids']).intersection(P['held_cids'])
 def sha(p):return hashlib.sha256(Path(p).read_bytes()).hexdigest()

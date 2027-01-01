@@ -48,7 +48,8 @@ if __name__=='__main__':
     wins={k:sum(v[u,p,'B5-R'][k]<v[u,p,'B2-M'][k] for u in range(1,8) for p in range(1,4)) for k in ('pair_ppm','marginal_ppm','conditional_next_miss')}
     write_csv(HERE/'primary_sparse_configurations.csv',conf)
     write_csv(HERE/'primary_sparse_figure_data.csv',aggregate_all)
-    (HERE/'primary_sparse_sessions_partial.csv').rename(HERE/'primary_sparse_sessions.csv')
+    # Publish the validated table atomically on Windows too, including on reruns.
+    (HERE/'primary_sparse_sessions_partial.csv').replace(HERE/'primary_sparse_sessions.csv')
     out=dict(summary=aggregate_all,B5_lower_config_counts_out_of_21=wins,elapsed_s=time.monotonic()-st)
     (HERE/'primary_sparse_result.json').write_text(json.dumps(out,indent=2,allow_nan=False)+'\n')
     print(json.dumps(out,indent=2),flush=True)

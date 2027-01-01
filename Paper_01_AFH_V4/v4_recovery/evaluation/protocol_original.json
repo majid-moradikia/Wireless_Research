@@ -1,0 +1,117 @@
+{
+  "scope": "V4 forward-only recovery, all results computed with V3 trajectory-gated synthetic DATA receiver. Do not mix with legacy scalar bridge or reverse-link calibration.",
+  "frozen_before_results": true,
+  "nominal": {
+    "p": 0.1,
+    "tau_us": 2000,
+    "phase_rad": 0.8,
+    "aa_hex": "8E89BED6",
+    "S": 4,
+    "event_us": 10000,
+    "support_us": 570,
+    "subevent_us": 1000,
+    "tail_us": 430,
+    "horizon": 50,
+    "epsilon": 0.0001,
+    "lag": 5,
+    "margin": 0.8,
+    "restore_checks": 2
+  },
+  "static_horizons": [
+    10,
+    50,
+    100,
+    200
+  ],
+  "all_static_starts": 65536,
+  "policies": [
+    "B0",
+    "B1",
+    "B2",
+    "B3",
+    "B2-K36",
+    "B3-K36"
+  ],
+  "static_decisions": "train bank only, full map preferred if model forecast passes, otherwise lowest risk available allowed reduced map, enabled-tuple order on exact ties, unavailable if none passes. Evaluate common chronological model separately on independently generated held bank for all starts. No claim of measured pass or simultaneous confidence.",
+  "calibration": {
+    "blocks_per_bank": 32,
+    "train_atom": 64,
+    "train_dynamic": 16,
+    "held_atom": 128,
+    "held_dynamic": 32,
+    "master_seed": 41876031,
+    "slots": 4,
+    "phase_offsets_deg": [
+      0,
+      15
+    ],
+    "train_cases": {
+      "nominal": [
+        0.1,
+        2000
+      ],
+      "low_p": [
+        0.05,
+        2000
+      ],
+      "high_p": [
+        0.15,
+        2000
+      ],
+      "short_tau": [
+        0.1,
+        1000
+      ],
+      "long_tau": [
+        0.1,
+        4000
+      ],
+      "high_load": [
+        0.25,
+        2000
+      ]
+    },
+    "held_cases": {
+      "nominal": [
+        0.1,
+        2000
+      ],
+      "high_load": [
+        0.25,
+        2000
+      ]
+    },
+    "draws": "independent guarded bits bank; fresh conditional trajectory and noise draws per slot/block/stratum; common draws only across phase/channel within a cell. Off/on atom shared across laws. No floor, structural zero-coupling alias."
+  },
+  "dynamic": {
+    "histories": 32,
+    "events_per_history": 6000,
+    "start_counters": "j*2048, j=0..31",
+    "calibration_counter_offset": 1024,
+    "actual_profiles": {
+      "S0": "external always enabled",
+      "S1": "exact archived Stage21A 1200-event cycle [quiet,external,both,local-only,quiet], breakpoints 173/516/863/1037",
+      "S2": "exact archived Stage21A 200-event cycle [quiet,external,both,local-only,quiet], breakpoints 37/83/127/169"
+    },
+    "regime_switch_phase": "zero for S0-S2, shifted by deterministic random 0..199 events for switch/current and switch/delayed sensitivity. Gate is constant across each DATA support and disables external power (latent stationary RF activity continues).",
+    "factor_calibration": "nominal geometry, shifted starting counters only, no held outcomes; exact factors grid 0.01..1.00, lexicographic closeness mean K36 fraction then changes/min then larger threshold (B2-M); reverse priorities B2-U. Reuse fixed factors on stress/changed regimes without claim of matched costs if tolerance exceeded.",
+    "replay": "evaluate all frozen event schedules with common fresh stationary CTMC or disabled gate; conditional expected risk from shared held block bank, support class exact continuous; average within each independent history, paired descriptive differences and pointwise history-only t intervals, not independent calibration variance or hardware certificate.",
+    "seed": 41052399,
+    "stress_cases": [
+      "nominal",
+      "low_p",
+      "high_p",
+      "short_tau",
+      "long_tau",
+      "fade_error",
+      "switch_current",
+      "switch_delayed",
+      "gamma",
+      "high_load"
+    ],
+    "scope": "restored nominal synthetic geometry, not the original all-21-link stress design; contrast as diagnostic alongside V3 matched 21-link performance. Gamma uses separate true three-state trajectory kernel and stationary schedule risk (not history-conditioned replay)."
+  },
+  "selection": "static counter/remapping illustration selected after exhaustive scan and explicitly labelled illustrative; 50-event horizon; no legacy counter assumed.",
+  "inference": "Fixed finite-bank predictions, overlapping horizons and 32-bit-bank/history crossed dependence. No p-values for secondary diagnostic families unless explicitly implemented with stated correction.",
+  "protocol_clarification": "Original gate breakpoints verified after starting calibration (which is independent of labels) and before all replay/scoring; exact legacy instead of equal-length approximation. No numerical results consulted."
+}

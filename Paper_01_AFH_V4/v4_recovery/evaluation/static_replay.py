@@ -13,6 +13,14 @@ from hops23 import hops
 from afh.channel_selection import csa2_channels
 EPS=C.EPS; MOD=C.MOD;AA=0x8E89BED6;POL=('B0','B1','B2','B3','B1-K36','B2-K36','B3-K36')
 STARTS=np.arange(32)*2048
+
+def validate_selectors(protocol):
+ """Keep the seven selection rows distinct from the six curves in panel (a)."""
+ if tuple(protocol.get('policies', ())) != POL:
+  raise ValueError('Static selector list must match the seven rows returned by select()')
+ if protocol.get('static_figure', {}).get('panel_a') != [p for p in POL if p != 'B1-K36']:
+  raise ValueError('Unexpected static panel (a) display list')
+
 def sha(p):return hashlib.sha256(Path(p).read_bytes()).hexdigest()
 def load_bank(bank,case='nominal',phase=0):
  p=HERE/f'{bank}_{case}.npz';z=np.load(p,allow_pickle=False);q=z['Q'][phase];f=z['F'][phase]
@@ -71,6 +79,7 @@ def stratum_paths(n,h,p,tau,seed):
   z=np.where(x==y,x%2,2+2*(x%2)+(y%2)).astype(np.uint8);xs.append(z)
  return np.stack(xs)
 def static():
+ validate_selectors(json.loads((HERE/'protocol.json').read_bytes()))
  t0=time.monotonic();plan=plan_nominal();codes=C.encode(plan)
  tq,tf,p,tau=load_bank('train');hq,hf,_,_=load_bank('held')
  lut={}
